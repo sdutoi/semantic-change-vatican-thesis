@@ -1,0 +1,477 @@
+{
+  "_meta": {
+    "note": "Manual IT -> {en,fr,es,pt} overrides for Track A. Applied after automatic crosswalk build; wins over fuzzy matches. Keys are IT surface_forms target lemmas. Use action drop to exclude a word from Track A parallel gating.",
+    "updated": "2026-10-22",
+    "note_2026_10_22": "Corrections from the generated-translation run (GPT-6 Luna, free choice of target word): where the model's dominant rendering disagreed with the crosswalk, the crosswalk was changed to the natural lexeme and, where needed, the lemma was added to surface_forms_<lang>.json. operai/lavoratori FR had been swapped; PT 'jug' had no forms. Left unchanged on purpose (sense splits the target language forces): pietà→fr pitié (model: piété 144 / pitié 59), fortuna→fr chance (chance 58 / fortune 33), fatica→fr effort (peine 73 / fatigue 33 / labeur 25), costo→fr coût (prix 109)."
+  },
+  "force": {
+    "abbondanza": {
+      "en": "abundance",
+      "fr": "abondance",
+      "es": "abundancia",
+      "pt": "abundância"
+    },
+    "alleviare": {
+      "en": "alleviate",
+      "fr": "soulager",
+      "es": "aliviar",
+      "pt": "aliviar"
+    },
+    "benessere": {
+      "en": "well-being",
+      "fr": "bien-être",
+      "es": "bienestar",
+      "pt": "bem-estar"
+    },
+    "beni": {
+      "en": "goods",
+      "fr": "biens",
+      "es": "bienes",
+      "pt": "bens"
+    },
+    "bisogno": {
+      "en": "need",
+      "fr": "besoin",
+      "es": "necesidad",
+      "pt": "necessidade"
+    },
+    "carità": {
+      "en": "charity",
+      "fr": "charité",
+      "es": "caridad",
+      "pt": "caridade"
+    },
+    "colpevole": {
+      "en": "guilty",
+      "fr": "coupable",
+      "es": "culpable",
+      "pt": "culpado"
+    },
+    "compensi": {
+      "en": "compensations",
+      "fr": "compensations",
+      "es": "compensaciones",
+      "pt": "compensações"
+    },
+    "debole": {
+      "en": "weak",
+      "fr": "faible",
+      "es": "débil",
+      "pt": "fraco"
+    },
+    "denaro": {
+      "en": "money",
+      "fr": "argent",
+      "es": "dinero",
+      "pt": "dinheiro"
+    },
+    "dignitoso": {
+      "en": "dignified",
+      "fr": "digne",
+      "es": "digno",
+      "pt": "digno"
+    },
+    "dipendenza": {
+      "en": "dependence",
+      "fr": "dépendance",
+      "es": "dependencia",
+      "pt": "dependência"
+    },
+    "disoccupazione": {
+      "en": "unemployment",
+      "fr": "chômage",
+      "es": "desempleo",
+      "pt": "desemprego"
+    },
+    "disuguaglianza": {
+      "en": "inequality",
+      "fr": "inégalité",
+      "es": "desigualdad",
+      "pt": "desigualdade"
+    },
+    "donna": {
+      "en": "woman",
+      "fr": "femme",
+      "es": "mujer",
+      "pt": "mulher"
+    },
+    "esagerato": {
+      "en": "excessive",
+      "fr": "exagéré",
+      "es": "exagerado",
+      "pt": "exagerado"
+    },
+    "fratelli": {
+      "en": "brothers",
+      "fr": "frères",
+      "es": "hermanos",
+      "pt": "irmãos"
+    },
+    "giogo": {
+      "en": "yoke",
+      "fr": "joug",
+      "es": "yugo",
+      "pt": "jug"
+    },
+    "giustizia": {
+      "en": "justice",
+      "fr": "justice",
+      "es": "justicia",
+      "pt": "justiça"
+    },
+    "guadagno": {
+      "en": "gain",
+      "fr": "gain",
+      "es": "ganancia",
+      "pt": "ganho"
+    },
+    "imprenditore": {
+      "en": "entrepreneur",
+      "fr": "entrepreneur",
+      "es": "emprendedor",
+      "pt": "empreendedor"
+    },
+    "ineguaglianze": {
+      "en": "inequalities",
+      "fr": "inégalités",
+      "es": "desigualdades",
+      "pt": "desigualdades"
+    },
+    "ingiustizia": {
+      "en": "injustice",
+      "fr": "injustice",
+      "es": "injusticia",
+      "pt": "injustiça"
+    },
+    "lavoratori": {
+      "en": "workers",
+      "fr": "travailleurs",
+      "es": "trabajadores",
+      "pt": "trabalhadores"
+    },
+    "lavoro": {
+      "en": "work",
+      "fr": "travail",
+      "es": "trabajo",
+      "pt": "trabalho"
+    },
+    "legge": {
+      "en": "law",
+      "fr": "loi",
+      "es": "ley",
+      "pt": "lei"
+    },
+    "leggi": {
+      "en": "laws",
+      "fr": "lois",
+      "es": "leyes",
+      "pt": "leis"
+    },
+    "lusso": {
+      "en": "luxury",
+      "fr": "luxe",
+      "es": "lujo",
+      "pt": "luxo"
+    },
+    "malessere": {
+      "en": "ill-being",
+      "fr": "malaise",
+      "es": "malestar",
+      "pt": "mal-estar"
+    },
+    "mancare": {
+      "en": "lack",
+      "fr": "manquer",
+      "es": "faltar",
+      "pt": "faltar"
+    },
+    "mezzi": {
+      "en": "means",
+      "fr": "moyens",
+      "es": "medios",
+      "pt": "meios"
+    },
+    "migliorare": {
+      "en": "improve",
+      "fr": "améliorer",
+      "es": "mejorar",
+      "pt": "melhorar"
+    },
+    "moglie": {
+      "en": "wife",
+      "fr": "épouse",
+      "es": "esposa",
+      "pt": "esposa"
+    },
+    "molti": {
+      "en": "many",
+      "fr": "nombreux",
+      "es": "muchos",
+      "pt": "muitos"
+    },
+    "novità": {
+      "en": "novelty",
+      "fr": "nouveauté",
+      "es": "novedad",
+      "pt": "novidade"
+    },
+    "omosessuale": {
+      "en": "homosexuality",
+      "fr": "homosexualité",
+      "es": "homosexualidad",
+      "pt": "homossexualidade"
+    },
+    "omosessualità": {
+      "en": "homosexuality",
+      "fr": "homosexualité",
+      "es": "homosexualidad",
+      "pt": "homossexualidade"
+    },
+    "operai": {
+      "en": "laborers",
+      "fr": "ouvriers",
+      "es": "obreros",
+      "pt": "operário"
+    },
+    "opzione": {
+      "en": "option",
+      "fr": "option",
+      "es": "opción",
+      "pt": "opção"
+    },
+    "pace": {
+      "en": "peace",
+      "fr": "paix",
+      "es": "paz",
+      "pt": "paz"
+    },
+    "paga": {
+      "en": "pay",
+      "fr": "paie",
+      "es": "paga",
+      "pt": "paga"
+    },
+    "padrone": {
+      "en": "master",
+      "fr": "maître",
+      "es": "dueño",
+      "pt": "patrão"
+    },
+    "piaceri": {
+      "en": "pleasures",
+      "fr": "plaisirs",
+      "es": "placeres",
+      "pt": "prazeres"
+    },
+    "pietà": {
+      "en": "pity",
+      "fr": "pitié",
+      "es": "piedad",
+      "pt": "piedade"
+    },
+    "pochi": {
+      "en": "few",
+      "fr": "peu",
+      "es": "pocos",
+      "pt": "poucos"
+    },
+    "popolazione": {
+      "en": "population",
+      "fr": "population",
+      "es": "población",
+      "pt": "população"
+    },
+    "poveri": {
+      "en": "poor",
+      "fr": "pauvre",
+      "es": "pobre",
+      "pt": "pobre"
+    },
+    "povero": {
+      "en": "poor",
+      "fr": "pauvre",
+      "es": "pobre",
+      "pt": "pobre"
+    },
+    "povertà": {
+      "en": "poverty",
+      "fr": "pauvreté",
+      "es": "pobreza",
+      "pt": "pobreza"
+    },
+    "ricchezza": {
+      "en": "wealth",
+      "fr": "richesse",
+      "es": "riqueza",
+      "pt": "riqueza"
+    },
+    "ridondanza": {
+      "en": "redundancy",
+      "fr": "redondance",
+      "es": "redundancia",
+      "pt": "redundância"
+    },
+    "ridurre": {
+      "en": "reduce",
+      "fr": "réduire",
+      "es": "reducir",
+      "pt": "reduzir"
+    },
+    "risparmio": {
+      "en": "savings",
+      "fr": "épargne",
+      "es": "ahorro",
+      "pt": "poupança"
+    },
+    "ruolo": {
+      "en": "role",
+      "fr": "rôle",
+      "es": "papel",
+      "pt": "papel"
+    },
+    "scienza": {
+      "en": "science",
+      "fr": "science",
+      "es": "ciencia",
+      "pt": "Ciência"
+    },
+    "sesso": {
+      "en": "gender",
+      "fr": "sexe",
+      "es": "sexo",
+      "pt": "sexo"
+    },
+    "sete": {
+      "en": "thirst",
+      "fr": "soif",
+      "es": "sed",
+      "pt": "sede"
+    },
+    "sfrenata": {
+      "en": "unrestrained",
+      "fr": "effréné",
+      "es": "desenfrenada",
+      "pt": "desenfreada"
+    },
+    "sorelle": {
+      "en": "sisters",
+      "fr": "sœurs",
+      "es": "hermanas",
+      "pt": "irmãs"
+    },
+    "sottomettersi": {
+      "en": "to submit",
+      "fr": "soumettre",
+      "es": "someterse",
+      "pt": "submeter-se"
+    },
+    "stipendio": {
+      "en": "salary",
+      "fr": "salaire",
+      "es": "salario",
+      "pt": "salário"
+    },
+    "sviluppo": {
+      "en": "development",
+      "fr": "développement",
+      "es": "desarrollo",
+      "pt": "desenvolvimento"
+    },
+    "uomo": {
+      "en": "man",
+      "fr": "homme",
+      "es": "hombre",
+      "pt": "homem"
+    },
+    "servi": {
+      "en": "servile",
+      "es": "siervos",
+      "fr": "serviteur",
+      "pt": "servos"
+    },
+    "terreni": {
+      "en": "earthly",
+      "es": "terreno",
+      "fr": "terrestre",
+      "pt": "terrenos"
+    },
+    "marito": {
+      "en": "husband",
+      "es": "marido",
+      "fr": "mari",
+      "pt": "marido"
+    },
+    "piaga": {
+      "en": "plague",
+      "es": "llaga",
+      "fr": "plaie",
+      "pt": "chaga"
+    },
+    "rivendicazione": {
+      "en": "claim",
+      "es": "reivindicación",
+      "fr": "revendication",
+      "pt": "reivindicação"
+    },
+    "rivendicare": {
+      "en": "claim",
+      "es": "reivindicar",
+      "fr": "revendiquer",
+      "pt": "reivindicar"
+    },
+    "aggregazione": {
+      "en": "aggregation",
+      "es": "agrupación",
+      "fr": "agrégation",
+      "pt": "agregação"
+    },
+    "indigente": {
+      "en": "needy",
+      "es": "indigente",
+      "fr": "indigent",
+      "pt": "indigente"
+    },
+    "ripartizione": {
+      "en": "distribution",
+      "es": "repartición",
+      "fr": "répartition",
+      "pt": "repartição"
+    }
+  },
+  "drop": [
+    "accrescere",
+    "agiatezza",
+    "agiato",
+    "alti",
+    "altissimi",
+    "cupidigia",
+    "disagio",
+    "impegno",
+    "ingordo",
+    "lenire",
+    "occupazione",
+    "prepotenza",
+    "prepotere",
+    "rapporto",
+    "scienziato",
+    "strettezza"
+  ],
+  "drop_notes": {
+    "accrescere": "no clean parallel in en/fr/es/pt lists (increase/grow absent)",
+    "agiatezza": "affluence/comfort — not in aligned lists",
+    "agiato": "well-off exists (aisé) but POS/sense mismatch; drop for Track A v1",
+    "alti": "high/élevés — multiword/adj row; keep IT monolingual only",
+    "altissimi": "same as alti",
+    "cupidigia": "greed/avarice — list has greedy/avide (adj), not noun",
+    "disagio": "hardship exists but weak cognate; defer",
+    "impegno": "IT = commitment/engagement, not employment/emploi — false friend via en list",
+    "ingordo": "greedy adj — same issue as cupidigia",
+    "lenire": "alleviate already mapped via alleviare",
+    "occupazione": "occupation/employment conflation; no clean parallel; defer",
+    "prepotenza": "no parallel",
+    "prepotere": "no parallel",
+    "rapporto": "relation/report — polysemous, no safe parallel",
+    "scienziato": "scientist — only science in list",
+    "strettezza": "tightness/étroitesse — niche"
+  }
+}

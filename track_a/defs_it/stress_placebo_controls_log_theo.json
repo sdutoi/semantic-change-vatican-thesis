@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-09-24T11:22:27.227042",
+  "controls_flag": "theo",
+  "data_dir": "track_a/defs_it",
+  "centroids_tag": "",
+  "percentile": 95.0,
+  "transitions": [
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_controls": 26,
+      "n_flagged_M_iso": 3,
+      "flag_rate_M_iso": 0.11538461538461539,
+      "n_flagged_M0": 2
+    }
+  ],
+  "output_csv": "track_a/defs_it/stress_placebo_controls_theo.csv"
+}

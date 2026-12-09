@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-10-03T13:39:02.618779",
+  "controls_flag": "pooled",
+  "data_dir": "track_a/defs_es",
+  "centroids_tag": "",
+  "percentile": 95.0,
+  "transitions": [
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_controls": 63,
+      "n_flagged_M_iso": 4,
+      "flag_rate_M_iso": 0.06349206349206349,
+      "n_flagged_M0": 4
+    }
+  ],
+  "output_csv": "track_a/defs_es/stress_placebo_controls.csv"
+}

@@ -1,0 +1,25 @@
+set,word,epoch,n,sense,count
+unflagged target,novità,1800_1890,34,"innovation in doctrine, discipline or order, rejected or suspected",31
+unflagged target,novità,1800_1890,34,"the newness of Christ, the Gospel or the Spirit; renewal",0
+unflagged target,novità,1800_1890,34,"a change or a new thing, no judgement in the definition",3
+unflagged target,novità,1800_1890,34,other,0
+unflagged target,novità,1891_1958,50,"innovation in doctrine, discipline or order, rejected or suspected",23
+unflagged target,novità,1891_1958,50,"the newness of Christ, the Gospel or the Spirit; renewal",2
+unflagged target,novità,1891_1958,50,"a change or a new thing, no judgement in the definition",25
+unflagged target,novità,1891_1958,50,other,0
+unflagged target,novità,1959_1978,50,"innovation in doctrine, discipline or order, rejected or suspected",3
+unflagged target,novità,1959_1978,50,"the newness of Christ, the Gospel or the Spirit; renewal",18
+unflagged target,novità,1959_1978,50,"a change or a new thing, no judgement in the definition",25
+unflagged target,novità,1959_1978,50,other,4
+unflagged target,novità,1979_2012,50,"innovation in doctrine, discipline or order, rejected or suspected",0
+unflagged target,novità,1979_2012,50,"the newness of Christ, the Gospel or the Spirit; renewal",39
+unflagged target,novità,1979_2012,50,"a change or a new thing, no judgement in the definition",8
+unflagged target,novità,1979_2012,50,other,3
+unflagged target,novità,2013_2024,50,"innovation in doctrine, discipline or order, rejected or suspected",0
+unflagged target,novità,2013_2024,50,"the newness of Christ, the Gospel or the Spirit; renewal",35
+unflagged target,novità,2013_2024,50,"a change or a new thing, no judgement in the definition",13
+unflagged target,novità,2013_2024,50,other,2
+unflagged target,novità,2025_2026,44,"innovation in doctrine, discipline or order, rejected or suspected",0
+unflagged target,novità,2025_2026,44,"the newness of Christ, the Gospel or the Spirit; renewal",19
+unflagged target,novità,2025_2026,44,"a change or a new thing, no judgement in the definition",23
+unflagged target,novità,2025_2026,44,other,2

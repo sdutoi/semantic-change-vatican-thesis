@@ -1,0 +1,7296 @@
+{
+  "_meta": {
+    "language": "it",
+    "built": "2026-09-09T21:54:37",
+    "corpus": "archive/it_pipeline_2/vatican_italian_corpus_lemmatized.parquet",
+    "spacy_model": "it_core_news_sm",
+    "sample_paragraphs_per_word": 250,
+    "seed": 42,
+    "note": "Miner should match raw lowercased tokens against set(forms) | set(manual_add) - set(manual_block), confirming in-context POS/lemma for noun/verb-ambiguous forms. Counts are corpus-wide raw-token frequencies. 'rule_only' = never produced by the lemmatizer for this lemma: keep (blind spot) or block (false friend). manual_add/manual_block survive rebuilds."
+  },
+  "words": {
+    "abbondanza": {
+      "lemma": "abbondanza",
+      "category": "target",
+      "forms": {
+        "abbondanza": 2317
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "abitante": {
+      "lemma": "abitante",
+      "category": "control_concrete",
+      "forms": {
+        "abitanti": 2581,
+        "abitante": 87
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "abitare": {
+      "lemma": "abitare",
+      "category": "control_concrete",
+      "forms": {
+        "abita": 856,
+        "abitare": 775,
+        "abitano": 407,
+        "abitato": 144,
+        "abitata": 79,
+        "abitate": 79,
+        "abitati": 73,
+        "abitava": 69,
+        "abitiamo": 62,
+        "abitò": 49,
+        "abitando": 34,
+        "abiteranno": 13
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aborto": {
+      "lemma": "aborto",
+      "category": "target",
+      "forms": {
+        "aborto": 612,
+        "aborti": 30
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "abuso": {
+      "lemma": "abuso",
+      "category": "target",
+      "forms": {
+        "abusi": 654,
+        "abuso": 600,
+        "abusa": 29,
+        "abuse": 5
+      },
+      "rule_only": [
+        "abusa"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "abusa"
+      ]
+    },
+    "accadere": {
+      "lemma": "accadere",
+      "category": "control_concrete",
+      "forms": {
+        "accade": 931,
+        "accaduto": 574,
+        "accadere": 304,
+        "accadrà": 119,
+        "accadendo": 85,
+        "accadeva": 69,
+        "accaduti": 54,
+        "accadono": 47,
+        "accadesse": 40,
+        "accaduta": 36,
+        "accadute": 29
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "accelerazione": {
+      "lemma": "accelerazione",
+      "category": "target",
+      "forms": {
+        "accelerazione": 74,
+        "accelerazioni": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "accesso": {
+      "lemma": "accesso",
+      "category": "target",
+      "forms": {
+        "accesso": 1211,
+        "accessi": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "accordare": {
+      "lemma": "accordare",
+      "category": "target",
+      "forms": {
+        "accordo": 1950,
+        "accordi": 565,
+        "accordare": 129,
+        "accorda": 105,
+        "accordato": 98,
+        "accordata": 81,
+        "accordano": 56,
+        "accordiamo": 41,
+        "accordati": 35,
+        "accordate": 25,
+        "accordino": 19,
+        "accordando": 13,
+        "accordava": 6,
+        "accordammo": 4,
+        "accorderà": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "accrescere": {
+      "lemma": "accrescere",
+      "category": "target",
+      "forms": {
+        "accrescere": 711,
+        "accresce": 303,
+        "accresciuta": 274,
+        "accresciuto": 243,
+        "accresca": 234,
+        "accrescono": 91,
+        "accresci": 33,
+        "accrescendo": 29,
+        "accrescete": 25,
+        "accresceranno": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "acqua": {
+      "lemma": "acqua",
+      "category": "control_concrete",
+      "forms": {
+        "acqua": 2981,
+        "acque": 818,
+        "acqui": 40
+      },
+      "rule_only": [
+        "acqui"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "acqui"
+      ]
+    },
+    "adulto": {
+      "lemma": "adulto",
+      "category": "control_concrete",
+      "forms": {
+        "adulti": 1857,
+        "adulto": 230,
+        "adulta": 220,
+        "adulte": 63
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "africa": {
+      "lemma": "africa",
+      "category": "control_concrete",
+      "forms": {
+        "africa": 4713
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aggiungere": {
+      "lemma": "aggiungere",
+      "category": "control_concrete",
+      "forms": {
+        "aggiunge": 1427,
+        "aggiungere": 1399,
+        "aggiunto": 1046,
+        "aggiunta": 281,
+        "aggiungono": 258,
+        "aggiungeva": 184,
+        "aggiungiamo": 179,
+        "aggiunse": 166,
+        "aggiungendo": 165,
+        "aggiungo": 150,
+        "aggiunga": 128,
+        "aggiunte": 127,
+        "aggiungete": 38,
+        "aggiungevo": 35,
+        "aggiungesse": 10
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aggregazione": {
+      "lemma": "aggregazione",
+      "category": "target",
+      "forms": {
+        "aggregazioni": 185,
+        "aggregazione": 133
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "agiatezza": {
+      "lemma": "agiatezza",
+      "category": "target",
+      "forms": {
+        "agiatezza": 33,
+        "agiatezze": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "agiato": {
+      "lemma": "agiato",
+      "category": "target",
+      "forms": {
+        "agiata": 27,
+        "agiate": 19,
+        "agiati": 14,
+        "agiato": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "agosto": {
+      "lemma": "agosto",
+      "category": "control_concrete",
+      "forms": {
+        "agosto": 2957,
+        "agosta": 3
+      },
+      "rule_only": [
+        "agosta"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "albero": {
+      "lemma": "albero",
+      "category": "control_concrete",
+      "forms": {
+        "albero": 1253,
+        "alberi": 225,
+        "albera": 2
+      },
+      "rule_only": [
+        "albera"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "albera"
+      ]
+    },
+    "alleviare": {
+      "lemma": "alleviare",
+      "category": "target",
+      "forms": {
+        "alleviare": 472,
+        "alleviando": 20,
+        "alleviate": 20,
+        "allevia": 19,
+        "alleviato": 13,
+        "alleviano": 12,
+        "alleviata": 10,
+        "alleviati": 8,
+        "allevierà": 5,
+        "alleviasse": 2,
+        "alleviava": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "altezza": {
+      "lemma": "altezza",
+      "category": "control_concrete",
+      "forms": {
+        "altezza": 845,
+        "altezze": 163
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "alti": {
+      "lemma": "alto",
+      "category": "target",
+      "forms": {
+        "alto": 4988,
+        "alta": 2644,
+        "altissimo": 1297,
+        "alti": 991,
+        "alte": 874,
+        "altissima": 447,
+        "altissimi": 93
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "altissimi": {
+      "lemma": "altissimo",
+      "category": "target",
+      "forms": {
+        "altissimo": 1297,
+        "altissima": 447,
+        "altissimi": 93,
+        "altissime": 58
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "alunno": {
+      "lemma": "alunno",
+      "category": "control_concrete",
+      "forms": {
+        "alunni": 2320,
+        "alunno": 197,
+        "alunne": 181,
+        "alunna": 26
+      },
+      "rule_only": [
+        "alunne"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "america": {
+      "lemma": "america",
+      "category": "control_concrete",
+      "forms": {
+        "america": 5699,
+        "americhe": 130,
+        "americo": 1
+      },
+      "rule_only": [
+        "americhe",
+        "americo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "amministratore": {
+      "lemma": "amministratore",
+      "category": "target",
+      "forms": {
+        "amministratori": 718,
+        "amministratore": 382,
+        "amministratrice": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "analisi": {
+      "lemma": "analisi",
+      "category": "control_concrete",
+      "forms": {
+        "analisi": 1432
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ancora": {
+      "lemma": "ancora",
+      "category": "control_concrete",
+      "forms": {
+        "ancora": 27787,
+        "ancor": 4038,
+        "ancore": 5
+      },
+      "rule_only": [
+        "ancore"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "angelo": {
+      "lemma": "angelo",
+      "category": "control_theo",
+      "forms": {
+        "angelo": 2074,
+        "angeli": 1384,
+        "angela": 196
+      },
+      "rule_only": [
+        "angela"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "angela"
+      ]
+    },
+    "angustia": {
+      "lemma": "angustia",
+      "category": "target",
+      "forms": {
+        "angustie": 284,
+        "angustia": 113
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "annuale": {
+      "lemma": "annuale",
+      "category": "control_concrete",
+      "forms": {
+        "annuale": 991,
+        "annuali": 131
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "antico": {
+      "lemma": "antico",
+      "category": "control_concrete",
+      "forms": {
+        "antica": 3460,
+        "antico": 3137,
+        "antiche": 1550,
+        "antichi": 1281
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "anziano": {
+      "lemma": "anziano",
+      "category": "control_concrete",
+      "forms": {
+        "anziani": 4508,
+        "anziano": 579,
+        "anziane": 396,
+        "anziana": 264
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "apostolo": {
+      "lemma": "apostolo",
+      "category": "control_theo",
+      "forms": {
+        "apostoli": 14707,
+        "apostolo": 9789,
+        "apostola": 128,
+        "apostole": 107
+      },
+      "rule_only": [
+        "apostola",
+        "apostole"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "approvare": {
+      "lemma": "approvare",
+      "category": "control_concrete",
+      "forms": {
+        "approvato": 342,
+        "approvati": 202,
+        "approvate": 193,
+        "approvata": 172,
+        "approvare": 162,
+        "approva": 108,
+        "approvò": 70,
+        "approviamo": 49,
+        "approvano": 25,
+        "approvando": 24,
+        "approvarono": 16,
+        "approvava": 15,
+        "approvi": 9,
+        "approvino": 5,
+        "approveremo": 1,
+        "approvavo": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aprile": {
+      "lemma": "aprile",
+      "category": "control_concrete",
+      "forms": {
+        "aprile": 3735
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "arbitrio": {
+      "lemma": "arbitrio",
+      "category": "target",
+      "forms": {
+        "arbitrio": 378,
+        "arbitri": 57,
+        "arbitrii": 11
+      },
+      "rule_only": [
+        "arbitri",
+        "arbitrii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "arcivescovo": {
+      "lemma": "arcivescovo",
+      "category": "control_concrete",
+      "forms": {
+        "arcivescovo": 5284,
+        "arcivescovi": 849
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "argomento": {
+      "lemma": "argomento",
+      "category": "control_concrete",
+      "forms": {
+        "argomento": 1462,
+        "argomenti": 809,
+        "argomenta": 19
+      },
+      "rule_only": [
+        "argomenta"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aristocrazia": {
+      "lemma": "aristocrazia",
+      "category": "target",
+      "forms": {
+        "aristocrazia": 17,
+        "aristocrazie": 1
+      },
+      "rule_only": [
+        "aristocrazie"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "arma": {
+      "lemma": "arma",
+      "category": "control_concrete",
+      "forms": {
+        "armi": 2160,
+        "arma": 304,
+        "arme": 11,
+        "armo": 3
+      },
+      "rule_only": [
+        "arme",
+        "armo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "armamento": {
+      "lemma": "armamento",
+      "category": "target",
+      "forms": {
+        "armamenti": 492,
+        "armamento": 24
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "arte": {
+      "lemma": "arte",
+      "category": "control_concrete",
+      "forms": {
+        "arte": 3759,
+        "arti": 598
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "artista": {
+      "lemma": "artista",
+      "category": "control_concrete",
+      "forms": {
+        "artisti": 862,
+        "artista": 293,
+        "artiste": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aspettare": {
+      "lemma": "aspettare",
+      "category": "control_concrete",
+      "forms": {
+        "aspetto": 4493,
+        "aspetti": 4240,
+        "aspetta": 1299,
+        "aspettano": 466,
+        "aspettare": 460,
+        "aspettiamo": 261,
+        "aspettando": 225,
+        "aspettava": 191,
+        "aspettavano": 98,
+        "aspettato": 76,
+        "aspettate": 64
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "assistenza": {
+      "lemma": "assistenza",
+      "category": "target",
+      "forms": {
+        "assistenza": 4325,
+        "assistenze": 14
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aula": {
+      "lemma": "aula",
+      "category": "control_concrete",
+      "forms": {
+        "aula": 1593,
+        "aule": 113,
+        "auli": 4
+      },
+      "rule_only": [
+        "auli"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aumentare": {
+      "lemma": "aumentare",
+      "category": "control_concrete",
+      "forms": {
+        "aumentare": 464,
+        "aumenta": 288,
+        "aumentano": 150,
+        "aumentato": 121,
+        "aumentando": 102,
+        "aumenti": 98,
+        "aumentata": 82,
+        "aumentate": 58,
+        "aumenterà": 35,
+        "aumentati": 34,
+        "aumentino": 26,
+        "aumentò": 11,
+        "aumentava": 9,
+        "aumentar": 5,
+        "aumentarono": 4,
+        "aumentiamo": 3,
+        "aumenterebbero": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "autore": {
+      "lemma": "autore",
+      "category": "control_concrete",
+      "forms": {
+        "autore": 1522,
+        "autori": 430,
+        "autrice": 19
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "autorità": {
+      "lemma": "autorità",
+      "category": "target",
+      "forms": {
+        "autorità": 10147
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "bambino": {
+      "lemma": "bambino",
+      "category": "control_concrete",
+      "forms": {
+        "bambini": 9071,
+        "bambino": 4748,
+        "bambina": 301,
+        "bambine": 290
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "basilica": {
+      "lemma": "basilica",
+      "category": "control_concrete",
+      "forms": {
+        "basilica": 4493,
+        "basiliche": 361,
+        "basilici": 1,
+        "basilico": 1
+      },
+      "rule_only": [
+        "basilici",
+        "basilico"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "battesimo": {
+      "lemma": "battesimo",
+      "category": "control_theo",
+      "forms": {
+        "battesimo": 7187,
+        "battesimi": 50
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "bene": {
+      "lemma": "bene",
+      "category": "target",
+      "forms": {
+        "bene": 35282,
+        "ben": 12071,
+        "beni": 5157,
+        "benissimo": 209
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "beneficio": {
+      "lemma": "beneficio",
+      "category": "control_concrete",
+      "forms": {
+        "beneficio": 1367,
+        "benefici": 1175,
+        "beneficia": 60,
+        "beneficii": 6,
+        "beneficie": 2
+      },
+      "rule_only": [
+        "beneficia",
+        "beneficie",
+        "beneficii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "benessere": {
+      "lemma": "benessere",
+      "category": "target",
+      "forms": {
+        "benessere": 2575
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "beni": {
+      "lemma": "bene",
+      "category": "target",
+      "forms": {
+        "bene": 35282,
+        "ben": 12071,
+        "beni": 5157,
+        "benissimo": 209
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "bisogno": {
+      "lemma": "bisogno",
+      "category": "target",
+      "forms": {
+        "bisogno": 16355,
+        "bisogna": 7614,
+        "bisogni": 3656
+      },
+      "rule_only": [
+        "bisogna"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "bisogna"
+      ]
+    },
+    "bocca": {
+      "lemma": "bocca",
+      "category": "control_concrete",
+      "forms": {
+        "bocca": 1130,
+        "bocche": 22,
+        "bocce": 8
+      },
+      "rule_only": [
+        "bocce"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "bocce"
+      ]
+    },
+    "bosco": {
+      "lemma": "bosco",
+      "category": "control_concrete",
+      "forms": {
+        "bosco": 1158,
+        "boschi": 102,
+        "bosca": 3
+      },
+      "rule_only": [
+        "bosca"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "braccio": {
+      "lemma": "braccio",
+      "category": "control_concrete",
+      "forms": {
+        "braccia": 1128,
+        "braccio": 416,
+        "bracci": 8
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "breve": {
+      "lemma": "breve",
+      "category": "control_concrete",
+      "forms": {
+        "breve": 3065,
+        "brevi": 571,
+        "brevissimo": 53
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cane": {
+      "lemma": "cane",
+      "category": "control_concrete",
+      "forms": {
+        "cani": 45,
+        "cane": 31
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "capitale": {
+      "lemma": "capitale",
+      "category": "target",
+      "forms": {
+        "capitale": 1585,
+        "capitali": 199
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "capitolo": {
+      "lemma": "capitolo",
+      "category": "control_concrete",
+      "forms": {
+        "capitolo": 3181,
+        "capitoli": 474,
+        "capitola": 1
+      },
+      "rule_only": [
+        "capitola"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cappella": {
+      "lemma": "cappella",
+      "category": "control_concrete",
+      "forms": {
+        "cappella": 2327,
+        "cappelle": 215,
+        "cappello": 13,
+        "cappelli": 5
+      },
+      "rule_only": [
+        "cappelli",
+        "cappello"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "caratteristica": {
+      "lemma": "caratteristica",
+      "category": "control_concrete",
+      "forms": {
+        "caratteristica": 1457,
+        "caratteristiche": 1356,
+        "caratteristico": 495,
+        "caratteristici": 261
+      },
+      "rule_only": [
+        "caratteristici",
+        "caratteristico"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cardinale": {
+      "lemma": "cardinale",
+      "category": "control_concrete",
+      "forms": {
+        "cardinale": 10223,
+        "cardinali": 3736
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "carità": {
+      "lemma": "carità",
+      "category": "target",
+      "forms": {
+        "carità": 21577
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "caso": {
+      "lemma": "caso",
+      "category": "control_concrete",
+      "forms": {
+        "casa": 11907,
+        "caso": 4335,
+        "case": 2603,
+        "casi": 2055
+      },
+      "rule_only": [
+        "casa",
+        "case"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "casa",
+        "case"
+      ]
+    },
+    "castità": {
+      "lemma": "castità",
+      "category": "target",
+      "forms": {
+        "castità": 919
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "categoria": {
+      "lemma": "categoria",
+      "category": "control_concrete",
+      "forms": {
+        "categorie": 886,
+        "categoria": 632
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cattedra": {
+      "lemma": "cattedra",
+      "category": "control_concrete",
+      "forms": {
+        "cattedra": 1228,
+        "cattedre": 77
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cattedrale": {
+      "lemma": "cattedrale",
+      "category": "control_concrete",
+      "forms": {
+        "cattedrale": 2472,
+        "cattedrali": 222
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cavallo": {
+      "lemma": "cavallo",
+      "category": "control_concrete",
+      "forms": {
+        "cavallo": 104,
+        "cavalli": 29,
+        "cavalla": 1
+      },
+      "rule_only": [
+        "cavalla"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "cavalla"
+      ]
+    },
+    "cena": {
+      "lemma": "cena",
+      "category": "control_concrete",
+      "forms": {
+        "cena": 1519,
+        "cene": 9,
+        "ceni": 6,
+        "ceno": 1
+      },
+      "rule_only": [
+        "cene",
+        "ceni",
+        "ceno"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cenere": {
+      "lemma": "cenere",
+      "category": "control_concrete",
+      "forms": {
+        "ceneri": 592,
+        "cenere": 143
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "chiaro": {
+      "lemma": "chiaro",
+      "category": "control_concrete",
+      "forms": {
+        "chiaro": 2557,
+        "chiara": 2518,
+        "chiare": 422,
+        "chiari": 272,
+        "chiarissimo": 52
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "chiudere": {
+      "lemma": "chiudere",
+      "category": "control_concrete",
+      "forms": {
+        "chiuso": 782,
+        "chiude": 593,
+        "chiusi": 499,
+        "chiusa": 471,
+        "chiudere": 424,
+        "chiuse": 309,
+        "chiudono": 151,
+        "chiudiamo": 89,
+        "chiudendo": 45,
+        "chiuderà": 35,
+        "chiudeva": 28,
+        "chiudi": 22
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cibo": {
+      "lemma": "cibo",
+      "category": "control_concrete",
+      "forms": {
+        "cibo": 1506,
+        "cibi": 101,
+        "ciba": 3
+      },
+      "rule_only": [
+        "ciba"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cinque": {
+      "lemma": "cinque",
+      "category": "control_concrete",
+      "forms": {
+        "cinque": 1769
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "circostanza": {
+      "lemma": "circostanza",
+      "category": "control_concrete",
+      "forms": {
+        "circostanze": 3296,
+        "circostanza": 2937
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "citare": {
+      "lemma": "citare",
+      "category": "control_concrete",
+      "forms": {
+        "citato": 506,
+        "citare": 398,
+        "citata": 303,
+        "citando": 181,
+        "cita": 117,
+        "citate": 116,
+        "citati": 109,
+        "citiamo": 48,
+        "citava": 17,
+        "citi": 11,
+        "citano": 8,
+        "citò": 7,
+        "citassero": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "classi": {
+      "lemma": "classe",
+      "category": "target",
+      "forms": {
+        "classe": 728,
+        "classi": 606
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "codice": {
+      "lemma": "codice",
+      "category": "control_concrete",
+      "forms": {
+        "codice": 1328,
+        "codici": 155
+      },
+      "rule_only": [
+        "codici"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "collega": {
+      "lemma": "collega",
+      "category": "control_concrete",
+      "forms": {
+        "colleghi": 723,
+        "collega": 520,
+        "college": 486,
+        "collegi": 447,
+        "colleghe": 24,
+        "collego": 7
+      },
+      "rule_only": [
+        "college",
+        "collegi",
+        "collego"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "colore": {
+      "lemma": "colore",
+      "category": "control_concrete",
+      "forms": {
+        "colore": 275,
+        "colori": 220
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "colpevole": {
+      "lemma": "colpevole",
+      "category": "target",
+      "forms": {
+        "colpevole": 242,
+        "colpevoli": 199
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "commento": {
+      "lemma": "commento",
+      "category": "control_concrete",
+      "forms": {
+        "commento": 479,
+        "commenta": 208,
+        "commenti": 184,
+        "commente": 2
+      },
+      "rule_only": [
+        "commenta",
+        "commente"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "compensi": {
+      "lemma": "compenso",
+      "category": "target",
+      "forms": {
+        "compenso": 115,
+        "compensi": 26,
+        "compensa": 11
+      },
+      "rule_only": [
+        "compensa"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "compensa"
+      ]
+    },
+    "completo": {
+      "lemma": "completo",
+      "category": "control_concrete",
+      "forms": {
+        "completa": 1660,
+        "completamente": 1226,
+        "completo": 804,
+        "complete": 129,
+        "completi": 65
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "concentrazione": {
+      "lemma": "concentrazione",
+      "category": "target",
+      "forms": {
+        "concentrazione": 155,
+        "concentrazioni": 19
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "concorrenza": {
+      "lemma": "concorrenza",
+      "category": "target",
+      "forms": {
+        "concorrenza": 204,
+        "concorrenze": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "condizione": {
+      "lemma": "condizione",
+      "category": "target",
+      "forms": {
+        "condizioni": 6404,
+        "condizione": 6008
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "confine": {
+      "lemma": "confine",
+      "category": "control_concrete",
+      "forms": {
+        "confini": 2396,
+        "confine": 291
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "conoscere": {
+      "lemma": "conoscere",
+      "category": "control_concrete",
+      "forms": {
+        "conoscere": 5921,
+        "conosce": 2838,
+        "conosciuto": 2108,
+        "conosciamo": 1202,
+        "conosco": 1093,
+        "conoscono": 1006,
+        "conoscete": 958,
+        "conosciuta": 480,
+        "conoscendo": 346,
+        "conosciuti": 345,
+        "conosceva": 258,
+        "conosca": 252,
+        "conosci": 212,
+        "conosciute": 210,
+        "conoscevo": 110,
+        "conosceranno": 44
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "contare": {
+      "lemma": "contare",
+      "category": "control_concrete",
+      "forms": {
+        "conto": 4594,
+        "conta": 1081,
+        "contare": 987,
+        "contano": 229,
+        "contando": 128,
+        "contate": 82,
+        "contiamo": 72,
+        "contava": 45,
+        "contato": 13,
+        "contasse": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "contenuto": {
+      "lemma": "contenuto",
+      "category": "control_concrete",
+      "forms": {
+        "contenuto": 2457,
+        "contenuti": 1005,
+        "contenuta": 591,
+        "contenute": 319
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "continente": {
+      "lemma": "continente",
+      "category": "control_concrete",
+      "forms": {
+        "continente": 4281,
+        "continenti": 1503
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "contrario": {
+      "lemma": "contrario",
+      "category": "control_concrete",
+      "forms": {
+        "contrario": 3172,
+        "contraria": 469,
+        "contrarie": 329,
+        "contrari": 318,
+        "contrarii": 2
+      },
+      "rule_only": [
+        "contrarii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "contributo": {
+      "lemma": "contributo",
+      "category": "target",
+      "forms": {
+        "contributo": 6152,
+        "contributi": 420,
+        "contribute": 37
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "costo": {
+      "lemma": "costo",
+      "category": "target",
+      "forms": {
+        "costa": 861,
+        "costo": 687,
+        "costi": 277,
+        "coste": 118
+      },
+      "rule_only": [
+        "costa",
+        "coste"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "costa",
+        "coste"
+      ]
+    },
+    "creatore": {
+      "lemma": "creatore",
+      "category": "target",
+      "forms": {
+        "creatore": 4765,
+        "creatori": 68
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cristo": {
+      "lemma": "cristo",
+      "category": "control_theo",
+      "forms": {
+        "cristo": 128246,
+        "cristi": 17,
+        "crista": 7
+      },
+      "rule_only": [
+        "crista",
+        "cristi"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "crista",
+        "cristi"
+      ]
+    },
+    "croce": {
+      "lemma": "croce",
+      "category": "control_theo",
+      "forms": {
+        "croce": 14711,
+        "croci": 282
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "crocifisso": {
+      "lemma": "crocifisso",
+      "category": "control_theo",
+      "forms": {
+        "crocifisso": 3561,
+        "crocifissi": 81,
+        "crocifissa": 50,
+        "crocifisse": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "crudele": {
+      "lemma": "crudele",
+      "category": "target",
+      "forms": {
+        "crudele": 315,
+        "crudeli": 143
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cupidigia": {
+      "lemma": "cupidigia",
+      "category": "target",
+      "forms": {
+        "cupidigia": 268,
+        "cupidigie": 44
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "danno": {
+      "lemma": "danno",
+      "category": "control_concrete",
+      "forms": {
+        "danno": 2734,
+        "danni": 744,
+        "danna": 2,
+        "danne": 1
+      },
+      "rule_only": [
+        "danna",
+        "danne"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "data": {
+      "lemma": "data",
+      "category": "control_concrete",
+      "forms": {
+        "dato": 13402,
+        "data": 3528,
+        "date": 1716,
+        "dati": 1051
+      },
+      "rule_only": [
+        "dati",
+        "dato"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "debito": {
+      "lemma": "debito",
+      "category": "control_concrete",
+      "forms": {
+        "debito": 795,
+        "debiti": 271,
+        "debita": 193,
+        "debite": 70
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "debole": {
+      "lemma": "debole",
+      "category": "target",
+      "forms": {
+        "deboli": 2175,
+        "debole": 1083
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "decreto": {
+      "lemma": "decreto",
+      "category": "control_concrete",
+      "forms": {
+        "decreto": 1582,
+        "decreti": 479,
+        "decreta": 36
+      },
+      "rule_only": [
+        "decreta"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "definizione": {
+      "lemma": "definizione",
+      "category": "control_concrete",
+      "forms": {
+        "definizione": 916,
+        "definizioni": 129
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "democrazia": {
+      "lemma": "democrazia",
+      "category": "target",
+      "forms": {
+        "democrazia": 731,
+        "democrazie": 41
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "denaro": {
+      "lemma": "denaro",
+      "category": "target",
+      "forms": {
+        "denaro": 1088,
+        "denari": 39
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "depositario": {
+      "lemma": "depositario",
+      "category": "target",
+      "forms": {
+        "depositaria": 152,
+        "depositari": 107,
+        "depositario": 59,
+        "depositarie": 12,
+        "depositarii": 1
+      },
+      "rule_only": [
+        "depositarii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "descrivere": {
+      "lemma": "descrivere",
+      "category": "control_concrete",
+      "forms": {
+        "descrive": 588,
+        "descritto": 405,
+        "descritta": 289,
+        "descrivere": 264,
+        "descrivono": 140,
+        "descritte": 71,
+        "descritti": 67,
+        "descrivendo": 50,
+        "descriveva": 35,
+        "descrivete": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dicembre": {
+      "lemma": "dicembre",
+      "category": "control_concrete",
+      "forms": {
+        "dicembre": 4360
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dichiarare": {
+      "lemma": "dichiarare",
+      "category": "control_concrete",
+      "forms": {
+        "dichiara": 515,
+        "dichiarato": 514,
+        "dichiarare": 290,
+        "dichiarò": 180,
+        "dichiariamo": 142,
+        "dichiarata": 115,
+        "dichiarando": 98,
+        "dichiarava": 93,
+        "dichiarano": 85,
+        "dichiarati": 75,
+        "dichiarammo": 36,
+        "dichiarate": 35,
+        "dichiari": 15,
+        "dichiaravano": 14,
+        "dichiarerò": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dieci": {
+      "lemma": "dieci",
+      "category": "control_concrete",
+      "forms": {
+        "dieci": 1337
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "difendere": {
+      "lemma": "difendere",
+      "category": "control_concrete",
+      "forms": {
+        "difesa": 3397,
+        "difendere": 2147,
+        "difende": 447,
+        "difeso": 261,
+        "difese": 204,
+        "difendendo": 169,
+        "difendono": 134,
+        "difenda": 101,
+        "difendete": 97,
+        "difesi": 87,
+        "difendiamo": 43,
+        "difendeva": 33,
+        "difenderà": 21,
+        "difenderanno": 8
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "differenza": {
+      "lemma": "differenza",
+      "category": "target",
+      "forms": {
+        "differenze": 1253,
+        "differenza": 903,
+        "differenzi": 3
+      },
+      "rule_only": [
+        "differenzi"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "differenzi"
+      ]
+    },
+    "difficoltà": {
+      "lemma": "difficoltà",
+      "category": "control_concrete",
+      "forms": {
+        "difficoltà": 9760
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dignitoso": {
+      "lemma": "dignitoso",
+      "category": "target",
+      "forms": {
+        "dignitosa": 307,
+        "dignitoso": 207,
+        "dignitose": 43,
+        "dignitosi": 21
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dignità": {
+      "lemma": "dignità",
+      "category": "target",
+      "forms": {
+        "dignità": 15038
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "diminuire": {
+      "lemma": "diminuire",
+      "category": "control_concrete",
+      "forms": {
+        "diminuire": 287,
+        "diminuisce": 186,
+        "diminuito": 92,
+        "diminuita": 83,
+        "diminuiscono": 53,
+        "diminuisca": 38,
+        "diminuendo": 37,
+        "diminuite": 20,
+        "diminuiscano": 19,
+        "diminuiti": 15,
+        "diminuirà": 13,
+        "diminuirebbe": 8,
+        "diminuiranno": 4,
+        "diminuiamo": 4,
+        "diminuisse": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dimostrare": {
+      "lemma": "dimostrare",
+      "category": "control_concrete",
+      "forms": {
+        "dimostra": 1547,
+        "dimostrato": 945,
+        "dimostrare": 780,
+        "dimostrano": 572,
+        "dimostrata": 234,
+        "dimostrate": 221,
+        "dimostrando": 195,
+        "dimostrò": 117,
+        "dimostri": 109,
+        "dimostrino": 55,
+        "dimostrerà": 52,
+        "dimostrati": 51,
+        "dimostrava": 35,
+        "dimostriamo": 21,
+        "dimostrammo": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dio": {
+      "lemma": "dio",
+      "category": "control_theo",
+      "forms": {
+        "di": 1325848,
+        "dio": 180855,
+        "die": 9675,
+        "dia": 1903,
+        "dii": 2
+      },
+      "rule_only": [
+        "di",
+        "dia",
+        "die",
+        "dii"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "di",
+        "dia",
+        "die"
+      ]
+    },
+    "diocesi": {
+      "lemma": "diocesi",
+      "category": "control_concrete",
+      "forms": {
+        "diocesi": 13301
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dipendenza": {
+      "lemma": "dipendenza",
+      "category": "target",
+      "forms": {
+        "dipendenza": 469,
+        "dipendenze": 180
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dipendere": {
+      "lemma": "dipendere",
+      "category": "target",
+      "forms": {
+        "dipende": 2089,
+        "dipendono": 439,
+        "dipenderà": 185,
+        "dipendente": 167,
+        "dipendere": 144,
+        "dipendesse": 34,
+        "dipenderanno": 19,
+        "dipeso": 9
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "direttore": {
+      "lemma": "direttore",
+      "category": "control_concrete",
+      "forms": {
+        "direttore": 1152,
+        "direttori": 464,
+        "direttrici": 82
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "diritto": {
+      "lemma": "diritto",
+      "category": "target",
+      "forms": {
+        "diritto": 11083,
+        "diritti": 9117,
+        "diritta": 49,
+        "diritte": 21
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "disagio": {
+      "lemma": "disagio",
+      "category": "target",
+      "forms": {
+        "disagio": 542,
+        "disagi": 506
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "discutere": {
+      "lemma": "discutere",
+      "category": "control_concrete",
+      "forms": {
+        "discutere": 340,
+        "discusso": 150,
+        "discute": 77,
+        "discutono": 59,
+        "discutendo": 48,
+        "discussa": 42,
+        "discutevano": 38,
+        "discutiamo": 23,
+        "discutete": 20,
+        "discuteva": 14,
+        "discutesse": 4,
+        "discutessero": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "disoccupazione": {
+      "lemma": "disoccupazione",
+      "category": "target",
+      "forms": {
+        "disoccupazione": 729,
+        "disoccupazioni": 1
+      },
+      "rule_only": [
+        "disoccupazioni"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "disparità": {
+      "lemma": "disparità",
+      "category": "target",
+      "forms": {
+        "disparità": 142
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "disposizione": {
+      "lemma": "disposizione",
+      "category": "control_concrete",
+      "forms": {
+        "disposizione": 2459,
+        "disposizioni": 1246
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "distanza": {
+      "lemma": "distanza",
+      "category": "target",
+      "forms": {
+        "distanza": 1073,
+        "distanze": 444
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "distribuire": {
+      "lemma": "distribuire",
+      "category": "control_concrete",
+      "forms": {
+        "distribuire": 170,
+        "distribuisce": 128,
+        "distribuiti": 99,
+        "distribuito": 93,
+        "distribuite": 59,
+        "distribuendo": 43,
+        "distribuita": 41,
+        "distribuì": 21,
+        "distribuiva": 10,
+        "distribuisca": 5,
+        "distribuisci": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "disuguaglianza": {
+      "lemma": "disuguaglianza",
+      "category": "target",
+      "forms": {
+        "disuguaglianze": 296,
+        "disuguaglianza": 150
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "disumano": {
+      "lemma": "disumano",
+      "category": "target",
+      "forms": {
+        "disumane": 116,
+        "disumano": 102,
+        "disumana": 98,
+        "disumani": 46
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "diverso": {
+      "lemma": "diverso",
+      "category": "control_concrete",
+      "forms": {
+        "diverse": 10080,
+        "diversi": 8258,
+        "diverso": 1667,
+        "diversa": 1318
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dividere": {
+      "lemma": "dividere",
+      "category": "control_concrete",
+      "forms": {
+        "diviso": 372,
+        "divide": 340,
+        "divisi": 306,
+        "dividere": 292,
+        "divisa": 246,
+        "divise": 126,
+        "dividevano": 38,
+        "divideva": 29,
+        "dividiamo": 12,
+        "dividerà": 5,
+        "divideremo": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "docente": {
+      "lemma": "docente",
+      "category": "control_concrete",
+      "forms": {
+        "docenti": 1021,
+        "docente": 268
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "documento": {
+      "lemma": "documento",
+      "category": "control_concrete",
+      "forms": {
+        "documento": 2337,
+        "documenti": 1884,
+        "documenta": 83
+      },
+      "rule_only": [
+        "documenta"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dolore": {
+      "lemma": "dolore",
+      "category": "target",
+      "forms": {
+        "dolore": 5319,
+        "dolori": 1242
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "domenica": {
+      "lemma": "domenica",
+      "category": "control_concrete",
+      "forms": {
+        "domenica": 11716,
+        "domenico": 565,
+        "domeniche": 201,
+        "domenici": 1
+      },
+      "rule_only": [
+        "domenici",
+        "domenico"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dominatore": {
+      "lemma": "dominatore",
+      "category": "target",
+      "forms": {
+        "dominatore": 80,
+        "dominatori": 68,
+        "dominatrice": 25
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "donna": {
+      "lemma": "donna",
+      "category": "target",
+      "forms": {
+        "donne": 10447,
+        "donna": 8595
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dottore": {
+      "lemma": "dottore",
+      "category": "control_concrete",
+      "forms": {
+        "dottore": 1046,
+        "dottori": 880,
+        "dottor": 315
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dubbio": {
+      "lemma": "dubbio",
+      "category": "control_concrete",
+      "forms": {
+        "dubbio": 3282,
+        "dubbi": 634,
+        "dubbia": 21,
+        "dubbie": 14
+      },
+      "rule_only": [
+        "dubbie"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dura": {
+      "lemma": "duro",
+      "category": "target",
+      "forms": {
+        "dura": 1168,
+        "duro": 589,
+        "dure": 372,
+        "duri": 227,
+        "durissima": 30,
+        "durissimo": 15,
+        "durissimi": 13
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "durare": {
+      "lemma": "durare",
+      "category": "control_concrete",
+      "forms": {
+        "dura": 1168,
+        "durata": 417,
+        "duri": 227,
+        "durare": 133,
+        "durerà": 97,
+        "durano": 96,
+        "durò": 54,
+        "durato": 50,
+        "dureranno": 20,
+        "durate": 10,
+        "durava": 9,
+        "durati": 8,
+        "durino": 8,
+        "duriamo": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "economia": {
+      "lemma": "economia",
+      "category": "target",
+      "forms": {
+        "economia": 3225,
+        "economie": 115
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "effetto": {
+      "lemma": "effetto",
+      "category": "control_concrete",
+      "forms": {
+        "effetti": 3725,
+        "effetto": 944
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "efficienza": {
+      "lemma": "efficienza",
+      "category": "target",
+      "forms": {
+        "efficienza": 651,
+        "efficienze": 1
+      },
+      "rule_only": [
+        "efficienze"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "elemento": {
+      "lemma": "elemento",
+      "category": "control_concrete",
+      "forms": {
+        "elementi": 2676,
+        "elemento": 1905,
+        "elementa": 2
+      },
+      "rule_only": [
+        "elementa"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "epoca": {
+      "lemma": "epoca",
+      "category": "control_concrete",
+      "forms": {
+        "epoca": 3630,
+        "epoche": 506,
+        "epoce": 8
+      },
+      "rule_only": [
+        "epoce"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "equità": {
+      "lemma": "equità",
+      "category": "target",
+      "forms": {
+        "equità": 490
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "errore": {
+      "lemma": "errore",
+      "category": "control_concrete",
+      "forms": {
+        "errori": 1346,
+        "errore": 1180
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "esagerato": {
+      "lemma": "esagerato",
+      "category": "target",
+      "forms": {
+        "esagerato": 96,
+        "esagerata": 53,
+        "esagerate": 18,
+        "esagerati": 16
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "esame": {
+      "lemma": "esame",
+      "category": "control_concrete",
+      "forms": {
+        "esame": 1403,
+        "esami": 115
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "esaminare": {
+      "lemma": "esaminare",
+      "category": "control_concrete",
+      "forms": {
+        "esaminare": 565,
+        "esaminato": 183,
+        "esaminate": 116,
+        "esamina": 107,
+        "esaminando": 84,
+        "esaminati": 73,
+        "esaminata": 55,
+        "esamini": 36,
+        "esaminino": 18,
+        "esaminerà": 18,
+        "esaminò": 8,
+        "esamineranno": 4,
+        "esaminasse": 3,
+        "esaminava": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "esistere": {
+      "lemma": "esistere",
+      "category": "control_concrete",
+      "forms": {
+        "esiste": 3232,
+        "esistono": 1210,
+        "esistenti": 777,
+        "esistere": 691,
+        "esistente": 487,
+        "esistesse": 163,
+        "esisteva": 145,
+        "esistevano": 65,
+        "esistita": 22
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "esterno": {
+      "lemma": "esterno",
+      "category": "control_concrete",
+      "forms": {
+        "esterno": 996,
+        "esterna": 446,
+        "esterne": 397,
+        "esterni": 326
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "estremo": {
+      "lemma": "estremo",
+      "category": "target",
+      "forms": {
+        "estremo": 808,
+        "estrema": 751,
+        "estremi": 518,
+        "estreme": 172
+      },
+      "rule_only": [
+        "estremi"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "eternità": {
+      "lemma": "eternità",
+      "category": "control_theo",
+      "forms": {
+        "eternità": 1499
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "età": {
+      "lemma": "età",
+      "category": "control_concrete",
+      "forms": {
+        "età": 3662
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "eucaristia": {
+      "lemma": "eucaristia",
+      "category": "control_theo",
+      "forms": {
+        "eucaristia": 10316,
+        "eucaristie": 6
+      },
+      "rule_only": [
+        "eucaristie"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "europa": {
+      "lemma": "europa",
+      "category": "control_concrete",
+      "forms": {
+        "europa": 7726,
+        "europe": 145
+      },
+      "rule_only": [
+        "europe"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "evangelista": {
+      "lemma": "evangelista",
+      "category": "control_theo",
+      "forms": {
+        "evangelista": 1650,
+        "evangelisti": 273,
+        "evangeliste": 1
+      },
+      "rule_only": [
+        "evangeliste"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fabbrica": {
+      "lemma": "fabbrica",
+      "category": "target",
+      "forms": {
+        "fabbrica": 251,
+        "fabbriche": 176,
+        "fabbrico": 1
+      },
+      "rule_only": [
+        "fabbrico"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "fabbrico"
+      ]
+    },
+    "falso": {
+      "lemma": "falso",
+      "category": "control_concrete",
+      "forms": {
+        "falsa": 542,
+        "false": 528,
+        "falso": 440,
+        "falsi": 431
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fame": {
+      "lemma": "fame",
+      "category": "control_concrete",
+      "forms": {
+        "fame": 3090,
+        "fami": 1
+      },
+      "rule_only": [
+        "fami"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "famiglia": {
+      "lemma": "famiglia",
+      "category": "target",
+      "forms": {
+        "famiglia": 28022,
+        "famiglie": 17364
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fase": {
+      "lemma": "fase",
+      "category": "control_concrete",
+      "forms": {
+        "fase": 1472,
+        "fasi": 439
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fatica": {
+      "lemma": "fatica",
+      "category": "target",
+      "forms": {
+        "fatica": 2848,
+        "fatiche": 1600,
+        "fatichi": 2,
+        "fatico": 1
+      },
+      "rule_only": [
+        "fatichi",
+        "fatico"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "fatichi",
+        "fatico"
+      ]
+    },
+    "fattore": {
+      "lemma": "fattore",
+      "category": "control_concrete",
+      "forms": {
+        "fattori": 760,
+        "fattore": 638
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "febbraio": {
+      "lemma": "febbraio",
+      "category": "control_concrete",
+      "forms": {
+        "febbraio": 3738
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "federazione": {
+      "lemma": "federazione",
+      "category": "control_concrete",
+      "forms": {
+        "federazione": 1068,
+        "federazioni": 72
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "filo": {
+      "lemma": "filo",
+      "category": "control_concrete",
+      "forms": {
+        "filo": 390,
+        "file": 246,
+        "fila": 174,
+        "fili": 123
+      },
+      "rule_only": [
+        "fila",
+        "file"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "finestra": {
+      "lemma": "finestra",
+      "category": "control_concrete",
+      "forms": {
+        "finestra": 274,
+        "finestre": 90
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fiume": {
+      "lemma": "fiume",
+      "category": "control_concrete",
+      "forms": {
+        "fiume": 690,
+        "fiumi": 315
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "foglia": {
+      "lemma": "foglia",
+      "category": "control_concrete",
+      "forms": {
+        "foglie": 76,
+        "foglio": 41,
+        "foglia": 16
+      },
+      "rule_only": [
+        "foglio"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "foglio"
+      ]
+    },
+    "forma": {
+      "lemma": "forma",
+      "category": "control_concrete",
+      "forms": {
+        "forma": 7667,
+        "forme": 6884,
+        "formi": 111,
+        "formo": 44
+      },
+      "rule_only": [
+        "formi",
+        "formo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "formula": {
+      "lemma": "formula",
+      "category": "control_concrete",
+      "forms": {
+        "formula": 952,
+        "formulo": 825,
+        "formule": 348,
+        "formuli": 3
+      },
+      "rule_only": [
+        "formuli",
+        "formulo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "forte": {
+      "lemma": "forte",
+      "category": "target",
+      "forms": {
+        "forte": 6655,
+        "forti": 2607,
+        "fortissimo": 46,
+        "fortes": 45
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fortuna": {
+      "lemma": "fortuna",
+      "category": "target",
+      "forms": {
+        "fortuna": 955,
+        "fortune": 76
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "francese": {
+      "lemma": "francese",
+      "category": "control_concrete",
+      "forms": {
+        "francese": 1928,
+        "francesi": 515
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "frase": {
+      "lemma": "frase",
+      "category": "control_concrete",
+      "forms": {
+        "frase": 977,
+        "frasi": 159
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fratelli": {
+      "lemma": "fratello",
+      "category": "target",
+      "forms": {
+        "fratelli": 49834,
+        "fratello": 6661,
+        "fratelle": 7
+      },
+      "rule_only": [
+        "fratelle"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "fratelle"
+      ]
+    },
+    "frequente": {
+      "lemma": "frequente",
+      "category": "control_concrete",
+      "forms": {
+        "frequente": 594,
+        "frequenti": 419,
+        "frequent": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fronte": {
+      "lemma": "fronte",
+      "category": "control_concrete",
+      "forms": {
+        "fronte": 8603,
+        "fronti": 132
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "frutta": {
+      "lemma": "frutta",
+      "category": "control_concrete",
+      "forms": {
+        "frutti": 6357,
+        "frutto": 6318,
+        "frutta": 13
+      },
+      "rule_only": [
+        "frutti",
+        "frutto"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "genitore": {
+      "lemma": "genitore",
+      "category": "control_concrete",
+      "forms": {
+        "genitori": 5644,
+        "genitrice": 178,
+        "genitore": 83
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "gennaio": {
+      "lemma": "gennaio",
+      "category": "control_concrete",
+      "forms": {
+        "gennaio": 4179
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "gesù": {
+      "lemma": "gesù",
+      "category": "control_theo",
+      "forms": {
+        "gesù": 86328
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "gioco": {
+      "lemma": "gioco",
+      "category": "control_concrete",
+      "forms": {
+        "gioco": 1188,
+        "gioca": 221,
+        "giochi": 207
+      },
+      "rule_only": [
+        "gioca"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "giogo": {
+      "lemma": "giogo",
+      "category": "target",
+      "forms": {
+        "giogo": 427,
+        "gioghi": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "giornale": {
+      "lemma": "giornale",
+      "category": "control_concrete",
+      "forms": {
+        "giornali": 334,
+        "giornale": 268
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "giorno": {
+      "lemma": "giorno",
+      "category": "control_concrete",
+      "forms": {
+        "giorno": 22129,
+        "giorni": 13266
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "giovedì": {
+      "lemma": "giovedì",
+      "category": "control_concrete",
+      "forms": {
+        "giovedì": 3676
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "giudice": {
+      "lemma": "giudice",
+      "category": "control_concrete",
+      "forms": {
+        "giudice": 1069,
+        "giudici": 448
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "giudizio": {
+      "lemma": "giudizio",
+      "category": "control_concrete",
+      "forms": {
+        "giudizio": 2744,
+        "giudizi": 455
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "giugno": {
+      "lemma": "giugno",
+      "category": "control_concrete",
+      "forms": {
+        "giugno": 4767
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "giustizia": {
+      "lemma": "giustizia",
+      "category": "target",
+      "forms": {
+        "giustizia": 16346,
+        "giustizie": 5
+      },
+      "rule_only": [
+        "giustizie"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "governo": {
+      "lemma": "governo",
+      "category": "target",
+      "forms": {
+        "governo": 3366,
+        "governi": 969,
+        "governa": 291
+      },
+      "rule_only": [
+        "governa"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "governa"
+      ]
+    },
+    "grado": {
+      "lemma": "grado",
+      "category": "control_concrete",
+      "forms": {
+        "grado": 4907,
+        "gradi": 445,
+        "grada": 9,
+        "grade": 4
+      },
+      "rule_only": [
+        "grada",
+        "grade"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "guadagno": {
+      "lemma": "guadagno",
+      "category": "target",
+      "forms": {
+        "guadagno": 361,
+        "guadagni": 129,
+        "guadagna": 80
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "guerra": {
+      "lemma": "guerra",
+      "category": "target",
+      "forms": {
+        "guerra": 7517,
+        "guerre": 1914,
+        "guerri": 18
+      },
+      "rule_only": [
+        "guerri"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "guerri"
+      ]
+    },
+    "imparare": {
+      "lemma": "imparare",
+      "category": "control_concrete",
+      "forms": {
+        "imparare": 2102,
+        "impariamo": 760,
+        "imparato": 741,
+        "imparate": 544,
+        "impara": 531,
+        "imparano": 205,
+        "imparando": 201,
+        "imparino": 199,
+        "impari": 152,
+        "imparò": 132,
+        "imparerà": 22,
+        "imparata": 21,
+        "imparati": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "impedire": {
+      "lemma": "impedire",
+      "category": "control_concrete",
+      "forms": {
+        "impedisce": 609,
+        "impedire": 480,
+        "impediscono": 372,
+        "impedito": 267,
+        "impediti": 167,
+        "impedisca": 72,
+        "impedite": 64,
+        "impedita": 63,
+        "impediva": 32,
+        "impedirà": 24,
+        "impediamo": 11,
+        "impedirebbe": 10
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "impegno": {
+      "lemma": "impegno",
+      "category": "target",
+      "forms": {
+        "impegno": 22053,
+        "impegni": 2162,
+        "impegna": 1117
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "imperialismo": {
+      "lemma": "imperialismo",
+      "category": "target",
+      "forms": {
+        "imperialismo": 49,
+        "imperialismi": 17
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "imprenditore": {
+      "lemma": "imprenditore",
+      "category": "target",
+      "forms": {
+        "imprenditori": 461,
+        "imprenditore": 149,
+        "imprenditrice": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "indifferenza": {
+      "lemma": "indifferenza",
+      "category": "target",
+      "forms": {
+        "indifferenza": 1822,
+        "indifferenze": 9
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "indigente": {
+      "lemma": "indigente",
+      "category": "target",
+      "forms": {
+        "indigenti": 185,
+        "indigente": 57
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "industria": {
+      "lemma": "industria",
+      "category": "target",
+      "forms": {
+        "industria": 586,
+        "industrie": 204,
+        "industrii": 1
+      },
+      "rule_only": [
+        "industrii"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "industrii"
+      ]
+    },
+    "ineguaglianze": {
+      "lemma": "ineguaglianze",
+      "category": "target",
+      "forms": {
+        "ineguaglianze": 38
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "inerzia": {
+      "lemma": "inerzia",
+      "category": "target",
+      "forms": {
+        "inerzia": 150,
+        "inerzie": 12
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "inferno": {
+      "lemma": "inferno",
+      "category": "control_theo",
+      "forms": {
+        "inferno": 259,
+        "inferni": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "informare": {
+      "lemma": "informare",
+      "category": "control_concrete",
+      "forms": {
+        "informato": 246,
+        "informare": 218,
+        "informati": 160,
+        "informa": 121,
+        "informata": 88,
+        "informano": 43,
+        "informate": 30,
+        "informi": 28,
+        "informando": 17,
+        "informava": 10,
+        "informino": 10,
+        "informò": 6,
+        "informerà": 5,
+        "informiamo": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ingiustizia": {
+      "lemma": "ingiustizia",
+      "category": "target",
+      "forms": {
+        "ingiustizia": 1696,
+        "ingiustizie": 981
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ingiusto": {
+      "lemma": "ingiusto",
+      "category": "target",
+      "forms": {
+        "ingiusto": 279,
+        "ingiusta": 270,
+        "ingiuste": 253,
+        "ingiusti": 141
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ingordo": {
+      "lemma": "ingordo",
+      "category": "target",
+      "forms": {
+        "ingordi": 4,
+        "ingorda": 3,
+        "ingordo": 0
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ingresso": {
+      "lemma": "ingresso",
+      "category": "control_concrete",
+      "forms": {
+        "ingresso": 747,
+        "ingressi": 15,
+        "ingressa": 1
+      },
+      "rule_only": [
+        "ingressa"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "inizio": {
+      "lemma": "inizio",
+      "category": "control_concrete",
+      "forms": {
+        "inizio": 10027,
+        "inizia": 1315,
+        "inizi": 1265,
+        "inizii": 3
+      },
+      "rule_only": [
+        "inizia",
+        "inizii"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "inizia"
+      ]
+    },
+    "insaziabile": {
+      "lemma": "insaziabile",
+      "category": "target",
+      "forms": {
+        "insaziabile": 92,
+        "insaziabili": 10
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "insegnante": {
+      "lemma": "insegnante",
+      "category": "control_concrete",
+      "forms": {
+        "insegnanti": 1498,
+        "insegnante": 240
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "insegnare": {
+      "lemma": "insegnare",
+      "category": "control_concrete",
+      "forms": {
+        "insegna": 4098,
+        "insegnare": 1590,
+        "insegnato": 1498,
+        "insegnano": 487,
+        "insegni": 460,
+        "insegnando": 398,
+        "insegnate": 334,
+        "insegnava": 299,
+        "insegnata": 263,
+        "insegnò": 209,
+        "insegnerà": 200,
+        "insegnino": 57,
+        "insegniamo": 31,
+        "insegnasse": 16
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "internazionale": {
+      "lemma": "internazionale",
+      "category": "target",
+      "forms": {
+        "internazionale": 8569,
+        "internazionali": 2488
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "interno": {
+      "lemma": "interno",
+      "category": "control_concrete",
+      "forms": {
+        "interno": 4495,
+        "interna": 754,
+        "interne": 351,
+        "interni": 263
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "interpretazione": {
+      "lemma": "interpretazione",
+      "category": "control_concrete",
+      "forms": {
+        "interpretazione": 1247,
+        "interpretazioni": 274
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "isola": {
+      "lemma": "isola",
+      "category": "control_concrete",
+      "forms": {
+        "isola": 1042,
+        "isole": 743,
+        "isoli": 10
+      },
+      "rule_only": [
+        "isoli"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "italia": {
+      "lemma": "italia",
+      "category": "control_concrete",
+      "forms": {
+        "italia": 6590,
+        "italie": 41,
+        "italii": 4
+      },
+      "rule_only": [
+        "italie",
+        "italii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lacrima": {
+      "lemma": "lacrima",
+      "category": "control_concrete",
+      "forms": {
+        "lacrime": 1184,
+        "lacrima": 88
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "largo": {
+      "lemma": "largo",
+      "category": "control_concrete",
+      "forms": {
+        "larga": 881,
+        "largo": 810,
+        "larghi": 120,
+        "larghe": 110,
+        "large": 93,
+        "largi": 1
+      },
+      "rule_only": [
+        "large",
+        "largi"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lato": {
+      "lemma": "lato",
+      "category": "control_concrete",
+      "forms": {
+        "lato": 1091,
+        "lati": 67,
+        "lata": 25,
+        "late": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "latte": {
+      "lemma": "latte",
+      "category": "control_concrete",
+      "forms": {
+        "latte": 98
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lavoratori": {
+      "lemma": "lavoratore",
+      "category": "target",
+      "forms": {
+        "lavoratori": 3108,
+        "lavoratore": 834,
+        "lavoratrici": 225,
+        "lavoratrice": 87
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lavoro": {
+      "lemma": "lavoro",
+      "category": "target",
+      "forms": {
+        "lavoro": 26038,
+        "lavori": 2774,
+        "lavora": 897
+      },
+      "rule_only": [
+        "lavora"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "lavora"
+      ]
+    },
+    "legge": {
+      "lemma": "legge",
+      "category": "target",
+      "forms": {
+        "legge": 9186,
+        "leggi": 2999
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "leggere": {
+      "lemma": "leggere",
+      "category": "control_concrete",
+      "forms": {
+        "legge": 9186,
+        "leggere": 1462,
+        "leggiamo": 1301,
+        "letto": 988,
+        "leggendo": 291,
+        "letta": 229,
+        "leggono": 118,
+        "leggeva": 62,
+        "leggeranno": 40,
+        "leggevano": 19
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "leggi": {
+      "lemma": "legge",
+      "category": "target",
+      "forms": {
+        "legge": 9186,
+        "leggi": 2999
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "legislatore": {
+      "lemma": "legislatore",
+      "category": "target",
+      "forms": {
+        "legislatore": 263,
+        "legislatori": 138,
+        "legislatrice": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lenire": {
+      "lemma": "lenire",
+      "category": "target",
+      "forms": {
+        "lenire": 150,
+        "lenisce": 23,
+        "lenisca": 7,
+        "lenito": 5,
+        "lenite": 5,
+        "lenirà": 2,
+        "leniti": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lettera": {
+      "lemma": "lettera",
+      "category": "control_concrete",
+      "forms": {
+        "lettera": 10193,
+        "lettere": 1899
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "letto": {
+      "lemma": "letto",
+      "category": "control_concrete",
+      "forms": {
+        "letto": 988,
+        "letta": 229,
+        "lette": 128,
+        "letti": 70
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lettura": {
+      "lemma": "lettura",
+      "category": "control_concrete",
+      "forms": {
+        "lettura": 3483,
+        "letture": 792
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "liberalismo": {
+      "lemma": "liberalismo",
+      "category": "target",
+      "forms": {
+        "liberalismo": 73,
+        "liberalismi": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "liberismo": {
+      "lemma": "liberismo",
+      "category": "target",
+      "forms": {
+        "liberismo": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "libertà": {
+      "lemma": "libertà",
+      "category": "target",
+      "forms": {
+        "libertà": 16641
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "libro": {
+      "lemma": "libro",
+      "category": "control_concrete",
+      "forms": {
+        "libro": 4035,
+        "libri": 1477,
+        "libre": 40,
+        "libra": 12
+      },
+      "rule_only": [
+        "libra",
+        "libre"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "libra",
+        "libre"
+      ]
+    },
+    "limite": {
+      "lemma": "limite",
+      "category": "control_concrete",
+      "forms": {
+        "limiti": 2574,
+        "limite": 808
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "liturgia": {
+      "lemma": "liturgia",
+      "category": "control_theo",
+      "forms": {
+        "liturgia": 10140,
+        "liturgie": 326,
+        "liturgii": 79,
+        "liturge": 1
+      },
+      "rule_only": [
+        "liturge"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "liturge"
+      ]
+    },
+    "livello": {
+      "lemma": "livello",
+      "category": "control_concrete",
+      "forms": {
+        "livello": 4317,
+        "livelli": 1401,
+        "livella": 6
+      },
+      "rule_only": [
+        "livella"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "locale": {
+      "lemma": "locale",
+      "category": "control_concrete",
+      "forms": {
+        "locali": 3246,
+        "locale": 2119
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "luglio": {
+      "lemma": "luglio",
+      "category": "control_concrete",
+      "forms": {
+        "luglio": 2314
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lunedì": {
+      "lemma": "lunedì",
+      "category": "control_concrete",
+      "forms": {
+        "lunedì": 2540
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lungo": {
+      "lemma": "lungo",
+      "category": "control_concrete",
+      "forms": {
+        "lungo": 6248,
+        "lunga": 2133,
+        "lungi": 896,
+        "lunghi": 722,
+        "lunghe": 267
+      },
+      "rule_only": [
+        "lungi"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "luogo": {
+      "lemma": "luogo",
+      "category": "control_concrete",
+      "forms": {
+        "luogo": 12522,
+        "luoghi": 4885
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lusso": {
+      "lemma": "lusso",
+      "category": "target",
+      "forms": {
+        "lusso": 177,
+        "lussi": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "macchina": {
+      "lemma": "macchina",
+      "category": "target",
+      "forms": {
+        "macchina": 244,
+        "macchine": 184
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "maestro": {
+      "lemma": "maestro",
+      "category": "control_concrete",
+      "forms": {
+        "maestro": 6127,
+        "maestri": 2302,
+        "maestra": 1013,
+        "maestre": 246
+      },
+      "rule_only": [
+        "maestre"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "maggio": {
+      "lemma": "maggio",
+      "category": "control_concrete",
+      "forms": {
+        "maggio": 6104
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "malattia": {
+      "lemma": "malattia",
+      "category": "control_concrete",
+      "forms": {
+        "malattia": 2244,
+        "malattie": 969
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "male": {
+      "lemma": "male",
+      "category": "target",
+      "forms": {
+        "male": 8793,
+        "mali": 1536,
+        "mal": 376
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "malessere": {
+      "lemma": "malessere",
+      "category": "target",
+      "forms": {
+        "malessere": 89,
+        "malesseri": 19
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mali": {
+      "lemma": "male",
+      "category": "target",
+      "forms": {
+        "male": 8793,
+        "mali": 1536,
+        "mal": 376
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mancare": {
+      "lemma": "mancare",
+      "category": "target",
+      "forms": {
+        "manca": 1885,
+        "mancano": 1399,
+        "mancare": 1322,
+        "mancherà": 618,
+        "manchi": 568,
+        "mancato": 454,
+        "mancate": 190,
+        "mancata": 154,
+        "mancati": 133,
+        "mancava": 117,
+        "mancasse": 106,
+        "mancarono": 97,
+        "mancando": 77
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mano": {
+      "lemma": "mano",
+      "category": "control_concrete",
+      "forms": {
+        "mani": 5973,
+        "mano": 4866,
+        "man": 444,
+        "mane": 24,
+        "mana": 6
+      },
+      "rule_only": [
+        "mana",
+        "mane"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "mana",
+        "mane"
+      ]
+    },
+    "mantenere": {
+      "lemma": "mantenere",
+      "category": "target",
+      "forms": {
+        "mantenere": 2127,
+        "mantiene": 516,
+        "mantenendo": 301,
+        "mantenga": 278,
+        "mantenuto": 277,
+        "mantenete": 214,
+        "mantenuta": 147,
+        "mantengano": 102,
+        "mantener": 73,
+        "mantenne": 58,
+        "mantenuti": 49,
+        "mantenute": 46,
+        "manteniamo": 46,
+        "mantenevano": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mare": {
+      "lemma": "mare",
+      "category": "control_concrete",
+      "forms": {
+        "mare": 1955,
+        "mar": 386,
+        "mando": 371,
+        "mari": 253,
+        "masse": 209
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "maria": {
+      "lemma": "maria",
+      "category": "control_theo",
+      "forms": {
+        "maria": 35790,
+        "marie": 1122,
+        "mario": 268,
+        "marii": 40
+      },
+      "rule_only": [
+        "marie",
+        "marii",
+        "mario"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "marie",
+        "marii",
+        "mario"
+      ]
+    },
+    "marito": {
+      "lemma": "marito",
+      "category": "target",
+      "forms": {
+        "marito": 749,
+        "mariti": 203,
+        "marita": 1
+      },
+      "rule_only": [
+        "marita"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "marita"
+      ]
+    },
+    "martedì": {
+      "lemma": "martedì",
+      "category": "control_concrete",
+      "forms": {
+        "martedì": 1601
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "martire": {
+      "lemma": "martire",
+      "category": "control_theo",
+      "forms": {
+        "martiri": 3354,
+        "martire": 1338
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "marzo": {
+      "lemma": "marzo",
+      "category": "control_concrete",
+      "forms": {
+        "marzo": 4774
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "materia": {
+      "lemma": "materia",
+      "category": "control_concrete",
+      "forms": {
+        "materia": 1910,
+        "materie": 437,
+        "materii": 3
+      },
+      "rule_only": [
+        "materii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mattina": {
+      "lemma": "mattina",
+      "category": "control_concrete",
+      "forms": {
+        "mattina": 1672,
+        "mattino": 641,
+        "mattine": 13
+      },
+      "rule_only": [
+        "mattino"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "medico": {
+      "lemma": "medico",
+      "category": "control_concrete",
+      "forms": {
+        "medici": 1029,
+        "medico": 849,
+        "medica": 410,
+        "mediche": 134,
+        "medice": 1
+      },
+      "rule_only": [
+        "medice"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "memoria": {
+      "lemma": "memoria",
+      "category": "control_concrete",
+      "forms": {
+        "memoria": 8304,
+        "memorie": 557
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mercato": {
+      "lemma": "mercato",
+      "category": "target",
+      "forms": {
+        "mercato": 779,
+        "mercati": 177
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mercoledì": {
+      "lemma": "mercoledì",
+      "category": "control_concrete",
+      "forms": {
+        "mercoledì": 4246
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mese": {
+      "lemma": "mese",
+      "category": "control_concrete",
+      "forms": {
+        "mese": 2761,
+        "mesi": 1716,
+        "mes": 454
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "messa": {
+      "lemma": "messa",
+      "category": "control_theo",
+      "forms": {
+        "messa": 7552,
+        "messo": 2237,
+        "messe": 1970,
+        "messi": 707
+      },
+      "rule_only": [
+        "messi",
+        "messo"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "messi",
+        "messo"
+      ]
+    },
+    "metodo": {
+      "lemma": "metodo",
+      "category": "control_concrete",
+      "forms": {
+        "metodi": 1480,
+        "metodo": 1270,
+        "metoda": 31
+      },
+      "rule_only": [
+        "metoda"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mezzi": {
+      "lemma": "mezzo",
+      "category": "target",
+      "forms": {
+        "mezzo": 15520,
+        "mezzi": 6215,
+        "mezze": 61,
+        "mezza": 53
+      },
+      "rule_only": [
+        "mezza"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "mezza"
+      ]
+    },
+    "migliorare": {
+      "lemma": "migliorare",
+      "category": "target",
+      "forms": {
+        "migliori": 2480,
+        "migliorare": 805,
+        "migliorato": 53,
+        "migliora": 47,
+        "migliorata": 35,
+        "migliorate": 34,
+        "migliorando": 25,
+        "migliorati": 16,
+        "migliorino": 16,
+        "migliorano": 14,
+        "migliorerà": 8
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "milano": {
+      "lemma": "milano",
+      "category": "control_concrete",
+      "forms": {
+        "milano": 1670,
+        "milani": 41,
+        "milane": 1
+      },
+      "rule_only": [
+        "milane",
+        "milani"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mille": {
+      "lemma": "mille",
+      "category": "control_concrete",
+      "forms": {
+        "mille": 1157,
+        "milli": 1
+      },
+      "rule_only": [
+        "milli"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "miseria": {
+      "lemma": "miseria",
+      "category": "target",
+      "forms": {
+        "miseria": 1733,
+        "miserie": 645
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "misurare": {
+      "lemma": "misurare",
+      "category": "control_concrete",
+      "forms": {
+        "misura": 4921,
+        "misurare": 294,
+        "misurato": 69,
+        "misurata": 56,
+        "misurate": 42,
+        "misurano": 24,
+        "misurati": 21,
+        "misurando": 20,
+        "misuriamo": 20,
+        "misurò": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "moderno": {
+      "lemma": "moderno",
+      "category": "control_concrete",
+      "forms": {
+        "moderna": 2507,
+        "moderno": 1964,
+        "moderni": 837,
+        "moderne": 682,
+        "modernissimo": 17
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "modo": {
+      "lemma": "modo",
+      "category": "control_concrete",
+      "forms": {
+        "modo": 43469,
+        "modi": 3196,
+        "moda": 528,
+        "mode": 179
+      },
+      "rule_only": [
+        "moda",
+        "mode"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "moda",
+        "mode"
+      ]
+    },
+    "moglie": {
+      "lemma": "moglie",
+      "category": "target",
+      "forms": {
+        "moglie": 922,
+        "mogli": 290
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "molti": {
+      "lemma": "molto",
+      "category": "target",
+      "forms": {
+        "molto": 20126,
+        "molti": 13898,
+        "molte": 7184,
+        "molta": 1035,
+        "moltissimo": 262
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "moltitudine": {
+      "lemma": "moltitudine",
+      "category": "target",
+      "forms": {
+        "moltitudine": 1091,
+        "moltitudini": 375
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "monarchia": {
+      "lemma": "monarchia",
+      "category": "target",
+      "forms": {
+        "monarchia": 23,
+        "monarchie": 7,
+        "monarchii": 1
+      },
+      "rule_only": [
+        "monarchii"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "monarchii"
+      ]
+    },
+    "montagna": {
+      "lemma": "montagna",
+      "category": "control_concrete",
+      "forms": {
+        "montagna": 882,
+        "montagne": 414
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "monte": {
+      "lemma": "monte",
+      "category": "control_concrete",
+      "forms": {
+        "monte": 2095,
+        "monti": 574
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "morale": {
+      "lemma": "morale",
+      "category": "target",
+      "forms": {
+        "morale": 10261,
+        "morali": 3740
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mostrare": {
+      "lemma": "mostrare",
+      "category": "control_concrete",
+      "forms": {
+        "mostra": 2452,
+        "mostrare": 1213,
+        "mostrato": 931,
+        "mostrano": 737,
+        "mostrando": 451,
+        "mostrò": 217,
+        "mostri": 197,
+        "mostrata": 110,
+        "mostrati": 92,
+        "mostrino": 91,
+        "mostrerà": 88,
+        "mostrava": 87,
+        "mostriamo": 42,
+        "mostrarono": 30,
+        "mostrasse": 19
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "motivo": {
+      "lemma": "motivo",
+      "category": "control_concrete",
+      "forms": {
+        "motivo": 6716,
+        "motivi": 2504,
+        "motiva": 43,
+        "motive": 5
+      },
+      "rule_only": [
+        "motive"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "muro": {
+      "lemma": "muro",
+      "category": "control_concrete",
+      "forms": {
+        "mura": 588,
+        "muri": 446,
+        "muro": 443,
+        "mure": 8
+      },
+      "rule_only": [
+        "mure"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "mure"
+      ]
+    },
+    "musica": {
+      "lemma": "musica",
+      "category": "control_concrete",
+      "forms": {
+        "musica": 1458,
+        "musiche": 59,
+        "musici": 14,
+        "musico": 1
+      },
+      "rule_only": [
+        "musici",
+        "musico"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "necessario": {
+      "lemma": "necessario",
+      "category": "target",
+      "forms": {
+        "necessario": 10036,
+        "necessaria": 3994,
+        "necessarie": 1805,
+        "necessari": 1713,
+        "necessarii": 4
+      },
+      "rule_only": [
+        "necessarii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "necessità": {
+      "lemma": "necessità",
+      "category": "target",
+      "forms": {
+        "necessità": 8866
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "neve": {
+      "lemma": "neve",
+      "category": "control_concrete",
+      "forms": {
+        "neve": 148,
+        "nevi": 25
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "nome": {
+      "lemma": "nome",
+      "category": "control_concrete",
+      "forms": {
+        "nome": 18437,
+        "nomi": 1021
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "nominare": {
+      "lemma": "nominare",
+      "category": "control_concrete",
+      "forms": {
+        "nomina": 519,
+        "nominato": 457,
+        "nominati": 299,
+        "nominare": 247,
+        "nominiamo": 69,
+        "nominò": 45,
+        "nominata": 38,
+        "nomini": 23,
+        "nominando": 16,
+        "nominava": 7,
+        "nominano": 5,
+        "nominari": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "norma": {
+      "lemma": "norma",
+      "category": "control_concrete",
+      "forms": {
+        "norme": 3016,
+        "norma": 1686
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "noto": {
+      "lemma": "noto",
+      "category": "control_concrete",
+      "forms": {
+        "noto": 1993,
+        "nota": 1888,
+        "note": 917,
+        "noti": 506,
+        "notissimo": 26
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "notte": {
+      "lemma": "notte",
+      "category": "control_concrete",
+      "forms": {
+        "notte": 3414,
+        "notti": 169
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "novembre": {
+      "lemma": "novembre",
+      "category": "control_concrete",
+      "forms": {
+        "novembre": 4796,
+        "novembri": 1
+      },
+      "rule_only": [
+        "novembri"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "novità": {
+      "lemma": "novità",
+      "category": "target",
+      "forms": {
+        "novità": 2351
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "numero": {
+      "lemma": "numero",
+      "category": "control_concrete",
+      "forms": {
+        "numero": 4945,
+        "numeri": 207,
+        "numere": 1,
+        "numera": 1
+      },
+      "rule_only": [
+        "numera",
+        "numere"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "numera",
+        "numere"
+      ]
+    },
+    "occasione": {
+      "lemma": "occasione",
+      "category": "control_concrete",
+      "forms": {
+        "occasione": 15605,
+        "occasioni": 1485
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "occhio": {
+      "lemma": "occhio",
+      "category": "control_concrete",
+      "forms": {
+        "occhi": 7225,
+        "occhio": 803,
+        "occhie": 1
+      },
+      "rule_only": [
+        "occhie"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "occhie"
+      ]
+    },
+    "occupazione": {
+      "lemma": "occupazione",
+      "category": "target",
+      "forms": {
+        "occupazione": 547,
+        "occupazioni": 382
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "offensivo": {
+      "lemma": "offensivo",
+      "category": "target",
+      "forms": {
+        "offensiva": 43,
+        "offensive": 42,
+        "offensivo": 27,
+        "offensivi": 11
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "oggetto": {
+      "lemma": "oggetto",
+      "category": "control_concrete",
+      "forms": {
+        "oggetto": 3020,
+        "oggetti": 252
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "omosessuale": {
+      "lemma": "omosessuale",
+      "category": "target",
+      "forms": {
+        "omosessuali": 32,
+        "omosessuale": 18
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "omosessualità": {
+      "lemma": "omosessualità",
+      "category": "target",
+      "forms": {
+        "omosessualità": 12
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "onda": {
+      "lemma": "onda",
+      "category": "control_concrete",
+      "forms": {
+        "onde": 886,
+        "onda": 273
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "operai": {
+      "lemma": "operaio",
+      "category": "target",
+      "forms": {
+        "operai": 2011,
+        "operaio": 492,
+        "operaia": 176,
+        "operaie": 103
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "opinione": {
+      "lemma": "opinione",
+      "category": "control_concrete",
+      "forms": {
+        "opinione": 1689,
+        "opinioni": 871
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "opportuno": {
+      "lemma": "opportuno",
+      "category": "control_concrete",
+      "forms": {
+        "opportuno": 1983,
+        "opportunamente": 1015,
+        "opportuna": 899,
+        "opportune": 711,
+        "opportuni": 427,
+        "opportunissimo": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "oppressione": {
+      "lemma": "oppressione",
+      "category": "target",
+      "forms": {
+        "oppressione": 654,
+        "oppressioni": 103
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "opprimere": {
+      "lemma": "opprimere",
+      "category": "target",
+      "forms": {
+        "opprimono": 104,
+        "opprimere": 47,
+        "opprimeva": 10,
+        "opprimendo": 7,
+        "opprimeranno": 1,
+        "opprimete": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "opzione": {
+      "lemma": "opzione",
+      "category": "target",
+      "forms": {
+        "opzione": 561,
+        "opzioni": 190
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ora": {
+      "lemma": "ora",
+      "category": "control_concrete",
+      "forms": {
+        "ora": 23038,
+        "ore": 1700,
+        "oro": 818,
+        "ori": 9
+      },
+      "rule_only": [
+        "ori",
+        "oro"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "organismo": {
+      "lemma": "organismo",
+      "category": "target",
+      "forms": {
+        "organismi": 1547,
+        "organismo": 874,
+        "organisme": 1
+      },
+      "rule_only": [
+        "organisme"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "organisme"
+      ]
+    },
+    "oriente": {
+      "lemma": "oriente",
+      "category": "control_concrete",
+      "forms": {
+        "oriente": 4073,
+        "orienti": 147
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "origine": {
+      "lemma": "origine",
+      "category": "control_concrete",
+      "forms": {
+        "origine": 4309,
+        "origini": 1548
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ospedale": {
+      "lemma": "ospedale",
+      "category": "control_concrete",
+      "forms": {
+        "ospedale": 1022,
+        "ospedali": 853
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ospite": {
+      "lemma": "ospite",
+      "category": "control_concrete",
+      "forms": {
+        "ospiti": 918,
+        "ospite": 364
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "osservare": {
+      "lemma": "osservare",
+      "category": "control_concrete",
+      "forms": {
+        "osservare": 1362,
+        "osserva": 654,
+        "osservato": 594,
+        "osservate": 273,
+        "osservando": 265,
+        "osserviamo": 202,
+        "osservano": 163,
+        "osservava": 133,
+        "osservata": 93,
+        "osservati": 87,
+        "osservino": 58,
+        "osserverò": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ottenere": {
+      "lemma": "ottenere",
+      "category": "control_concrete",
+      "forms": {
+        "ottenere": 1981,
+        "ottenga": 951,
+        "ottenuto": 556,
+        "ottiene": 375,
+        "ottenuti": 205,
+        "ottenuta": 158,
+        "ottenne": 147,
+        "ottengono": 103,
+        "ottenendo": 86,
+        "ottenute": 48,
+        "ottennero": 30,
+        "otteniamo": 30,
+        "otteneva": 9,
+        "ottenessero": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ottobre": {
+      "lemma": "ottobre",
+      "category": "control_concrete",
+      "forms": {
+        "ottobre": 5317
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pace": {
+      "lemma": "pace",
+      "category": "target",
+      "forms": {
+        "pace": 44346,
+        "paci": 31
+      },
+      "rule_only": [
+        "paci"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "padrone": {
+      "lemma": "padrone",
+      "category": "target",
+      "forms": {
+        "padrone": 1217,
+        "padroni": 485
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "paga": {
+      "lemma": "paga",
+      "category": "target",
+      "forms": {
+        "paga": 190,
+        "pago": 71,
+        "paghi": 60,
+        "paghe": 11,
+        "page": 3
+      },
+      "rule_only": [
+        "page",
+        "paghi",
+        "pago"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "page",
+        "paghi",
+        "pago"
+      ]
+    },
+    "pagare": {
+      "lemma": "pagare",
+      "category": "control_concrete",
+      "forms": {
+        "pagare": 387,
+        "pagano": 362,
+        "pagato": 304,
+        "paga": 190,
+        "pago": 71,
+        "pagando": 66,
+        "paghi": 60,
+        "pagati": 32,
+        "pagata": 30,
+        "pagò": 24,
+        "pagate": 20,
+        "paghiamo": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pagina": {
+      "lemma": "pagina",
+      "category": "control_concrete",
+      "forms": {
+        "pagina": 974,
+        "pagine": 929
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "palazzo": {
+      "lemma": "palazzo",
+      "category": "control_concrete",
+      "forms": {
+        "palazzo": 1063,
+        "palazzi": 140
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pane": {
+      "lemma": "pane",
+      "category": "control_concrete",
+      "forms": {
+        "pane": 5618,
+        "pani": 546
+      },
+      "rule_only": [
+        "pani"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "paradiso": {
+      "lemma": "paradiso",
+      "category": "target",
+      "forms": {
+        "paradiso": 852,
+        "paradisi": 57,
+        "paradise": 3
+      },
+      "rule_only": [
+        "paradise"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "paradise"
+      ]
+    },
+    "parroco": {
+      "lemma": "parroco",
+      "category": "control_concrete",
+      "forms": {
+        "parroco": 1920,
+        "parroci": 788,
+        "parrochi": 11
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "parte": {
+      "lemma": "parte",
+      "category": "control_concrete",
+      "forms": {
+        "parte": 30144,
+        "parti": 4673
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pensiero": {
+      "lemma": "pensiero",
+      "category": "control_concrete",
+      "forms": {
+        "pensiero": 13386,
+        "pensieri": 2794
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pericolo": {
+      "lemma": "pericolo",
+      "category": "control_concrete",
+      "forms": {
+        "pericolo": 2867,
+        "pericoli": 1676
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "periodo": {
+      "lemma": "periodo",
+      "category": "control_concrete",
+      "forms": {
+        "periodo": 4911,
+        "periodi": 563,
+        "periode": 5
+      },
+      "rule_only": [
+        "periode"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "permettere": {
+      "lemma": "permettere",
+      "category": "control_concrete",
+      "forms": {
+        "permette": 2697,
+        "permesso": 1531,
+        "permettere": 974,
+        "permettono": 727,
+        "permetta": 542,
+        "permetterà": 420,
+        "permettete": 387,
+        "permettano": 295,
+        "permetto": 273,
+        "permettendo": 191,
+        "permetteranno": 121,
+        "permetteva": 57,
+        "permessa": 33,
+        "permettesse": 31,
+        "permessi": 27,
+        "permetti": 20
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "persona": {
+      "lemma": "persona",
+      "category": "target",
+      "forms": {
+        "persone": 24191,
+        "persona": 19610
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pesante": {
+      "lemma": "pesante",
+      "category": "control_concrete",
+      "forms": {
+        "pesante": 502,
+        "pesanti": 295
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "peso": {
+      "lemma": "peso",
+      "category": "control_concrete",
+      "forms": {
+        "peso": 2055,
+        "pesi": 325,
+        "pesa": 176,
+        "pese": 2
+      },
+      "rule_only": [
+        "pesa",
+        "pese"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "piaceri": {
+      "lemma": "piacere",
+      "category": "target",
+      "forms": {
+        "piace": 2594,
+        "piacere": 2386,
+        "piacerebbe": 255,
+        "piaciuto": 254,
+        "piaceri": 226,
+        "piaceva": 104,
+        "piacciono": 74
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "piaga": {
+      "lemma": "piaga",
+      "category": "target",
+      "forms": {
+        "piaghe": 937,
+        "piaga": 500
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "piazza": {
+      "lemma": "piazza",
+      "category": "control_concrete",
+      "forms": {
+        "piazza": 4138,
+        "piazze": 201,
+        "piazzi": 2
+      },
+      "rule_only": [
+        "piazzi"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "piede": {
+      "lemma": "piede",
+      "category": "control_concrete",
+      "forms": {
+        "piedi": 2907,
+        "piede": 265
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pieno": {
+      "lemma": "pieno",
+      "category": "control_concrete",
+      "forms": {
+        "piena": 10253,
+        "pieno": 5262,
+        "pieni": 1174,
+        "piene": 515
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pietra": {
+      "lemma": "pietra",
+      "category": "control_concrete",
+      "forms": {
+        "pietro": 22716,
+        "pietra": 2236,
+        "pietre": 914,
+        "pietri": 3
+      },
+      "rule_only": [
+        "pietri",
+        "pietro"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "pietri",
+        "pietro"
+      ]
+    },
+    "pietà": {
+      "lemma": "pietà",
+      "category": "target",
+      "forms": {
+        "pietà": 4100
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pioggia": {
+      "lemma": "pioggia",
+      "category": "control_concrete",
+      "forms": {
+        "pioggia": 405,
+        "piogge": 82
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pochi": {
+      "lemma": "poco",
+      "category": "target",
+      "forms": {
+        "poco": 5961,
+        "pochi": 3227,
+        "poche": 1415,
+        "poca": 391,
+        "poci": 5
+      },
+      "rule_only": [
+        "poci"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "poci"
+      ]
+    },
+    "poesia": {
+      "lemma": "poesia",
+      "category": "control_concrete",
+      "forms": {
+        "poesia": 462,
+        "poesie": 51
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "politica": {
+      "lemma": "politica",
+      "category": "target",
+      "forms": {
+        "politica": 4494,
+        "politiche": 2494,
+        "politico": 2182,
+        "politici": 1937
+      },
+      "rule_only": [
+        "politici",
+        "politico"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "politici",
+        "politico"
+      ]
+    },
+    "ponte": {
+      "lemma": "ponte",
+      "category": "control_concrete",
+      "forms": {
+        "ponte": 561,
+        "ponti": 545
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "popolazione": {
+      "lemma": "popolazione",
+      "category": "target",
+      "forms": {
+        "popolazioni": 3045,
+        "popolazione": 2846
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "porta": {
+      "lemma": "porta",
+      "category": "control_concrete",
+      "forms": {
+        "porta": 10723,
+        "porte": 1976,
+        "porti": 1437,
+        "porto": 1381
+      },
+      "rule_only": [
+        "porti",
+        "porto"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "porti",
+        "porto"
+      ]
+    },
+    "possibile": {
+      "lemma": "possibile",
+      "category": "control_concrete",
+      "forms": {
+        "possibile": 10290,
+        "possibili": 894
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "poveri": {
+      "lemma": "povero",
+      "category": "target",
+      "forms": {
+        "poveri": 10796,
+        "povero": 2299,
+        "povera": 931,
+        "povere": 686
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "povero": {
+      "lemma": "povero",
+      "category": "target",
+      "forms": {
+        "poveri": 10796,
+        "povero": 2299,
+        "povera": 931,
+        "povere": 686
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "povertà": {
+      "lemma": "povertà",
+      "category": "target",
+      "forms": {
+        "povertà": 5518
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "preciso": {
+      "lemma": "preciso",
+      "category": "control_concrete",
+      "forms": {
+        "preciso": 702,
+        "precisa": 685,
+        "precise": 288,
+        "precisi": 222
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "preghiera": {
+      "lemma": "preghiera",
+      "category": "control_theo",
+      "forms": {
+        "preghiera": 37971,
+        "preghiere": 4617
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "premio": {
+      "lemma": "premio",
+      "category": "control_concrete",
+      "forms": {
+        "premio": 871,
+        "premi": 103,
+        "premia": 36,
+        "premie": 1
+      },
+      "rule_only": [
+        "premie"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "prepotenza": {
+      "lemma": "prepotenza",
+      "category": "target",
+      "forms": {
+        "prepotenza": 204,
+        "prepotenze": 20
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "prepotere": {
+      "lemma": "prepotere",
+      "category": "target",
+      "forms": {
+        "prepotere": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "presidente": {
+      "lemma": "presidente",
+      "category": "control_concrete",
+      "forms": {
+        "presidente": 8104,
+        "presidenti": 514
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "prete": {
+      "lemma": "prete",
+      "category": "control_concrete",
+      "forms": {
+        "preti": 1112,
+        "prete": 1020
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "produzione": {
+      "lemma": "produzione",
+      "category": "target",
+      "forms": {
+        "produzione": 1258,
+        "produzioni": 65
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "professione": {
+      "lemma": "professione",
+      "category": "target",
+      "forms": {
+        "professione": 3456,
+        "professioni": 357
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "profeta": {
+      "lemma": "profeta",
+      "category": "control_theo",
+      "forms": {
+        "profeta": 3307,
+        "profeti": 1788
+      },
+      "rule_only": [
+        "profeti"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "progresso": {
+      "lemma": "progresso",
+      "category": "target",
+      "forms": {
+        "progresso": 6121,
+        "progressi": 1162,
+        "progresse": 3
+      },
+      "rule_only": [
+        "progresse"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "progresse"
+      ]
+    },
+    "proletari": {
+      "lemma": "proletario",
+      "category": "target",
+      "forms": {
+        "proletari": 61,
+        "proletaria": 11,
+        "proletario": 9,
+        "proletarie": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "promozione": {
+      "lemma": "promozione",
+      "category": "target",
+      "forms": {
+        "promozione": 4801,
+        "promozioni": 12
+      },
+      "rule_only": [
+        "promozioni"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "proporzionale": {
+      "lemma": "proporzionale",
+      "category": "target",
+      "forms": {
+        "proporzionale": 39,
+        "proporzionali": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "proprietà": {
+      "lemma": "proprietà",
+      "category": "target",
+      "forms": {
+        "proprietà": 1132
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "prova": {
+      "lemma": "prova",
+      "category": "control_concrete",
+      "forms": {
+        "prova": 4832,
+        "prove": 2336,
+        "provo": 275,
+        "provi": 48
+      },
+      "rule_only": [
+        "provi",
+        "provo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pubblica": {
+      "lemma": "pubblico",
+      "category": "target",
+      "forms": {
+        "pubblica": 4191,
+        "pubblico": 1965,
+        "pubblici": 1131,
+        "pubbliche": 1090,
+        "pubblichi": 7
+      },
+      "rule_only": [
+        "pubblichi"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "pubblichi"
+      ]
+    },
+    "pubblicare": {
+      "lemma": "pubblicare",
+      "category": "control_concrete",
+      "forms": {
+        "pubblica": 4191,
+        "pubblicato": 506,
+        "pubblicata": 265,
+        "pubblicano": 193,
+        "pubblicati": 145,
+        "pubblicare": 133,
+        "pubblicate": 83,
+        "pubblicò": 53,
+        "pubblicando": 35,
+        "pubblichi": 7,
+        "pubblicarono": 7,
+        "pubblicasse": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pubblicazione": {
+      "lemma": "pubblicazione",
+      "category": "control_concrete",
+      "forms": {
+        "pubblicazione": 784,
+        "pubblicazioni": 331
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "punto": {
+      "lemma": "punto",
+      "category": "control_concrete",
+      "forms": {
+        "punto": 8862,
+        "punti": 2053,
+        "punta": 195,
+        "punte": 26
+      },
+      "rule_only": [
+        "punta",
+        "punte"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "quartiere": {
+      "lemma": "quartiere",
+      "category": "control_concrete",
+      "forms": {
+        "quartiere": 893,
+        "quartieri": 368
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "quarto": {
+      "lemma": "quarto",
+      "category": "control_concrete",
+      "forms": {
+        "quarto": 914,
+        "quarta": 438,
+        "quarti": 15,
+        "quarte": 3
+      },
+      "rule_only": [
+        "quarte"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "questione": {
+      "lemma": "questione",
+      "category": "control_concrete",
+      "forms": {
+        "questione": 3545,
+        "questioni": 3110
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "radio": {
+      "lemma": "radio",
+      "category": "control_concrete",
+      "forms": {
+        "radio": 1993,
+        "radia": 40,
+        "radi": 7
+      },
+      "rule_only": [
+        "radi",
+        "radia"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ragazzo": {
+      "lemma": "ragazzo",
+      "category": "control_concrete",
+      "forms": {
+        "ragazzi": 3992,
+        "ragazze": 1167,
+        "ragazzo": 591,
+        "ragazza": 379
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "rapido": {
+      "lemma": "rapido",
+      "category": "control_concrete",
+      "forms": {
+        "rapida": 378,
+        "rapido": 353,
+        "rapidi": 231,
+        "rapide": 110
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "rapporto": {
+      "lemma": "rapporto",
+      "category": "target",
+      "forms": {
+        "rapporto": 6319,
+        "rapporti": 5038,
+        "rapporta": 18,
+        "rapporte": 3
+      },
+      "rule_only": [
+        "rapporta",
+        "rapporte"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "rapporta",
+        "rapporte"
+      ]
+    },
+    "redenzione": {
+      "lemma": "redenzione",
+      "category": "control_theo",
+      "forms": {
+        "redenzione": 5870
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "regione": {
+      "lemma": "regione",
+      "category": "control_concrete",
+      "forms": {
+        "regione": 3935,
+        "regioni": 2997
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "remunerazione": {
+      "lemma": "remunerazione",
+      "category": "target",
+      "forms": {
+        "remunerazione": 55,
+        "remunerazioni": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "repubblica": {
+      "lemma": "repubblica",
+      "category": "control_concrete",
+      "forms": {
+        "repubblica": 3108,
+        "repubbliche": 53
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "responsabilità": {
+      "lemma": "responsabilità",
+      "category": "target",
+      "forms": {
+        "responsabilità": 12618
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "resurrezione": {
+      "lemma": "resurrezione",
+      "category": "control_theo",
+      "forms": {
+        "resurrezione": 612
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "rete": {
+      "lemma": "rete",
+      "category": "control_concrete",
+      "forms": {
+        "rete": 1048,
+        "reti": 606
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ricchezza": {
+      "lemma": "ricchezza",
+      "category": "target",
+      "forms": {
+        "ricchezza": 5089,
+        "ricchezze": 2377
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ricco": {
+      "lemma": "ricco",
+      "category": "target",
+      "forms": {
+        "ricco": 2985,
+        "ricca": 2544,
+        "ricchi": 1508,
+        "ricche": 575,
+        "ricci": 188,
+        "ricchissimi": 18
+      },
+      "rule_only": [
+        "ricci"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "ricci"
+      ]
+    },
+    "ricevere": {
+      "lemma": "ricevere",
+      "category": "control_concrete",
+      "forms": {
+        "ricevuto": 6111,
+        "ricevere": 3655,
+        "riceve": 1723,
+        "ricevuta": 1244,
+        "ricevono": 911,
+        "ricevete": 650,
+        "riceviamo": 626,
+        "ricevuti": 585,
+        "ricevette": 394,
+        "ricevendo": 331,
+        "ricevo": 255,
+        "ricevano": 238,
+        "ricevi": 78,
+        "riceveremo": 42,
+        "riceverò": 9
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "richiedere": {
+      "lemma": "richiedere",
+      "category": "control_concrete",
+      "forms": {
+        "richiede": 3990,
+        "richiesta": 1609,
+        "richiedono": 981,
+        "richieste": 865,
+        "richiesto": 813,
+        "richiesti": 209,
+        "richiedere": 171,
+        "richiederà": 115,
+        "richieda": 106,
+        "richiedeva": 67,
+        "richiederebbe": 34,
+        "richiedendo": 33,
+        "richiedesse": 18,
+        "richiedete": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "riconoscere": {
+      "lemma": "riconoscere",
+      "category": "control_concrete",
+      "forms": {
+        "riconoscere": 4685,
+        "riconosce": 1653,
+        "riconosciuto": 1591,
+        "riconosciuta": 769,
+        "riconosciamo": 715,
+        "riconoscendo": 689,
+        "riconoscono": 670,
+        "riconosciuti": 514,
+        "riconosciute": 207,
+        "riconoscano": 195,
+        "riconoscete": 192,
+        "riconosceva": 109,
+        "riconoscerà": 62,
+        "riconoscevano": 44
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ridondanza": {
+      "lemma": "ridondanza",
+      "category": "target",
+      "forms": {
+        "ridondanza": 6,
+        "ridondanze": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ridurre": {
+      "lemma": "ridurre",
+      "category": "target",
+      "forms": {
+        "ridurre": 725,
+        "riduce": 378,
+        "ridotto": 323,
+        "ridotta": 244,
+        "ridotti": 134,
+        "ridotte": 96,
+        "riducendo": 64,
+        "ridurrebbe": 33,
+        "ridusse": 14,
+        "ridurrà": 10,
+        "ridurranno": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ripartizione": {
+      "lemma": "ripartizione",
+      "category": "target",
+      "forms": {
+        "ripartizione": 127,
+        "ripartizioni": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "riposo": {
+      "lemma": "riposo",
+      "category": "control_concrete",
+      "forms": {
+        "riposo": 1310,
+        "riposa": 281,
+        "riposi": 46,
+        "ripose": 10
+      },
+      "rule_only": [
+        "ripose"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "risparmio": {
+      "lemma": "risparmio",
+      "category": "target",
+      "forms": {
+        "risparmio": 170,
+        "risparmia": 97,
+        "risparmi": 71
+      },
+      "rule_only": [
+        "risparmia"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "risparmia"
+      ]
+    },
+    "risultato": {
+      "lemma": "risultato",
+      "category": "control_concrete",
+      "forms": {
+        "risultati": 1779,
+        "risultato": 1185,
+        "risultata": 29,
+        "risultate": 10
+      },
+      "rule_only": [
+        "risultata",
+        "risultate"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ritmo": {
+      "lemma": "ritmo",
+      "category": "control_concrete",
+      "forms": {
+        "ritmo": 588,
+        "ritmi": 256,
+        "ritma": 4
+      },
+      "rule_only": [
+        "ritma"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "rivendicare": {
+      "lemma": "rivendicare",
+      "category": "target",
+      "forms": {
+        "rivendicare": 181,
+        "rivendica": 129,
+        "rivendicato": 50,
+        "rivendicano": 34,
+        "rivendicando": 29,
+        "rivendicata": 25,
+        "rivendicate": 14,
+        "rivendicò": 11,
+        "rivendichi": 10,
+        "rivendicati": 9,
+        "rivendicava": 9
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "rivendicazione": {
+      "lemma": "rivendicazione",
+      "category": "target",
+      "forms": {
+        "rivendicazioni": 126,
+        "rivendicazione": 101
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "roma": {
+      "lemma": "roma",
+      "category": "control_concrete",
+      "forms": {
+        "roma": 24956,
+        "rome": 1598,
+        "romo": 2
+      },
+      "rule_only": [
+        "rome",
+        "romo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ruolo": {
+      "lemma": "ruolo",
+      "category": "target",
+      "forms": {
+        "ruolo": 5389,
+        "ruoli": 330
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sabato": {
+      "lemma": "sabato",
+      "category": "control_concrete",
+      "forms": {
+        "sabato": 4588,
+        "sabati": 11
+      },
+      "rule_only": [
+        "sabati"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sabbia": {
+      "lemma": "sabbia",
+      "category": "control_concrete",
+      "forms": {
+        "sabbia": 129,
+        "sabbie": 45,
+        "sabbio": 3
+      },
+      "rule_only": [
+        "sabbio"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "sabbio"
+      ]
+    },
+    "sacramento": {
+      "lemma": "sacramento",
+      "category": "control_theo",
+      "forms": {
+        "sacramento": 8843,
+        "sacramenti": 4004,
+        "sacramenta": 8
+      },
+      "rule_only": [
+        "sacramenta"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "sacramenta"
+      ]
+    },
+    "sala": {
+      "lemma": "sala",
+      "category": "control_concrete",
+      "forms": {
+        "sala": 2267,
+        "sale": 1848,
+        "sali": 22
+      },
+      "rule_only": [
+        "sali"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "salario": {
+      "lemma": "salario",
+      "category": "target",
+      "forms": {
+        "salario": 252,
+        "salari": 59,
+        "salaria": 10
+      },
+      "rule_only": [
+        "salari",
+        "salaria"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "salaria"
+      ]
+    },
+    "salire": {
+      "lemma": "salire",
+      "category": "control_concrete",
+      "forms": {
+        "saluto": 39654,
+        "sale": 1848,
+        "salire": 614,
+        "salita": 172,
+        "salgono": 171,
+        "salito": 143,
+        "salì": 105,
+        "saliti": 69,
+        "salirà": 32,
+        "saliranno": 12
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sangue": {
+      "lemma": "sangue",
+      "category": "target",
+      "forms": {
+        "sangue": 6751
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "santuario": {
+      "lemma": "santuario",
+      "category": "control_concrete",
+      "forms": {
+        "santuario": 3619,
+        "santuari": 1042,
+        "santuarii": 1
+      },
+      "rule_only": [
+        "santuarii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "scendere": {
+      "lemma": "scendere",
+      "category": "control_concrete",
+      "forms": {
+        "scendere": 428,
+        "scende": 376,
+        "scenderà": 233,
+        "sceso": 161,
+        "scese": 116,
+        "scendono": 68,
+        "scendendo": 64,
+        "scendeva": 42,
+        "scesa": 32,
+        "scesi": 21,
+        "scendesse": 9,
+        "scendevo": 4,
+        "scenderebbe": 3,
+        "scendessero": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "schema": {
+      "lemma": "schema",
+      "category": "control_concrete",
+      "forms": {
+        "schemi": 289,
+        "schema": 185
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "scienza": {
+      "lemma": "scienza",
+      "category": "target",
+      "forms": {
+        "scienza": 4974,
+        "scienze": 2150
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "scienziato": {
+      "lemma": "scienziato",
+      "category": "target",
+      "forms": {
+        "scienziati": 538,
+        "scienziato": 217,
+        "scienziate": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "scrittura": {
+      "lemma": "scrittura",
+      "category": "control_theo",
+      "forms": {
+        "scrittura": 3445,
+        "scritture": 1451
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "scrivere": {
+      "lemma": "scrivere",
+      "category": "control_concrete",
+      "forms": {
+        "scritto": 2760,
+        "scrive": 2392,
+        "scritti": 1288,
+        "scriveva": 1010,
+        "scritta": 720,
+        "scrivere": 635,
+        "scrisse": 622,
+        "scrivendo": 303,
+        "scritte": 298,
+        "scrivo": 100,
+        "scrivono": 77,
+        "scriviamo": 34,
+        "scrivete": 29
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "secolo": {
+      "lemma": "secolo",
+      "category": "control_concrete",
+      "forms": {
+        "secoli": 8522,
+        "secolo": 5805
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sedia": {
+      "lemma": "sedia",
+      "category": "control_concrete",
+      "forms": {
+        "sedia": 27,
+        "sedie": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "segretario": {
+      "lemma": "segretario",
+      "category": "control_concrete",
+      "forms": {
+        "segretario": 2151,
+        "segretari": 119,
+        "segretaria": 40,
+        "segretarie": 11,
+        "segretarii": 1
+      },
+      "rule_only": [
+        "segretaria",
+        "segretarie",
+        "segretarii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sera": {
+      "lemma": "sera",
+      "category": "control_concrete",
+      "forms": {
+        "sera": 2416,
+        "seri": 273,
+        "sere": 21,
+        "sero": 4
+      },
+      "rule_only": [
+        "seri",
+        "sero"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "seri",
+        "sero"
+      ]
+    },
+    "serie": {
+      "lemma": "serie",
+      "category": "control_concrete",
+      "forms": {
+        "serie": 1270
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "servi": {
+      "lemma": "servo",
+      "category": "target",
+      "forms": {
+        "servo": 3060,
+        "serve": 2299,
+        "servi": 1562,
+        "serva": 1235
+      },
+      "rule_only": [
+        "serve"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "serve"
+      ]
+    },
+    "servile": {
+      "lemma": "servile",
+      "category": "target",
+      "forms": {
+        "servile": 82,
+        "servili": 19
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sesso": {
+      "lemma": "sesso",
+      "category": "target",
+      "forms": {
+        "sesso": 287,
+        "sessi": 105,
+        "sessa": 15
+      },
+      "rule_only": [
+        "sessa"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "sessa"
+      ]
+    },
+    "seta": {
+      "lemma": "seta",
+      "category": "control_concrete",
+      "forms": {
+        "sete": 1956,
+        "seta": 32,
+        "seto": 1
+      },
+      "rule_only": [
+        "seto"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sete": {
+      "lemma": "sete",
+      "category": "target",
+      "forms": {
+        "sete": 1956
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "settembre": {
+      "lemma": "settembre",
+      "category": "control_concrete",
+      "forms": {
+        "settembre": 4672
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "settimana": {
+      "lemma": "settimana",
+      "category": "control_concrete",
+      "forms": {
+        "settimana": 3128,
+        "settimane": 911
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sfrenata": {
+      "lemma": "sfrenato",
+      "category": "target",
+      "forms": {
+        "sfrenata": 143,
+        "sfrenato": 96,
+        "sfrenate": 24,
+        "sfrenati": 15
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sicuro": {
+      "lemma": "sicuro",
+      "category": "control_concrete",
+      "forms": {
+        "sicuro": 2283,
+        "sicura": 1672,
+        "sicuri": 1017,
+        "sicure": 321
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "silenzio": {
+      "lemma": "silenzio",
+      "category": "target",
+      "forms": {
+        "silenzio": 3636,
+        "silenzi": 79,
+        "silenzia": 2
+      },
+      "rule_only": [
+        "silenzi",
+        "silenzia"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "silenzia"
+      ]
+    },
+    "simile": {
+      "lemma": "simile",
+      "category": "control_concrete",
+      "forms": {
+        "simile": 2571,
+        "simili": 1895
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sindacato": {
+      "lemma": "sindacato",
+      "category": "target",
+      "forms": {
+        "sindacati": 180,
+        "sindacato": 147
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sistema": {
+      "lemma": "sistema",
+      "category": "control_concrete",
+      "forms": {
+        "sistema": 2073,
+        "sistemi": 983
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sociale": {
+      "lemma": "sociale",
+      "category": "target",
+      "forms": {
+        "sociale": 19794,
+        "sociali": 8033
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "socialismo": {
+      "lemma": "socialismo",
+      "category": "target",
+      "forms": {
+        "socialismo": 121
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sogno": {
+      "lemma": "sogno",
+      "category": "control_concrete",
+      "forms": {
+        "sogno": 966,
+        "sogni": 870,
+        "sogna": 95
+      },
+      "rule_only": [
+        "sogna"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "solidarietà": {
+      "lemma": "solidarietà",
+      "category": "target",
+      "forms": {
+        "solidarietà": 11145
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "somma": {
+      "lemma": "somma",
+      "category": "control_concrete",
+      "forms": {
+        "sommo": 2876,
+        "somma": 1074,
+        "sommi": 399,
+        "somme": 115
+      },
+      "rule_only": [
+        "sommo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sorelle": {
+      "lemma": "sorella",
+      "category": "target",
+      "forms": {
+        "sorelle": 22629,
+        "sorella": 1088,
+        "sorelli": 2
+      },
+      "rule_only": [
+        "sorelli"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "sorelli"
+      ]
+    },
+    "sorgente": {
+      "lemma": "sorgente",
+      "category": "control_concrete",
+      "forms": {
+        "sorgente": 3454,
+        "sorgenti": 705
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sottomettersi": {
+      "lemma": "sottomettere",
+      "category": "target",
+      "forms": {
+        "sottomesso": 208,
+        "sottomettere": 137,
+        "sottomessi": 130,
+        "sottomettersi": 122,
+        "sottomessa": 104,
+        "sottomettono": 44,
+        "sottomesse": 44,
+        "sottomettendo": 10,
+        "sottomettevano": 3,
+        "sottometteva": 3,
+        "sottometteranno": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "spazio": {
+      "lemma": "spazio",
+      "category": "control_concrete",
+      "forms": {
+        "spazio": 3373,
+        "spazi": 944,
+        "spazia": 33
+      },
+      "rule_only": [
+        "spazia"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "specchio": {
+      "lemma": "specchio",
+      "category": "control_concrete",
+      "forms": {
+        "specchio": 567,
+        "specchi": 25,
+        "specchia": 11
+      },
+      "rule_only": [
+        "specchi",
+        "specchia"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "speculatore": {
+      "lemma": "speculatore",
+      "category": "target",
+      "forms": {
+        "speculatori": 13,
+        "speculatore": 11
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "spesso": {
+      "lemma": "spesso",
+      "category": "control_concrete",
+      "forms": {
+        "spesso": 12052,
+        "spesse": 46,
+        "spessa": 5,
+        "spessi": 2
+      },
+      "rule_only": [
+        "spessa",
+        "spesse",
+        "spessi"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "spiegare": {
+      "lemma": "spiegare",
+      "category": "control_concrete",
+      "forms": {
+        "spiegato": 1649,
+        "spiega": 1205,
+        "spiegare": 730,
+        "spiegano": 143,
+        "spiegava": 133,
+        "spiegando": 123,
+        "spiegata": 90,
+        "spiegò": 89,
+        "spieghi": 38,
+        "spiego": 26,
+        "spiegati": 26,
+        "spiegherà": 19,
+        "spiegavano": 16,
+        "spieghino": 13,
+        "spiegasse": 8
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "spiegazione": {
+      "lemma": "spiegazione",
+      "category": "control_concrete",
+      "forms": {
+        "spiegazione": 533,
+        "spiegazioni": 180
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "spingere": {
+      "lemma": "spingere",
+      "category": "control_concrete",
+      "forms": {
+        "spinge": 1995,
+        "spinta": 697,
+        "spinto": 596,
+        "spinti": 524,
+        "spingono": 358,
+        "spingere": 321,
+        "spinse": 186,
+        "spingeva": 75,
+        "spingendo": 71
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "spirito": {
+      "lemma": "spirito",
+      "category": "control_theo",
+      "forms": {
+        "spirito": 60161,
+        "spiriti": 1035
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "stabile": {
+      "lemma": "stabile",
+      "category": "control_concrete",
+      "forms": {
+        "stabile": 1076,
+        "stabili": 240
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "stabilire": {
+      "lemma": "stabilire",
+      "category": "control_concrete",
+      "forms": {
+        "stabilito": 1411,
+        "stabilire": 1248,
+        "stabilisce": 416,
+        "stabilita": 376,
+        "stabilite": 375,
+        "stabiliti": 342,
+        "stabilì": 151,
+        "stabilendo": 137,
+        "stabiliscono": 99,
+        "stabilisca": 80,
+        "stabilirono": 42,
+        "stabilirò": 9
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "stagione": {
+      "lemma": "stagione",
+      "category": "control_concrete",
+      "forms": {
+        "stagione": 590,
+        "stagioni": 129
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "stampa": {
+      "lemma": "stampa",
+      "category": "control_concrete",
+      "forms": {
+        "stampa": 1107,
+        "stampo": 46,
+        "stampe": 26,
+        "stampi": 1
+      },
+      "rule_only": [
+        "stampi",
+        "stampo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "stipendio": {
+      "lemma": "stipendio",
+      "category": "target",
+      "forms": {
+        "stipendio": 67,
+        "stipendi": 31,
+        "stipendia": 1
+      },
+      "rule_only": [
+        "stipendia"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "stipendia"
+      ]
+    },
+    "strada": {
+      "lemma": "strada",
+      "category": "control_concrete",
+      "forms": {
+        "strada": 8075,
+        "strade": 2378
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "strettezza": {
+      "lemma": "strettezza",
+      "category": "target",
+      "forms": {
+        "strettezze": 58,
+        "strettezza": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "stretto": {
+      "lemma": "stretto",
+      "category": "control_concrete",
+      "forms": {
+        "stretta": 1384,
+        "stretto": 1027,
+        "stretti": 630,
+        "strette": 108
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "stridente": {
+      "lemma": "stridente",
+      "category": "target",
+      "forms": {
+        "stridente": 41,
+        "stridenti": 40
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "struttura": {
+      "lemma": "struttura",
+      "category": "target",
+      "forms": {
+        "strutture": 3069,
+        "struttura": 1792,
+        "strutturi": 1
+      },
+      "rule_only": [
+        "strutturi"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "strutturi"
+      ]
+    },
+    "studente": {
+      "lemma": "studente",
+      "category": "control_concrete",
+      "forms": {
+        "studenti": 3270,
+        "studente": 252,
+        "studentesse": 160
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "studio": {
+      "lemma": "studio",
+      "category": "control_concrete",
+      "forms": {
+        "studio": 5492,
+        "studi": 3344,
+        "studia": 254,
+        "studii": 9
+      },
+      "rule_only": [
+        "studia",
+        "studii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sussidiarietà": {
+      "lemma": "sussidiarietà",
+      "category": "target",
+      "forms": {
+        "sussidiarietà": 300
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sviluppo": {
+      "lemma": "sviluppo",
+      "category": "target",
+      "forms": {
+        "sviluppo": 12102,
+        "sviluppi": 925,
+        "sviluppa": 877
+      },
+      "rule_only": [
+        "sviluppa"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "sviluppa"
+      ]
+    },
+    "tappa": {
+      "lemma": "tappa",
+      "category": "control_concrete",
+      "forms": {
+        "tappa": 1339,
+        "tappe": 786
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tavolo": {
+      "lemma": "tavolo",
+      "category": "control_concrete",
+      "forms": {
+        "tavola": 444,
+        "tavolo": 129,
+        "tavole": 122,
+        "tavoli": 13
+      },
+      "rule_only": [
+        "tavole"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "tavole"
+      ]
+    },
+    "tedesco": {
+      "lemma": "tedesco",
+      "category": "control_concrete",
+      "forms": {
+        "tedesca": 1684,
+        "tedeschi": 392,
+        "tedesco": 285,
+        "tedesche": 48
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "televisione": {
+      "lemma": "televisione",
+      "category": "control_concrete",
+      "forms": {
+        "televisione": 947,
+        "tv": 78,
+        "televisioni": 28
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tenda": {
+      "lemma": "tenda",
+      "category": "control_concrete",
+      "forms": {
+        "tende": 1617,
+        "tenda": 349,
+        "tendi": 34,
+        "tendo": 19
+      },
+      "rule_only": [
+        "tendi",
+        "tendo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "terminare": {
+      "lemma": "terminare",
+      "category": "control_concrete",
+      "forms": {
+        "terminato": 283,
+        "terminare": 273,
+        "termina": 229,
+        "terminata": 121,
+        "terminando": 86,
+        "terminerà": 36,
+        "terminano": 35,
+        "termino": 35,
+        "terminò": 32,
+        "terminati": 26,
+        "terminate": 19,
+        "terminava": 17,
+        "terminasse": 6,
+        "terminino": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "terra": {
+      "lemma": "terra",
+      "category": "target",
+      "forms": {
+        "terra": 25867,
+        "terre": 2024
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "terreni": {
+      "lemma": "terreno",
+      "category": "target",
+      "forms": {
+        "terrena": 2354,
+        "terreno": 2307,
+        "terreni": 563,
+        "terrene": 541
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "territorio": {
+      "lemma": "territorio",
+      "category": "control_concrete",
+      "forms": {
+        "territorio": 1846,
+        "territori": 730,
+        "territorii": 3
+      },
+      "rule_only": [
+        "territorii"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "terzo": {
+      "lemma": "terzo",
+      "category": "control_concrete",
+      "forms": {
+        "terzo": 4236,
+        "iii": 2933,
+        "terza": 1551,
+        "terzi": 94,
+        "terze": 6
+      },
+      "rule_only": [
+        "terze"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "testa": {
+      "lemma": "testa",
+      "category": "control_concrete",
+      "forms": {
+        "testo": 3311,
+        "testi": 1592,
+        "testa": 679,
+        "teste": 91
+      },
+      "rule_only": [
+        "testi",
+        "testo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "testo": {
+      "lemma": "testo",
+      "category": "control_concrete",
+      "forms": {
+        "testo": 3311,
+        "testi": 1592,
+        "testa": 679,
+        "teste": 91
+      },
+      "rule_only": [
+        "testa",
+        "teste"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tipo": {
+      "lemma": "tipo",
+      "category": "control_concrete",
+      "forms": {
+        "tipo": 1890,
+        "tipi": 288
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tomba": {
+      "lemma": "tomba",
+      "category": "control_concrete",
+      "forms": {
+        "tomba": 1828,
+        "tombe": 1324,
+        "tombo": 1
+      },
+      "rule_only": [
+        "tombo"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tradurre": {
+      "lemma": "tradurre",
+      "category": "control_concrete",
+      "forms": {
+        "tradurre": 586,
+        "traduce": 453,
+        "tradotto": 165,
+        "traducono": 74,
+        "tradotti": 52,
+        "tradotte": 49,
+        "tradurrà": 37,
+        "tradusse": 23,
+        "tradurranno": 9
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tribunale": {
+      "lemma": "tribunale",
+      "category": "control_concrete",
+      "forms": {
+        "tribunale": 1036,
+        "tribunali": 375
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "trinità": {
+      "lemma": "trinità",
+      "category": "control_theo",
+      "forms": {
+        "trinità": 2412
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "uccello": {
+      "lemma": "uccello",
+      "category": "control_concrete",
+      "forms": {
+        "uccelli": 205,
+        "uccello": 17
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "umana": {
+      "lemma": "umano",
+      "category": "target",
+      "forms": {
+        "umana": 28729,
+        "umano": 15276,
+        "umani": 6541,
+        "umane": 5057
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "università": {
+      "lemma": "università",
+      "category": "control_concrete",
+      "forms": {
+        "università": 5435
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "uomo": {
+      "lemma": "uomo",
+      "category": "target",
+      "forms": {
+        "uomo": 63574,
+        "uomini": 35020
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "uso": {
+      "lemma": "uso",
+      "category": "control_concrete",
+      "forms": {
+        "uso": 2817,
+        "us": 1155,
+        "usa": 709,
+        "usi": 273,
+        "use": 42
+      },
+      "rule_only": [
+        "use"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "usura": {
+      "lemma": "usura",
+      "category": "target",
+      "forms": {
+        "usura": 120,
+        "usure": 9,
+        "usuri": 1
+      },
+      "rule_only": [
+        "usuri"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "usuri"
+      ]
+    },
+    "utile": {
+      "lemma": "utile",
+      "category": "control_concrete",
+      "forms": {
+        "utile": 1621,
+        "utili": 995
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "valore": {
+      "lemma": "valore",
+      "category": "target",
+      "forms": {
+        "valori": 12371,
+        "valore": 8537
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "vangelo": {
+      "lemma": "vangelo",
+      "category": "control_theo",
+      "forms": {
+        "vangelo": 34949,
+        "vangeli": 751
+      },
+      "rule_only": [
+        "vangeli"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "vantaggio": {
+      "lemma": "vantaggio",
+      "category": "control_concrete",
+      "forms": {
+        "vantaggio": 1694,
+        "vantaggi": 613
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "venerdì": {
+      "lemma": "venerdì",
+      "category": "control_concrete",
+      "forms": {
+        "venerdì": 3468
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "vento": {
+      "lemma": "vento",
+      "category": "control_concrete",
+      "forms": {
+        "venti": 796,
+        "vento": 755,
+        "venta": 1
+      },
+      "rule_only": [
+        "venta"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "venta"
+      ]
+    },
+    "vergine": {
+      "lemma": "vergine",
+      "category": "control_theo",
+      "forms": {
+        "vergine": 14004,
+        "vergini": 351
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "verificare": {
+      "lemma": "verificare",
+      "category": "control_concrete",
+      "forms": {
+        "verifica": 697,
+        "verificare": 395,
+        "verificato": 131,
+        "verificano": 107,
+        "verificati": 75,
+        "verificata": 73,
+        "verifichi": 57,
+        "verificando": 47,
+        "verificate": 47,
+        "verificò": 44,
+        "verifichino": 24,
+        "verificava": 10,
+        "verificasse": 9,
+        "verificassero": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "vescovo": {
+      "lemma": "vescovo",
+      "category": "control_concrete",
+      "forms": {
+        "vescovi": 20626,
+        "vescovo": 15259
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "viaggio": {
+      "lemma": "viaggio",
+      "category": "control_concrete",
+      "forms": {
+        "viaggio": 5359,
+        "viaggi": 937,
+        "viaggia": 55
+      },
+      "rule_only": [
+        "viaggia"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "vicenda": {
+      "lemma": "vicenda",
+      "category": "control_concrete",
+      "forms": {
+        "vicenda": 1804,
+        "vicende": 1762
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "visitare": {
+      "lemma": "visitare",
+      "category": "control_concrete",
+      "forms": {
+        "visita": 15231,
+        "visitare": 1622,
+        "visitato": 598,
+        "visitando": 234,
+        "visitati": 108,
+        "visitate": 96,
+        "visitata": 89,
+        "visitano": 76,
+        "visitò": 59,
+        "visiterò": 54,
+        "visiteranno": 46,
+        "visiterà": 28,
+        "visitavo": 20,
+        "visitino": 15,
+        "visitavano": 14,
+        "visitasse": 6,
+        "visitassero": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "voce": {
+      "lemma": "voce",
+      "category": "control_concrete",
+      "forms": {
+        "voce": 8122,
+        "voci": 1355
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "volta": {
+      "lemma": "volta",
+      "category": "control_concrete",
+      "forms": {
+        "volta": 15146,
+        "volte": 11725,
+        "volto": 6092,
+        "volti": 1181
+      },
+      "rule_only": [
+        "volti",
+        "volto"
+      ],
+      "manual_add": [],
+      "manual_block": [
+        "volti",
+        "volto"
+      ]
+    },
+    "vuoto": {
+      "lemma": "vuoto",
+      "category": "control_concrete",
+      "forms": {
+        "vuoto": 1011,
+        "vuota": 354,
+        "vuote": 253,
+        "vuoti": 176
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "zona": {
+      "lemma": "zona",
+      "category": "control_concrete",
+      "forms": {
+        "zone": 923,
+        "zona": 807
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    }
+  }
+}

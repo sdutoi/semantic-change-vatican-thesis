@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-09-24T11:22:26.776881",
+  "controls_flag": "concrete",
+  "data_dir": "track_a/defs_it",
+  "centroids_tag": "",
+  "percentile": 95.0,
+  "transitions": [
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_controls": 44,
+      "n_flagged_M_iso": 3,
+      "flag_rate_M_iso": 0.06818181818181818,
+      "n_flagged_M0": 3
+    }
+  ],
+  "output_csv": "track_a/defs_it/stress_placebo_controls_concrete.csv"
+}

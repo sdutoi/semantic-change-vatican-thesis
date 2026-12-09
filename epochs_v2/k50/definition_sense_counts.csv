@@ -1,0 +1,391 @@
+set,word,epoch,n,sense,count
+target,abuso,1979_2012,50,harm done to a person,15
+target,abuso,1979_2012,50,misuse of a thing,35
+target,abuso,1979_2012,50,other,0
+target,abuso,2013_2024,50,harm done to a person,36
+target,abuso,2013_2024,50,misuse of a thing,13
+target,abuso,2013_2024,50,other,1
+target,accesso,1959_1978,50,to God or the sacraments,16
+target,accesso,1959_1978,50,"to goods, services or work",11
+target,accesso,1959_1978,50,entry or admission,22
+target,accesso,1959_1978,50,other,1
+target,accesso,1979_2012,50,to God or the sacraments,16
+target,accesso,1979_2012,50,"to goods, services or work",25
+target,accesso,1979_2012,50,entry or admission,9
+target,accesso,1979_2012,50,other,0
+target,altissimi,1959_1978,50,"the Most High, God",5
+target,altissimi,1959_1978,50,"very high, adjective",39
+target,altissimi,1959_1978,50,other,6
+target,altissimi,1979_2012,50,"the Most High, God",24
+target,altissimi,1979_2012,50,"very high, adjective",20
+target,altissimi,1979_2012,50,other,6
+target,amministratore,1800_1890,14,of a diocese,10
+target,amministratore,1800_1890,14,steward of God's gifts,0
+target,amministratore,1800_1890,14,of goods or public affairs,4
+target,amministratore,1800_1890,14,other,0
+target,amministratore,1891_1958,21,of a diocese,0
+target,amministratore,1891_1958,21,steward of God's gifts,6
+target,amministratore,1891_1958,21,of goods or public affairs,15
+target,amministratore,1891_1958,21,other,0
+target,autorità,1959_1978,50,office-holders,16
+target,autorità,1959_1978,50,power,29
+target,autorità,1959_1978,50,other,5
+target,autorità,1979_2012,50,office-holders,33
+target,autorità,1979_2012,50,power,15
+target,autorità,1979_2012,50,other,2
+target,capitale,1959_1978,50,capital city,14
+target,capitale,1959_1978,50,capital punishment,0
+target,capitale,1959_1978,50,"fundamental, adjective",25
+target,capitale,1959_1978,50,"wealth, means of production",10
+target,capitale,1959_1978,50,other,1
+target,capitale,1979_2012,50,capital city,33
+target,capitale,1979_2012,50,capital punishment,2
+target,capitale,1979_2012,50,"fundamental, adjective",7
+target,capitale,1979_2012,50,"wealth, means of production",8
+target,capitale,1979_2012,50,other,0
+target,classi,1979_2012,50,procurement categories,0
+target,classi,1979_2012,50,school classes,6
+target,classi,1979_2012,50,the port of Ravenna (Classe),3
+target,classi,1979_2012,50,ranks of believers or persons,0
+target,classi,1979_2012,50,social classes,40
+target,classi,1979_2012,50,other,1
+target,classi,2013_2024,50,procurement categories,8
+target,classi,2013_2024,50,school classes,8
+target,classi,2013_2024,50,the port of Ravenna (Classe),0
+target,classi,2013_2024,50,ranks of believers or persons,7
+target,classi,2013_2024,50,social classes,22
+target,classi,2013_2024,50,other,5
+target,concorrenza,1979_2012,50,in public contracts,0
+target,concorrenza,1979_2012,50,in the market,18
+target,concorrenza,1979_2012,50,rivalry,31
+target,concorrenza,1979_2012,50,other,1
+target,concorrenza,2013_2024,50,in public contracts,24
+target,concorrenza,2013_2024,50,in the market,12
+target,concorrenza,2013_2024,50,rivalry,13
+target,concorrenza,2013_2024,50,other,1
+target,dignità,1959_1978,50,rank or office,10
+target,dignità,1959_1978,50,worth of the human person,27
+target,dignità,1959_1978,50,worth of a calling or state,13
+target,dignità,1959_1978,50,other,0
+target,dignità,1979_2012,49,rank or office,2
+target,dignità,1979_2012,49,worth of the human person,42
+target,dignità,1979_2012,49,worth of a calling or state,5
+target,dignità,1979_2012,49,other,0
+target,dipendenza,1959_1978,50,under church authority,21
+target,dipendenza,1959_1978,50,addiction,1
+target,dipendenza,1959_1978,50,interdependence,1
+target,dipendenza,1959_1978,50,economic or political,3
+target,dipendenza,1959_1978,50,on God,17
+target,dipendenza,1959_1978,50,"subordination, other",6
+target,dipendenza,1959_1978,50,other,1
+target,dipendenza,1979_2012,50,under church authority,7
+target,dipendenza,1979_2012,50,addiction,8
+target,dipendenza,1979_2012,50,interdependence,10
+target,dipendenza,1979_2012,50,economic or political,9
+target,dipendenza,1979_2012,50,on God,12
+target,dipendenza,1979_2012,50,"subordination, other",4
+target,dipendenza,1979_2012,50,other,0
+target,diritto,1959_1978,50,"law, a body of norms",12
+target,diritto,1959_1978,50,"a right, what is due",36
+target,diritto,1959_1978,50,"upright, adjective",1
+target,diritto,1959_1978,50,other,1
+target,diritto,1979_2012,50,"law, a body of norms",5
+target,diritto,1979_2012,50,"a right, what is due",41
+target,diritto,1979_2012,50,"upright, adjective",2
+target,diritto,1979_2012,50,other,2
+target,distanza,1979_2012,50,interval of time,19
+target,distanza,1979_2012,50,"remote, not in person",0
+target,distanza,1979_2012,50,physical or geographic,6
+target,distanza,1979_2012,50,"separation of persons, or from God",24
+target,distanza,1979_2012,50,other,1
+target,distanza,2013_2024,50,interval of time,3
+target,distanza,2013_2024,50,"remote, not in person",5
+target,distanza,2013_2024,50,physical or geographic,6
+target,distanza,2013_2024,50,"separation of persons, or from God",34
+target,distanza,2013_2024,50,other,2
+target,economia,1891_1958,50,Holy See finances,0
+target,economia,1891_1958,50,economy of salvation,4
+target,economia,1891_1958,50,"household, thrift, economy of means",6
+target,economia,1891_1958,50,economic system,38
+target,economia,1891_1958,50,other,2
+target,economia,1959_1978,50,Holy See finances,1
+target,economia,1959_1978,50,economy of salvation,29
+target,economia,1959_1978,50,"household, thrift, economy of means",1
+target,economia,1959_1978,50,economic system,16
+target,economia,1959_1978,50,other,3
+target,economia,1979_2012,50,Holy See finances,0
+target,economia,1979_2012,50,economy of salvation,13
+target,economia,1979_2012,50,"household, thrift, economy of means",1
+target,economia,1979_2012,50,economic system,31
+target,economia,1979_2012,50,other,5
+target,economia,2013_2024,50,Holy See finances,18
+target,economia,2013_2024,50,economy of salvation,0
+target,economia,2013_2024,50,"household, thrift, economy of means",2
+target,economia,2013_2024,50,economic system,28
+target,economia,2013_2024,50,other,2
+target,efficienza,1959_1978,50,of the Church's work,17
+target,efficienza,1959_1978,50,economic or productive,6
+target,efficienza,1959_1978,50,"working well, general",25
+target,efficienza,1959_1978,50,other,2
+target,efficienza,1979_2012,50,of the Church's work,5
+target,efficienza,1979_2012,50,economic or productive,23
+target,efficienza,1979_2012,50,"working well, general",20
+target,efficienza,1979_2012,50,other,2
+target,fortuna,1891_1958,50,makeshift,1
+target,fortuna,1891_1958,50,"wealth, prosperity",27
+target,fortuna,1891_1958,50,"lot, chance",18
+target,fortuna,1891_1958,50,"privilege, grace",4
+target,fortuna,1891_1958,50,other,0
+target,fortuna,1959_1978,50,makeshift,0
+target,fortuna,1959_1978,50,"wealth, prosperity",7
+target,fortuna,1959_1978,50,"lot, chance",12
+target,fortuna,1959_1978,50,"privilege, grace",30
+target,fortuna,1959_1978,50,other,1
+target,fortuna,1979_2012,50,makeshift,3
+target,fortuna,1979_2012,50,"wealth, prosperity",6
+target,fortuna,1979_2012,50,"lot, chance",11
+target,fortuna,1979_2012,50,"privilege, grace",27
+target,fortuna,1979_2012,50,other,3
+target,fortuna,2013_2024,44,makeshift,3
+target,fortuna,2013_2024,44,"wealth, prosperity",17
+target,fortuna,2013_2024,44,"lot, chance",12
+target,fortuna,2013_2024,44,"privilege, grace",12
+target,fortuna,2013_2024,44,other,0
+target,fratelli,1891_1958,50,separated Christians,0
+target,fratelli,1891_1958,50,bishops and clergy addressed,39
+target,fratelli,1891_1958,50,"all people, the needy",5
+target,fratelli,1891_1958,50,fellow believers,5
+target,fratelli,1891_1958,50,other,1
+target,fratelli,1959_1978,50,separated Christians,3
+target,fratelli,1959_1978,50,bishops and clergy addressed,15
+target,fratelli,1959_1978,50,"all people, the needy",7
+target,fratelli,1959_1978,50,fellow believers,22
+target,fratelli,1959_1978,50,other,3
+target,governo,1959_1978,50,of the Church,27
+target,governo,1959_1978,50,"of a state, state authorities",20
+target,governo,1959_1978,50,other,3
+target,governo,1979_2012,50,of the Church,7
+target,governo,1979_2012,50,"of a state, state authorities",41
+target,governo,1979_2012,50,other,2
+target,legge,1979_2012,50,"Jewish law, its teachers",8
+target,legge,1979_2012,50,civil or canon law,15
+target,legge,1979_2012,50,"law of God, moral or natural law",25
+target,legge,1979_2012,50,other,2
+target,legge,2013_2024,50,"Jewish law, its teachers",20
+target,legge,2013_2024,50,civil or canon law,17
+target,legge,2013_2024,50,"law of God, moral or natural law",8
+target,legge,2013_2024,50,other,5
+target,macchina,1979_2012,50,car,7
+target,macchina,1979_2012,50,"artificial intelligence, computing",1
+target,macchina,1979_2012,50,organisation or system,12
+target,macchina,1979_2012,50,"tool, mechanism, technology",25
+target,macchina,1979_2012,50,other,5
+target,macchina,2013_2024,50,car,24
+target,macchina,2013_2024,50,"artificial intelligence, computing",6
+target,macchina,2013_2024,50,organisation or system,5
+target,macchina,2013_2024,50,"tool, mechanism, technology",10
+target,macchina,2013_2024,50,other,5
+target,macchina,2025_2026,23,car,1
+target,macchina,2025_2026,23,"artificial intelligence, computing",13
+target,macchina,2025_2026,23,organisation or system,2
+target,macchina,2025_2026,23,"tool, mechanism, technology",4
+target,macchina,2025_2026,23,other,3
+target,occupazione,1800_1890,15,"seizure, military occupation",10
+target,occupazione,1800_1890,15,"work, employment",1
+target,occupazione,1800_1890,15,"activity, business in hand",4
+target,occupazione,1800_1890,15,other,0
+target,occupazione,1891_1958,50,"seizure, military occupation",11
+target,occupazione,1891_1958,50,"work, employment",19
+target,occupazione,1891_1958,50,"activity, business in hand",20
+target,occupazione,1891_1958,50,other,0
+target,occupazione,1959_1978,50,"seizure, military occupation",3
+target,occupazione,1959_1978,50,"work, employment",17
+target,occupazione,1959_1978,50,"activity, business in hand",30
+target,occupazione,1959_1978,50,other,0
+target,occupazione,1979_2012,50,"seizure, military occupation",14
+target,occupazione,1979_2012,50,"work, employment",27
+target,occupazione,1979_2012,50,"activity, business in hand",9
+target,occupazione,1979_2012,50,other,0
+target,occupazione,2013_2024,50,"seizure, military occupation",14
+target,occupazione,2013_2024,50,"work, employment",24
+target,occupazione,2013_2024,50,"activity, business in hand",11
+target,occupazione,2013_2024,50,other,1
+target,occupazione,2025_2026,18,"seizure, military occupation",2
+target,occupazione,2025_2026,18,"work, employment",10
+target,occupazione,2025_2026,18,"activity, business in hand",6
+target,occupazione,2025_2026,18,other,0
+target,operai,1800_1890,42,workers of the Gospel,23
+target,operai,1800_1890,42,manual and wage workers,18
+target,operai,1800_1890,42,other,1
+target,operai,1891_1958,50,workers of the Gospel,6
+target,operai,1891_1958,50,manual and wage workers,44
+target,operai,1891_1958,50,other,0
+target,padrone,1891_1958,50,"employer, owner, head of a house",29
+target,padrone,1891_1958,50,"in control, master of oneself",5
+target,padrone,1891_1958,50,"lord: God, Christ, a ruler",13
+target,padrone,1891_1958,50,other,3
+target,padrone,1959_1978,50,"employer, owner, head of a house",5
+target,padrone,1959_1978,50,"in control, master of oneself",30
+target,padrone,1959_1978,50,"lord: God, Christ, a ruler",12
+target,padrone,1959_1978,50,other,3
+target,povertà,1959_1978,50,"renunciation, evangelical poverty",31
+target,povertà,1959_1978,50,material want,18
+target,povertà,1959_1978,50,other,1
+target,povertà,1979_2012,50,"renunciation, evangelical poverty",15
+target,povertà,1979_2012,50,material want,31
+target,povertà,1979_2012,50,other,4
+target,professione,1800_1890,50,religious vows,14
+target,professione,1800_1890,50,profession of faith,31
+target,professione,1800_1890,50,"trade, occupation",2
+target,professione,1800_1890,50,other,3
+target,professione,1891_1958,50,religious vows,4
+target,professione,1891_1958,50,profession of faith,17
+target,professione,1891_1958,50,"trade, occupation",29
+target,professione,1891_1958,50,other,0
+target,responsabilità,1800_1890,16,blame,3
+target,responsabilità,1800_1890,16,answerability for acts,5
+target,responsabilità,1800_1890,16,a charge or office,7
+target,responsabilità,1800_1890,16,moral or social duty,1
+target,responsabilità,1800_1890,16,other,0
+target,responsabilità,1891_1958,50,blame,4
+target,responsabilità,1891_1958,50,answerability for acts,5
+target,responsabilità,1891_1958,50,a charge or office,9
+target,responsabilità,1891_1958,50,moral or social duty,32
+target,responsabilità,1891_1958,50,other,0
+target,servile,1959_1978,28,manual work,2
+target,servile,1959_1978,28,deference to fashion and ideas,14
+target,servile,1959_1978,28,"slavery, the slave's fear",3
+target,servile,1959_1978,28,"submission, other",9
+target,servile,1959_1978,28,other,0
+target,servile,1979_2012,35,manual work,0
+target,servile,1979_2012,35,deference to fashion and ideas,0
+target,servile,1979_2012,35,"slavery, the slave's fear",26
+target,servile,1979_2012,35,"submission, other",9
+target,servile,1979_2012,35,other,0
+target,silenzio,1891_1958,50,"leaving unsaid, not speaking out",26
+target,silenzio,1891_1958,50,silenced Church,2
+target,silenzio,1891_1958,50,discretion,1
+target,silenzio,1891_1958,50,"quiet, recollection",16
+target,silenzio,1891_1958,50,other,5
+target,silenzio,1959_1978,50,"leaving unsaid, not speaking out",3
+target,silenzio,1959_1978,50,silenced Church,2
+target,silenzio,1959_1978,50,discretion,10
+target,silenzio,1959_1978,50,"quiet, recollection",33
+target,silenzio,1959_1978,50,other,2
+target,sorelle,1959_1978,50,women religious,15
+target,sorelle,1959_1978,50,sisters by birth,5
+target,sorelle,1959_1978,50,women addressed with the brothers,17
+target,sorelle,1959_1978,50,"figurative: churches, cities, arts",12
+target,sorelle,1959_1978,50,other,1
+target,sorelle,1979_2012,50,women religious,1
+target,sorelle,1979_2012,50,sisters by birth,0
+target,sorelle,1979_2012,50,women addressed with the brothers,47
+target,sorelle,1979_2012,50,"figurative: churches, cities, arts",1
+target,sorelle,1979_2012,50,other,1
+target,usura,1891_1958,9,wear by time or use,2
+target,usura,1891_1958,9,"the adverb, abundantly",0
+target,usura,1891_1958,9,loan at excessive interest,6
+target,usura,1891_1958,9,other,1
+target,usura,1959_1978,24,wear by time or use,22
+target,usura,1959_1978,24,"the adverb, abundantly",2
+target,usura,1959_1978,24,loan at excessive interest,0
+target,usura,1959_1978,24,other,0
+target,usura,1979_2012,44,wear by time or use,20
+target,usura,1979_2012,44,"the adverb, abundantly",0
+target,usura,1979_2012,44,loan at excessive interest,23
+target,usura,1979_2012,44,other,1
+target,usura,2013_2024,19,wear by time or use,0
+target,usura,2013_2024,19,"the adverb, abundantly",0
+target,usura,2013_2024,19,loan at excessive interest,19
+target,usura,2013_2024,19,other,0
+control,croce,1800_1890,25,a proper name,0
+control,croce,1800_1890,25,"the cross of Christ, its sign",23
+control,croce,1800_1890,25,suffering borne,1
+control,croce,1800_1890,25,other,1
+control,croce,1891_1958,50,a proper name,2
+control,croce,1891_1958,50,"the cross of Christ, its sign",42
+control,croce,1891_1958,50,suffering borne,5
+control,croce,1891_1958,50,other,1
+control,croce,1959_1978,50,a proper name,1
+control,croce,1959_1978,50,"the cross of Christ, its sign",42
+control,croce,1959_1978,50,suffering borne,5
+control,croce,1959_1978,50,other,2
+control,croce,1979_2012,50,a proper name,1
+control,croce,1979_2012,50,"the cross of Christ, its sign",43
+control,croce,1979_2012,50,suffering borne,0
+control,croce,1979_2012,50,other,6
+control,croce,2013_2024,50,a proper name,4
+control,croce,2013_2024,50,"the cross of Christ, its sign",33
+control,croce,2013_2024,50,suffering borne,9
+control,croce,2013_2024,50,other,4
+control,croce,2025_2026,50,a proper name,4
+control,croce,2025_2026,50,"the cross of Christ, its sign",39
+control,croce,2025_2026,50,suffering borne,4
+control,croce,2025_2026,50,other,3
+control,inferno,1800_1890,23,Dante's Inferno,0
+control,inferno,1800_1890,23,the powers of evil against the Church,16
+control,inferno,1800_1890,23,place or state of damnation,1
+control,inferno,1800_1890,23,a hell on earth,1
+control,inferno,1800_1890,23,other,5
+control,inferno,1891_1958,38,Dante's Inferno,1
+control,inferno,1891_1958,38,the powers of evil against the Church,24
+control,inferno,1891_1958,38,place or state of damnation,8
+control,inferno,1891_1958,38,a hell on earth,4
+control,inferno,1891_1958,38,other,1
+control,inferno,1959_1978,16,Dante's Inferno,6
+control,inferno,1959_1978,16,the powers of evil against the Church,0
+control,inferno,1959_1978,16,place or state of damnation,5
+control,inferno,1959_1978,16,a hell on earth,1
+control,inferno,1959_1978,16,other,4
+control,inferno,1979_2012,50,Dante's Inferno,3
+control,inferno,1979_2012,50,the powers of evil against the Church,4
+control,inferno,1979_2012,50,place or state of damnation,23
+control,inferno,1979_2012,50,a hell on earth,19
+control,inferno,1979_2012,50,other,1
+control,inferno,2013_2024,50,Dante's Inferno,1
+control,inferno,2013_2024,50,the powers of evil against the Church,2
+control,inferno,2013_2024,50,place or state of damnation,21
+control,inferno,2013_2024,50,a hell on earth,23
+control,inferno,2013_2024,50,other,3
+control,messa,1800_1890,50,the harvest (messe),17
+control,messa,1800_1890,50,putting into effect (messa in opera),0
+control,messa,1800_1890,50,the Mass,30
+control,messa,1800_1890,50,other,3
+control,messa,1891_1958,50,the harvest (messe),8
+control,messa,1891_1958,50,putting into effect (messa in opera),0
+control,messa,1891_1958,50,the Mass,38
+control,messa,1891_1958,50,other,4
+control,messa,1959_1978,50,the harvest (messe),6
+control,messa,1959_1978,50,putting into effect (messa in opera),1
+control,messa,1959_1978,50,the Mass,42
+control,messa,1959_1978,50,other,1
+control,messa,1979_2012,49,the harvest (messe),9
+control,messa,1979_2012,49,putting into effect (messa in opera),2
+control,messa,1979_2012,49,the Mass,36
+control,messa,1979_2012,49,other,2
+control,messa,2013_2024,50,the harvest (messe),3
+control,messa,2013_2024,50,putting into effect (messa in opera),0
+control,messa,2013_2024,50,the Mass,45
+control,messa,2013_2024,50,other,2
+control,messa,2025_2026,50,the harvest (messe),7
+control,messa,2025_2026,50,putting into effect (messa in opera),0
+control,messa,2025_2026,50,the Mass,37
+control,messa,2025_2026,50,other,6
+control,spirito,1800_1890,50,the Holy Spirit,8
+control,spirito,1800_1890,50,"attitude, mind, the inner person",34
+control,spirito,1800_1890,50,other,8
+control,spirito,1891_1958,50,the Holy Spirit,11
+control,spirito,1891_1958,50,"attitude, mind, the inner person",36
+control,spirito,1891_1958,50,other,3
+control,spirito,1959_1978,50,the Holy Spirit,18
+control,spirito,1959_1978,50,"attitude, mind, the inner person",32
+control,spirito,1959_1978,50,other,0
+control,spirito,1979_2012,49,the Holy Spirit,35
+control,spirito,1979_2012,49,"attitude, mind, the inner person",12
+control,spirito,1979_2012,49,other,2
+control,spirito,2013_2024,50,the Holy Spirit,34
+control,spirito,2013_2024,50,"attitude, mind, the inner person",12
+control,spirito,2013_2024,50,other,4
+control,spirito,2025_2026,50,the Holy Spirit,32
+control,spirito,2025_2026,50,"attitude, mind, the inner person",9
+control,spirito,2025_2026,50,other,9

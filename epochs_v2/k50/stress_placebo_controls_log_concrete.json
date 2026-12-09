@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-09-20T19:04:47.312056",
+  "controls_flag": "concrete",
+  "data_dir": "epochs_v2/k50",
+  "centroids_tag": "",
+  "percentile": 95.0,
+  "transitions": [
+    {
+      "src": "1800_1890",
+      "dst": "1891_1958",
+      "n_controls": 252,
+      "n_flagged_M_iso": 13,
+      "flag_rate_M_iso": 0.051587301587301584,
+      "n_flagged_M0": 13
+    },
+    {
+      "src": "1891_1958",
+      "dst": "1959_1978",
+      "n_controls": 302,
+      "n_flagged_M_iso": 16,
+      "flag_rate_M_iso": 0.052980132450331126,
+      "n_flagged_M0": 16
+    },
+    {
+      "src": "1959_1978",
+      "dst": "1979_2012",
+      "n_controls": 302,
+      "n_flagged_M_iso": 16,
+      "flag_rate_M_iso": 0.052980132450331126,
+      "n_flagged_M0": 16
+    },
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_controls": 305,
+      "n_flagged_M_iso": 16,
+      "flag_rate_M_iso": 0.05245901639344262,
+      "n_flagged_M0": 17
+    },
+    {
+      "src": "2013_2024",
+      "dst": "2025_2026",
+      "n_controls": 298,
+      "n_flagged_M_iso": 15,
+      "flag_rate_M_iso": 0.050335570469798654,
+      "n_flagged_M0": 16
+    }
+  ],
+  "output_csv": "epochs_v2/k50/stress_placebo_controls_concrete.csv"
+}

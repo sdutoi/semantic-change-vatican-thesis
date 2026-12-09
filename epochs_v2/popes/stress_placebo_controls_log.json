@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-10-03T14:11:59.933469",
+  "controls_flag": "pooled",
+  "data_dir": "epochs_v2/popes",
+  "centroids_tag": "",
+  "percentile": 95.0,
+  "transitions": [
+    {
+      "src": "1939_pius_xii",
+      "dst": "1958_john_xxiii",
+      "n_controls": 309,
+      "n_flagged_M_iso": 17,
+      "flag_rate_M_iso": 0.05501618122977346,
+      "n_flagged_M0": 16
+    },
+    {
+      "src": "1958_john_xxiii",
+      "dst": "1963_paul_vi",
+      "n_controls": 310,
+      "n_flagged_M_iso": 16,
+      "flag_rate_M_iso": 0.05161290322580645,
+      "n_flagged_M0": 16
+    },
+    {
+      "src": "1963_paul_vi",
+      "dst": "1978_john_paul_ii",
+      "n_controls": 317,
+      "n_flagged_M_iso": 17,
+      "flag_rate_M_iso": 0.05362776025236593,
+      "n_flagged_M0": 17
+    },
+    {
+      "src": "1978_john_paul_ii",
+      "dst": "2005_benedict_xvi",
+      "n_controls": 318,
+      "n_flagged_M_iso": 17,
+      "flag_rate_M_iso": 0.05345911949685535,
+      "n_flagged_M0": 17
+    },
+    {
+      "src": "2005_benedict_xvi",
+      "dst": "2013_francis",
+      "n_controls": 318,
+      "n_flagged_M_iso": 17,
+      "flag_rate_M_iso": 0.05345911949685535,
+      "n_flagged_M0": 16
+    },
+    {
+      "src": "2013_francis",
+      "dst": "2025_leo_xiv",
+      "n_controls": 313,
+      "n_flagged_M_iso": 16,
+      "flag_rate_M_iso": 0.051118210862619806,
+      "n_flagged_M0": 17
+    }
+  ],
+  "output_csv": "epochs_v2/popes/stress_placebo_controls.csv"
+}

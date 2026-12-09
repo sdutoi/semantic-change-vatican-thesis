@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-09-05T07:16:00.868164",
+  "controls_flag": "pooled",
+  "data_dir": "track_a/defs_it",
+  "centroids_tag": "",
+  "p_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "reps": 10,
+  "seed": 0,
+  "power_target": 0.8,
+  "transitions": [
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_controls": 70,
+      "p80": 0.75
+    }
+  ],
+  "output_csv": "track_a/defs_it/stress_injection_power.csv"
+}

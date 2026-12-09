@@ -1,0 +1,1046 @@
+{
+  "abbondanza": {
+    "en": "abundance",
+    "es": "abundancia",
+    "fr": "abondance",
+    "pt": "abundância"
+  },
+  "aborto": {
+    "en": "abortion",
+    "es": "aborto",
+    "fr": "avortement",
+    "pt": "aborto"
+  },
+  "abuso": {
+    "en": "abuse",
+    "es": "abuso",
+    "fr": "abus",
+    "pt": "abuso"
+  },
+  "accelerazione": {
+    "en": "acceleration",
+    "es": "aceleración",
+    "fr": "accélération",
+    "pt": "aceleração"
+  },
+  "accesso": {
+    "en": "access",
+    "es": "acceso",
+    "fr": "accès",
+    "pt": "acesso"
+  },
+  "accordare": {
+    "en": "grant",
+    "es": "conceder",
+    "fr": "accorder",
+    "pt": "conceder"
+  },
+  "aggregazione": {
+    "en": "aggregation",
+    "es": "agrupación",
+    "fr": "agrégation",
+    "pt": "agregação"
+  },
+  "alleviare": {
+    "en": "alleviate",
+    "es": "aliviar",
+    "fr": "soulager",
+    "pt": "aliviar"
+  },
+  "amministratore": {
+    "en": "administrator",
+    "es": "administrador",
+    "fr": "administrateur",
+    "pt": "administrador"
+  },
+  "angustia": {
+    "en": "distress",
+    "es": "angustia",
+    "fr": "angoisse",
+    "pt": "angústia"
+  },
+  "arbitrio": {
+    "en": "arbitrariness",
+    "es": "arbitrariedad",
+    "fr": "arbitraire",
+    "pt": "arbítrio"
+  },
+  "aristocrazia": {
+    "en": "aristocracy",
+    "es": "aristocracia",
+    "fr": "aristocratie",
+    "pt": "aristocracia"
+  },
+  "armamento": {
+    "en": "armament",
+    "es": "armamento",
+    "fr": "armement",
+    "pt": "armamento"
+  },
+  "assistenza": {
+    "en": "assistance",
+    "es": "asistencia",
+    "fr": "assistance",
+    "pt": "assistência"
+  },
+  "autorità": {
+    "en": "authority",
+    "es": "autoridad",
+    "fr": "autorité",
+    "pt": "autoridade"
+  },
+  "bene": {
+    "en": "goods",
+    "es": "bienes",
+    "fr": "biens",
+    "pt": "bens"
+  },
+  "benessere": {
+    "en": "well-being",
+    "es": "bienestar",
+    "fr": "bien-être",
+    "pt": "bem-estar"
+  },
+  "beni": {
+    "en": "goods",
+    "es": "bienes",
+    "fr": "biens",
+    "pt": "bens"
+  },
+  "bisogno": {
+    "en": "need",
+    "es": "necesidad",
+    "fr": "besoin",
+    "pt": "necessidade"
+  },
+  "capitale": {
+    "en": "capital",
+    "es": "capital",
+    "fr": "capital",
+    "pt": "capital"
+  },
+  "carità": {
+    "en": "charity",
+    "es": "caridad",
+    "fr": "charité",
+    "pt": "caridade"
+  },
+  "castità": {
+    "en": "chastity",
+    "es": "castidad",
+    "fr": "chasteté",
+    "pt": "castidade"
+  },
+  "classi": {
+    "en": "classes",
+    "es": "clases",
+    "fr": "classes",
+    "pt": "classes"
+  },
+  "colpevole": {
+    "en": "guilty",
+    "es": "culpable",
+    "fr": "coupable",
+    "pt": "culpado"
+  },
+  "compensi": {
+    "en": "compensations",
+    "es": "compensaciones",
+    "fr": "compensations",
+    "pt": "compensações"
+  },
+  "concentrazione": {
+    "en": "concentration",
+    "es": "concentración",
+    "fr": "concentration",
+    "pt": "concentração"
+  },
+  "concorrenza": {
+    "en": "competition",
+    "es": "competencia",
+    "fr": "concurrence",
+    "pt": "concorrência"
+  },
+  "condizione": {
+    "en": "condition",
+    "es": "condición",
+    "fr": "condition",
+    "pt": "condição"
+  },
+  "contributo": {
+    "en": "contribution",
+    "es": "contribución",
+    "fr": "contribution",
+    "pt": "contribuição"
+  },
+  "costo": {
+    "en": "cost",
+    "es": "costo",
+    "fr": "coût",
+    "pt": "custo"
+  },
+  "creatore": {
+    "en": "creator",
+    "es": "creador",
+    "fr": "créateur",
+    "pt": "criador"
+  },
+  "crudele": {
+    "en": "cruel",
+    "es": "cruel",
+    "fr": "cruel",
+    "pt": "cruel"
+  },
+  "debole": {
+    "en": "weak",
+    "es": "débil",
+    "fr": "faible",
+    "pt": "fraco"
+  },
+  "democrazia": {
+    "en": "democracy",
+    "es": "democracia",
+    "fr": "démocratie",
+    "pt": "democracia"
+  },
+  "denaro": {
+    "en": "money",
+    "es": "dinero",
+    "fr": "argent",
+    "pt": "dinheiro"
+  },
+  "depositario": {
+    "en": "trustee",
+    "es": "depositario",
+    "fr": "dépositaire",
+    "pt": "depositário"
+  },
+  "differenza": {
+    "en": "difference",
+    "es": "diferencia",
+    "fr": "différence",
+    "pt": "diferença"
+  },
+  "dignitoso": {
+    "en": "dignified",
+    "es": "digno",
+    "fr": "digne",
+    "pt": "digno"
+  },
+  "dignità": {
+    "en": "dignity",
+    "es": "dignidad",
+    "fr": "dignité",
+    "pt": "dignidade"
+  },
+  "dipendenza": {
+    "en": "dependence",
+    "es": "dependencia",
+    "fr": "dépendance",
+    "pt": "dependência"
+  },
+  "dipendere": {
+    "en": "depend",
+    "es": "depender",
+    "fr": "dépendre",
+    "pt": "depender"
+  },
+  "diritto": {
+    "en": "right",
+    "es": "derecho",
+    "fr": "droit",
+    "pt": "direito"
+  },
+  "disoccupazione": {
+    "en": "unemployment",
+    "es": "desempleo",
+    "fr": "chômage",
+    "pt": "desemprego"
+  },
+  "disparità": {
+    "en": "disparity",
+    "es": "disparidad",
+    "fr": "disparité",
+    "pt": "disparidade"
+  },
+  "distanza": {
+    "en": "distance",
+    "es": "distancia",
+    "fr": "distance",
+    "pt": "distância"
+  },
+  "disuguaglianza": {
+    "en": "inequality",
+    "es": "desigualdad",
+    "fr": "inégalité",
+    "pt": "desigualdade"
+  },
+  "disumano": {
+    "en": "inhumane",
+    "es": "inhumano",
+    "fr": "inhumain",
+    "pt": "desumano"
+  },
+  "dolore": {
+    "en": "pain",
+    "es": "dolor",
+    "fr": "douleur",
+    "pt": "dor"
+  },
+  "dominatore": {
+    "en": "dominator",
+    "es": "dominador",
+    "fr": "dominateur",
+    "pt": "dominador"
+  },
+  "donna": {
+    "en": "woman",
+    "es": "mujer",
+    "fr": "femme",
+    "pt": "mulher"
+  },
+  "dura": {
+    "en": "harsh",
+    "es": "duro",
+    "fr": "dur",
+    "pt": "duro"
+  },
+  "economia": {
+    "en": "economy",
+    "es": "economía",
+    "fr": "économie",
+    "pt": "economia"
+  },
+  "efficienza": {
+    "en": "efficiency",
+    "es": "eficiencia",
+    "fr": "efficacité",
+    "pt": "eficiência"
+  },
+  "equità": {
+    "en": "equity",
+    "es": "equidad",
+    "fr": "équité",
+    "pt": "equidade"
+  },
+  "esagerato": {
+    "en": "excessive",
+    "es": "exagerado",
+    "fr": "exagéré",
+    "pt": "exagerado"
+  },
+  "estremo": {
+    "en": "extreme",
+    "es": "extremo",
+    "fr": "extrême",
+    "pt": "extremo"
+  },
+  "fabbrica": {
+    "en": "factory",
+    "es": "fábrica",
+    "fr": "usine",
+    "pt": "fábrica"
+  },
+  "famiglia": {
+    "en": "family",
+    "es": "familia",
+    "fr": "famille",
+    "pt": "família"
+  },
+  "fatica": {
+    "en": "hardship",
+    "es": "fatiga",
+    "fr": "effort",
+    "pt": "fadiga"
+  },
+  "forte": {
+    "en": "strong",
+    "es": "fuerte",
+    "fr": "fort",
+    "pt": "forte"
+  },
+  "fortuna": {
+    "en": "fortune",
+    "es": "fortuna",
+    "fr": "chance",
+    "pt": "fortuna"
+  },
+  "fratelli": {
+    "en": "brothers",
+    "es": "hermanos",
+    "fr": "frères",
+    "pt": "irmãos"
+  },
+  "giogo": {
+    "en": "yoke",
+    "es": "yugo",
+    "fr": "joug",
+    "pt": "jug"
+  },
+  "giustizia": {
+    "en": "justice",
+    "es": "justicia",
+    "fr": "justice",
+    "pt": "justiça"
+  },
+  "governo": {
+    "en": "government",
+    "es": "gobierno",
+    "fr": "gouvernement",
+    "pt": "governo"
+  },
+  "guadagno": {
+    "en": "gain",
+    "es": "ganancia",
+    "fr": "gain",
+    "pt": "ganho"
+  },
+  "guerra": {
+    "en": "war",
+    "es": "guerra",
+    "fr": "guerre",
+    "pt": "guerra"
+  },
+  "imperialismo": {
+    "en": "imperialism",
+    "es": "imperialismo",
+    "fr": "impérialisme",
+    "pt": "imperialismo"
+  },
+  "imprenditore": {
+    "en": "entrepreneur",
+    "es": "emprendedor",
+    "fr": "entrepreneur",
+    "pt": "empreendedor"
+  },
+  "indifferenza": {
+    "en": "indifference",
+    "es": "indiferencia",
+    "fr": "indifférence",
+    "pt": "indiferença"
+  },
+  "indigente": {
+    "en": "needy",
+    "es": "indigente",
+    "fr": "indigent",
+    "pt": "indigente"
+  },
+  "industria": {
+    "en": "industry",
+    "es": "industria",
+    "fr": "industrie",
+    "pt": "indústria"
+  },
+  "ineguaglianze": {
+    "en": "inequalities",
+    "es": "desigualdades",
+    "fr": "inégalités",
+    "pt": "desigualdades"
+  },
+  "inerzia": {
+    "en": "inertia",
+    "es": "inercia",
+    "fr": "inertie",
+    "pt": "inércia"
+  },
+  "ingiustizia": {
+    "en": "injustice",
+    "es": "injusticia",
+    "fr": "injustice",
+    "pt": "injustiça"
+  },
+  "ingiusto": {
+    "en": "unjust",
+    "es": "injusto",
+    "fr": "injuste",
+    "pt": "injusto"
+  },
+  "insaziabile": {
+    "en": "insatiable",
+    "es": "insaciable",
+    "fr": "insatiable",
+    "pt": "insaciável"
+  },
+  "internazionale": {
+    "en": "international",
+    "es": "internacional",
+    "fr": "international",
+    "pt": "internacional"
+  },
+  "lavoratori": {
+    "en": "workers",
+    "es": "trabajadores",
+    "fr": "travailleurs",
+    "pt": "trabalhadores"
+  },
+  "lavoro": {
+    "en": "work",
+    "es": "trabajo",
+    "fr": "travail",
+    "pt": "trabalho"
+  },
+  "legge": {
+    "en": "law",
+    "es": "ley",
+    "fr": "loi",
+    "pt": "lei"
+  },
+  "leggi": {
+    "en": "laws",
+    "es": "leyes",
+    "fr": "lois",
+    "pt": "leis"
+  },
+  "legislatore": {
+    "en": "legislator",
+    "es": "legislador",
+    "fr": "législateur",
+    "pt": "legislador"
+  },
+  "liberalismo": {
+    "en": "liberalism",
+    "es": "liberalismo",
+    "fr": "libéralisme",
+    "pt": "liberalismo"
+  },
+  "liberismo": {
+    "en": "liberalism",
+    "es": "liberalismo",
+    "fr": "libéralisme",
+    "pt": "liberalismo"
+  },
+  "libertà": {
+    "en": "freedom",
+    "es": "libertad",
+    "fr": "liberté",
+    "pt": "liberdade"
+  },
+  "lusso": {
+    "en": "luxury",
+    "es": "lujo",
+    "fr": "luxe",
+    "pt": "luxo"
+  },
+  "macchina": {
+    "en": "machine",
+    "es": "máquina",
+    "fr": "machine",
+    "pt": "máquina"
+  },
+  "male": {
+    "en": "evils",
+    "es": "males",
+    "fr": "maux",
+    "pt": "males"
+  },
+  "malessere": {
+    "en": "ill-being",
+    "es": "malestar",
+    "fr": "malaise",
+    "pt": "mal-estar"
+  },
+  "mali": {
+    "en": "evil",
+    "es": "mal",
+    "fr": "mal",
+    "pt": "mal"
+  },
+  "mancare": {
+    "en": "lack",
+    "es": "faltar",
+    "fr": "manquer",
+    "pt": "faltar"
+  },
+  "mantenere": {
+    "en": "maintain",
+    "es": "mantener",
+    "fr": "maintenir",
+    "pt": "manter"
+  },
+  "marito": {
+    "en": "husband",
+    "es": "marido",
+    "fr": "mari",
+    "pt": "marido"
+  },
+  "mercato": {
+    "en": "market",
+    "es": "mercado",
+    "fr": "marché",
+    "pt": "mercado"
+  },
+  "mezzi": {
+    "en": "means",
+    "es": "medios",
+    "fr": "moyens",
+    "pt": "meios"
+  },
+  "migliorare": {
+    "en": "improve",
+    "es": "mejorar",
+    "fr": "améliorer",
+    "pt": "melhorar"
+  },
+  "miseria": {
+    "en": "misery",
+    "es": "miseria",
+    "fr": "misère",
+    "pt": "miséria"
+  },
+  "moglie": {
+    "en": "wife",
+    "es": "esposa",
+    "fr": "épouse",
+    "pt": "esposa"
+  },
+  "molti": {
+    "en": "many",
+    "es": "muchos",
+    "fr": "nombreux",
+    "pt": "muitos"
+  },
+  "moltitudine": {
+    "en": "multitude",
+    "es": "multitud",
+    "fr": "multitude",
+    "pt": "multidão"
+  },
+  "monarchia": {
+    "en": "monarchy",
+    "es": "monarquía",
+    "fr": "monarchie",
+    "pt": "monarquia"
+  },
+  "morale": {
+    "en": "morality",
+    "es": "moral",
+    "fr": "morale",
+    "pt": "moral"
+  },
+  "necessario": {
+    "en": "necessary",
+    "es": "necesario",
+    "fr": "nécessaire",
+    "pt": "necessário"
+  },
+  "necessità": {
+    "en": "necessity",
+    "es": "necesidad",
+    "fr": "nécessité",
+    "pt": "necessidade"
+  },
+  "novità": {
+    "en": "novelty",
+    "es": "novedad",
+    "fr": "nouveauté",
+    "pt": "novidade"
+  },
+  "offensivo": {
+    "en": "offensive",
+    "es": "ofensivo",
+    "fr": "offensant",
+    "pt": "ofensivo"
+  },
+  "omosessuale": {
+    "en": "homosexuality",
+    "es": "homosexualidad",
+    "fr": "homosexualité",
+    "pt": "homossexualidade"
+  },
+  "omosessualità": {
+    "en": "homosexuality",
+    "es": "homosexualidad",
+    "fr": "homosexualité",
+    "pt": "homossexualidade"
+  },
+  "operai": {
+    "en": "laborers",
+    "es": "obreros",
+    "fr": "ouvriers",
+    "pt": "operário"
+  },
+  "oppressione": {
+    "en": "oppression",
+    "es": "opresión",
+    "fr": "oppression",
+    "pt": "opressão"
+  },
+  "opprimere": {
+    "en": "oppress",
+    "es": "oprimir",
+    "fr": "opprimer",
+    "pt": "oprimir"
+  },
+  "opzione": {
+    "en": "option",
+    "es": "opción",
+    "fr": "option",
+    "pt": "opção"
+  },
+  "organismo": {
+    "en": "organism",
+    "es": "organismo",
+    "fr": "organisme",
+    "pt": "organismo"
+  },
+  "pace": {
+    "en": "peace",
+    "es": "paz",
+    "fr": "paix",
+    "pt": "paz"
+  },
+  "padrone": {
+    "en": "master",
+    "es": "dueño",
+    "fr": "maître",
+    "pt": "patrão"
+  },
+  "paga": {
+    "en": "pay",
+    "es": "paga",
+    "fr": "paie",
+    "pt": "paga"
+  },
+  "paradiso": {
+    "en": "heaven",
+    "es": "paraíso",
+    "fr": "paradis",
+    "pt": "paraíso"
+  },
+  "persona": {
+    "en": "person",
+    "es": "persona",
+    "fr": "personne",
+    "pt": "pessoa"
+  },
+  "piaceri": {
+    "en": "pleasures",
+    "es": "placeres",
+    "fr": "plaisirs",
+    "pt": "prazeres"
+  },
+  "piaga": {
+    "en": "plague",
+    "es": "llaga",
+    "fr": "plaie",
+    "pt": "chaga"
+  },
+  "pietà": {
+    "en": "pity",
+    "es": "piedad",
+    "fr": "pitié",
+    "pt": "piedade"
+  },
+  "pochi": {
+    "en": "few",
+    "es": "pocos",
+    "fr": "peu",
+    "pt": "poucos"
+  },
+  "politica": {
+    "en": "politics",
+    "es": "política",
+    "fr": "politique",
+    "pt": "política"
+  },
+  "popolazione": {
+    "en": "population",
+    "es": "población",
+    "fr": "population",
+    "pt": "população"
+  },
+  "poveri": {
+    "en": "poor",
+    "es": "pobre",
+    "fr": "pauvre",
+    "pt": "pobre"
+  },
+  "povero": {
+    "en": "poor",
+    "es": "pobre",
+    "fr": "pauvre",
+    "pt": "pobre"
+  },
+  "povertà": {
+    "en": "poverty",
+    "es": "pobreza",
+    "fr": "pauvreté",
+    "pt": "pobreza"
+  },
+  "produzione": {
+    "en": "production",
+    "es": "producción",
+    "fr": "production",
+    "pt": "produção"
+  },
+  "professione": {
+    "en": "profession",
+    "es": "profesión",
+    "fr": "profession",
+    "pt": "profissão"
+  },
+  "progresso": {
+    "en": "progress",
+    "es": "progreso",
+    "fr": "progrès",
+    "pt": "progresso"
+  },
+  "proletari": {
+    "en": "proletariat",
+    "es": "proletarios",
+    "fr": "prolétaires",
+    "pt": "proletários"
+  },
+  "promozione": {
+    "en": "promotion",
+    "es": "promoción",
+    "fr": "promotion",
+    "pt": "promoção"
+  },
+  "proporzionale": {
+    "en": "proportional",
+    "es": "proporcional",
+    "fr": "proportionnel",
+    "pt": "proporcional"
+  },
+  "proprietà": {
+    "en": "property",
+    "es": "propiedad",
+    "fr": "propriété",
+    "pt": "propriedade"
+  },
+  "pubblica": {
+    "en": "public",
+    "es": "público",
+    "fr": "publique",
+    "pt": "público"
+  },
+  "remunerazione": {
+    "en": "remuneration",
+    "es": "remuneración",
+    "fr": "rémunération",
+    "pt": "remuneração"
+  },
+  "responsabilità": {
+    "en": "responsibility",
+    "es": "responsabilidad",
+    "fr": "responsabilité",
+    "pt": "responsabilidade"
+  },
+  "ricchezza": {
+    "en": "wealth",
+    "es": "riqueza",
+    "fr": "richesse",
+    "pt": "riqueza"
+  },
+  "ricco": {
+    "en": "rich",
+    "es": "rico",
+    "fr": "riche",
+    "pt": "rico"
+  },
+  "ridondanza": {
+    "en": "redundancy",
+    "es": "redundancia",
+    "fr": "redondance",
+    "pt": "redundância"
+  },
+  "ridurre": {
+    "en": "reduce",
+    "es": "reducir",
+    "fr": "réduire",
+    "pt": "reduzir"
+  },
+  "ripartizione": {
+    "en": "distribution",
+    "es": "repartición",
+    "fr": "répartition",
+    "pt": "repartição"
+  },
+  "risparmio": {
+    "en": "savings",
+    "es": "ahorro",
+    "fr": "épargne",
+    "pt": "poupança"
+  },
+  "rivendicare": {
+    "en": "claim",
+    "es": "reivindicar",
+    "fr": "revendiquer",
+    "pt": "reivindicar"
+  },
+  "rivendicazione": {
+    "en": "claim",
+    "es": "reivindicación",
+    "fr": "revendication",
+    "pt": "reivindicação"
+  },
+  "ruolo": {
+    "en": "role",
+    "es": "papel",
+    "fr": "rôle",
+    "pt": "papel"
+  },
+  "salario": {
+    "en": "salary",
+    "es": "salario",
+    "fr": "salaire",
+    "pt": "salário"
+  },
+  "sangue": {
+    "en": "blood",
+    "es": "sangre",
+    "fr": "sang",
+    "pt": "sangue"
+  },
+  "scienza": {
+    "en": "science",
+    "es": "ciencia",
+    "fr": "science",
+    "pt": "Ciência"
+  },
+  "servi": {
+    "en": "servile",
+    "es": "siervos",
+    "fr": "serviteur",
+    "pt": "servos"
+  },
+  "servile": {
+    "en": "servile",
+    "es": "servil",
+    "fr": "servile",
+    "pt": "servil"
+  },
+  "sesso": {
+    "en": "gender",
+    "es": "sexo",
+    "fr": "sexe",
+    "pt": "sexo"
+  },
+  "sete": {
+    "en": "thirst",
+    "es": "sed",
+    "fr": "soif",
+    "pt": "sede"
+  },
+  "sfrenata": {
+    "en": "unrestrained",
+    "es": "desenfrenada",
+    "fr": "effréné",
+    "pt": "desenfreada"
+  },
+  "silenzio": {
+    "en": "silence",
+    "es": "silencio",
+    "fr": "silence",
+    "pt": "silêncio"
+  },
+  "sindacato": {
+    "en": "union",
+    "es": "sindicato",
+    "fr": "syndicat",
+    "pt": "sindicato"
+  },
+  "sociale": {
+    "en": "justice",
+    "es": "social",
+    "fr": "sociale",
+    "pt": "social"
+  },
+  "socialismo": {
+    "en": "socialism",
+    "es": "socialismo",
+    "fr": "socialisme",
+    "pt": "socialismo"
+  },
+  "solidarietà": {
+    "en": "solidarity",
+    "es": "solidaridad",
+    "fr": "solidarité",
+    "pt": "solidariedade"
+  },
+  "sorelle": {
+    "en": "sisters",
+    "es": "hermanas",
+    "fr": "sœurs",
+    "pt": "irmãs"
+  },
+  "sottomettersi": {
+    "en": "to submit",
+    "es": "someterse",
+    "fr": "soumettre",
+    "pt": "submeter-se"
+  },
+  "speculatore": {
+    "en": "speculator",
+    "es": "especulador",
+    "fr": "spéculateur",
+    "pt": "especulador"
+  },
+  "stipendio": {
+    "en": "salary",
+    "es": "salario",
+    "fr": "salaire",
+    "pt": "salário"
+  },
+  "stridente": {
+    "en": "jarring",
+    "es": "discordante",
+    "fr": "strident",
+    "pt": "discordante"
+  },
+  "struttura": {
+    "en": "structure",
+    "es": "estructura",
+    "fr": "structure",
+    "pt": "estrutura"
+  },
+  "sussidiarietà": {
+    "en": "subsidiarity",
+    "es": "subsidiariedad",
+    "fr": "subsidiarité",
+    "pt": "subsidiariedade"
+  },
+  "sviluppo": {
+    "en": "development",
+    "es": "desarrollo",
+    "fr": "développement",
+    "pt": "desenvolvimento"
+  },
+  "terra": {
+    "en": "earth",
+    "es": "tierra",
+    "fr": "terre",
+    "pt": "terra"
+  },
+  "terreni": {
+    "en": "earthly",
+    "es": "terreno",
+    "fr": "terrestre",
+    "pt": "terrenos"
+  },
+  "umana": {
+    "en": "human",
+    "es": "humana",
+    "fr": "humaine",
+    "pt": "humano"
+  },
+  "uomo": {
+    "en": "man",
+    "es": "hombre",
+    "fr": "homme",
+    "pt": "homem"
+  },
+  "usura": {
+    "en": "usury",
+    "es": "usura",
+    "fr": "usure",
+    "pt": "usura"
+  },
+  "valore": {
+    "en": "value",
+    "es": "valor",
+    "fr": "valeur",
+    "pt": "valor"
+  }
+}

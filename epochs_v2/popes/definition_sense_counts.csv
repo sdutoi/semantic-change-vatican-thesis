@@ -1,0 +1,226 @@
+set,word,epoch,n,sense,count
+target,altissimi,1963_paul_vi,25,"the Most High, God",2
+target,altissimi,1963_paul_vi,25,"very high, adjective",22
+target,altissimi,1963_paul_vi,25,other,1
+target,altissimi,1978_john_paul_ii,25,"the Most High, God",12
+target,altissimi,1978_john_paul_ii,25,"very high, adjective",10
+target,altissimi,1978_john_paul_ii,25,other,3
+target,autorità,1963_paul_vi,25,office-holders,9
+target,autorità,1963_paul_vi,25,power,14
+target,autorità,1963_paul_vi,25,other,2
+target,autorità,1978_john_paul_ii,25,office-holders,16
+target,autorità,1978_john_paul_ii,25,power,8
+target,autorità,1978_john_paul_ii,25,other,1
+target,capitale,1958_john_xxiii,25,capital city,5
+target,capitale,1958_john_xxiii,25,capital punishment,0
+target,capitale,1958_john_xxiii,25,"fundamental, adjective",2
+target,capitale,1958_john_xxiii,25,"wealth, means of production",16
+target,capitale,1958_john_xxiii,25,other,2
+target,capitale,1963_paul_vi,25,capital city,7
+target,capitale,1963_paul_vi,25,capital punishment,0
+target,capitale,1963_paul_vi,25,"fundamental, adjective",16
+target,capitale,1963_paul_vi,25,"wealth, means of production",1
+target,capitale,1963_paul_vi,25,other,1
+target,capitale,1978_john_paul_ii,25,capital city,15
+target,capitale,1978_john_paul_ii,25,capital punishment,0
+target,capitale,1978_john_paul_ii,25,"fundamental, adjective",4
+target,capitale,1978_john_paul_ii,25,"wealth, means of production",4
+target,capitale,1978_john_paul_ii,25,other,2
+target,capitale,2005_benedict_xvi,25,capital city,16
+target,capitale,2005_benedict_xvi,25,capital punishment,1
+target,capitale,2005_benedict_xvi,25,"fundamental, adjective",1
+target,capitale,2005_benedict_xvi,25,"wealth, means of production",4
+target,capitale,2005_benedict_xvi,25,other,3
+target,capitale,2013_francis,25,capital city,9
+target,capitale,2013_francis,25,capital punishment,2
+target,capitale,2013_francis,25,"fundamental, adjective",4
+target,capitale,2013_francis,25,"wealth, means of production",7
+target,capitale,2013_francis,25,other,3
+target,denaro,1939_pius_xii,9,"wealth, as attachment or power",1
+target,denaro,1939_pius_xii,9,"money, plainly",8
+target,denaro,1939_pius_xii,9,other,0
+target,denaro,1958_john_xxiii,8,"wealth, as attachment or power",5
+target,denaro,1958_john_xxiii,8,"money, plainly",3
+target,denaro,1958_john_xxiii,8,other,0
+target,dignità,1963_paul_vi,25,rank or office,5
+target,dignità,1963_paul_vi,25,worth of the human person,12
+target,dignità,1963_paul_vi,25,worth of a calling or state,8
+target,dignità,1963_paul_vi,25,other,0
+target,dignità,1978_john_paul_ii,25,rank or office,1
+target,dignità,1978_john_paul_ii,25,worth of the human person,22
+target,dignità,1978_john_paul_ii,25,worth of a calling or state,2
+target,dignità,1978_john_paul_ii,25,other,0
+target,dipendere,2013_francis,25,to be under an authority or employer,3
+target,dipendere,2013_francis,25,"to be determined by, to rest on",22
+target,dipendere,2013_francis,25,other,0
+target,dipendere,2025_leo_xiv,25,to be under an authority or employer,8
+target,dipendere,2025_leo_xiv,25,"to be determined by, to rest on",17
+target,dipendere,2025_leo_xiv,25,other,0
+target,diritto,1963_paul_vi,25,"law, a body of norms",6
+target,diritto,1963_paul_vi,25,"a right, what is due",18
+target,diritto,1963_paul_vi,25,"upright, adjective",0
+target,diritto,1963_paul_vi,25,other,1
+target,diritto,1978_john_paul_ii,25,"law, a body of norms",2
+target,diritto,1978_john_paul_ii,25,"a right, what is due",20
+target,diritto,1978_john_paul_ii,25,"upright, adjective",0
+target,diritto,1978_john_paul_ii,25,other,3
+target,distanza,1958_john_xxiii,25,interval of time,17
+target,distanza,1958_john_xxiii,25,"remote, not in person",0
+target,distanza,1958_john_xxiii,25,physical or geographic,0
+target,distanza,1958_john_xxiii,25,"separation of persons, or from God",6
+target,distanza,1958_john_xxiii,25,other,2
+target,distanza,1963_paul_vi,25,interval of time,5
+target,distanza,1963_paul_vi,25,"remote, not in person",0
+target,distanza,1963_paul_vi,25,physical or geographic,0
+target,distanza,1963_paul_vi,25,"separation of persons, or from God",16
+target,distanza,1963_paul_vi,25,other,4
+target,economia,1958_john_xxiii,25,Holy See finances,0
+target,economia,1958_john_xxiii,25,economy of salvation,1
+target,economia,1958_john_xxiii,25,"household, thrift, economy of means",0
+target,economia,1958_john_xxiii,25,economic system,22
+target,economia,1958_john_xxiii,25,other,2
+target,economia,1963_paul_vi,25,Holy See finances,0
+target,economia,1963_paul_vi,25,economy of salvation,9
+target,economia,1963_paul_vi,25,"household, thrift, economy of means",2
+target,economia,1963_paul_vi,25,economic system,12
+target,economia,1963_paul_vi,25,other,2
+target,economia,1978_john_paul_ii,25,Holy See finances,0
+target,economia,1978_john_paul_ii,25,economy of salvation,7
+target,economia,1978_john_paul_ii,25,"household, thrift, economy of means",0
+target,economia,1978_john_paul_ii,25,economic system,15
+target,economia,1978_john_paul_ii,25,other,3
+target,economia,2005_benedict_xvi,25,Holy See finances,0
+target,economia,2005_benedict_xvi,25,economy of salvation,2
+target,economia,2005_benedict_xvi,25,"household, thrift, economy of means",0
+target,economia,2005_benedict_xvi,25,economic system,22
+target,economia,2005_benedict_xvi,25,other,1
+target,economia,2013_francis,25,Holy See finances,7
+target,economia,2013_francis,25,economy of salvation,0
+target,economia,2013_francis,25,"household, thrift, economy of means",1
+target,economia,2013_francis,25,economic system,17
+target,economia,2013_francis,25,other,0
+target,efficienza,1963_paul_vi,25,of the Church's work,9
+target,efficienza,1963_paul_vi,25,economic or productive,2
+target,efficienza,1963_paul_vi,25,"working well, general",14
+target,efficienza,1963_paul_vi,25,other,0
+target,efficienza,1978_john_paul_ii,25,of the Church's work,3
+target,efficienza,1978_john_paul_ii,25,economic or productive,8
+target,efficienza,1978_john_paul_ii,25,"working well, general",13
+target,efficienza,1978_john_paul_ii,25,other,1
+target,fabbrica,1963_paul_vi,25,the Fabbrica of a cathedral or basilica,10
+target,fabbrica,1963_paul_vi,25,factory,15
+target,fabbrica,1963_paul_vi,25,other,0
+target,fabbrica,1978_john_paul_ii,25,the Fabbrica of a cathedral or basilica,3
+target,fabbrica,1978_john_paul_ii,25,factory,22
+target,fabbrica,1978_john_paul_ii,25,other,0
+target,fabbrica,2005_benedict_xvi,7,the Fabbrica of a cathedral or basilica,4
+target,fabbrica,2005_benedict_xvi,7,factory,2
+target,fabbrica,2005_benedict_xvi,7,other,1
+target,fortuna,1978_john_paul_ii,25,makeshift,1
+target,fortuna,1978_john_paul_ii,25,"wealth, prosperity",5
+target,fortuna,1978_john_paul_ii,25,"lot, chance",5
+target,fortuna,1978_john_paul_ii,25,"privilege, grace",13
+target,fortuna,1978_john_paul_ii,25,other,1
+target,fortuna,2005_benedict_xvi,25,makeshift,2
+target,fortuna,2005_benedict_xvi,25,"wealth, prosperity",3
+target,fortuna,2005_benedict_xvi,25,"lot, chance",13
+target,fortuna,2005_benedict_xvi,25,"privilege, grace",5
+target,fortuna,2005_benedict_xvi,25,other,2
+target,governo,1963_paul_vi,25,of the Church,13
+target,governo,1963_paul_vi,25,"of a state, state authorities",9
+target,governo,1963_paul_vi,25,other,3
+target,governo,1978_john_paul_ii,25,of the Church,3
+target,governo,1978_john_paul_ii,25,"of a state, state authorities",21
+target,governo,1978_john_paul_ii,25,other,1
+target,macchina,2013_francis,25,car,8
+target,macchina,2013_francis,25,"artificial intelligence, computing",4
+target,macchina,2013_francis,25,organisation or system,1
+target,macchina,2013_francis,25,"tool, mechanism, technology",6
+target,macchina,2013_francis,25,other,6
+target,macchina,2025_leo_xiv,23,car,1
+target,macchina,2025_leo_xiv,23,"artificial intelligence, computing",13
+target,macchina,2025_leo_xiv,23,organisation or system,2
+target,macchina,2025_leo_xiv,23,"tool, mechanism, technology",4
+target,macchina,2025_leo_xiv,23,other,3
+target,moglie,1978_john_paul_ii,25,the wife of a named person,6
+target,moglie,1978_john_paul_ii,25,the Church as bride,2
+target,moglie,1978_john_paul_ii,25,"a wife, in marriage in general",16
+target,moglie,1978_john_paul_ii,25,other,1
+target,moglie,2005_benedict_xvi,25,the wife of a named person,14
+target,moglie,2005_benedict_xvi,25,the Church as bride,1
+target,moglie,2005_benedict_xvi,25,"a wife, in marriage in general",6
+target,moglie,2005_benedict_xvi,25,other,4
+target,occupazione,1963_paul_vi,25,"seizure, military occupation",1
+target,occupazione,1963_paul_vi,25,"work, employment",8
+target,occupazione,1963_paul_vi,25,"activity, business in hand",16
+target,occupazione,1963_paul_vi,25,other,0
+target,occupazione,1978_john_paul_ii,25,"seizure, military occupation",6
+target,occupazione,1978_john_paul_ii,25,"work, employment",13
+target,occupazione,1978_john_paul_ii,25,"activity, business in hand",4
+target,occupazione,1978_john_paul_ii,25,other,2
+target,padrone,1963_paul_vi,25,"employer, owner, head of a house",3
+target,padrone,1963_paul_vi,25,"in control, master of oneself",11
+target,padrone,1963_paul_vi,25,"lord: God, Christ, a ruler",8
+target,padrone,1963_paul_vi,25,other,3
+target,padrone,1978_john_paul_ii,25,"employer, owner, head of a house",4
+target,padrone,1978_john_paul_ii,25,"in control, master of oneself",3
+target,padrone,1978_john_paul_ii,25,"lord: God, Christ, a ruler",14
+target,padrone,1978_john_paul_ii,25,other,4
+target,poveri,1978_john_paul_ii,25,"the poor in spirit, the humble",9
+target,poveri,1978_john_paul_ii,25,poor countries,2
+target,poveri,1978_john_paul_ii,25,people in need,14
+target,poveri,1978_john_paul_ii,25,other,0
+target,poveri,2005_benedict_xvi,25,"the poor in spirit, the humble",3
+target,poveri,2005_benedict_xvi,25,poor countries,3
+target,poveri,2005_benedict_xvi,25,people in need,19
+target,poveri,2005_benedict_xvi,25,other,0
+target,proprietà,1958_john_xxiii,25,"a characteristic, propriety",6
+target,proprietà,1958_john_xxiii,25,"ownership, what is owned",19
+target,proprietà,1958_john_xxiii,25,other,0
+target,proprietà,1963_paul_vi,25,"a characteristic, propriety",13
+target,proprietà,1963_paul_vi,25,"ownership, what is owned",12
+target,proprietà,1963_paul_vi,25,other,0
+target,servile,1963_paul_vi,25,manual work,1
+target,servile,1963_paul_vi,25,deference to fashion and ideas,12
+target,servile,1963_paul_vi,25,"slavery, the slave's fear",3
+target,servile,1963_paul_vi,25,"submission, other",9
+target,servile,1963_paul_vi,25,other,0
+target,servile,1978_john_paul_ii,25,manual work,0
+target,servile,1978_john_paul_ii,25,deference to fashion and ideas,0
+target,servile,1978_john_paul_ii,25,"slavery, the slave's fear",19
+target,servile,1978_john_paul_ii,25,"submission, other",6
+target,servile,1978_john_paul_ii,25,other,0
+target,sorelle,1963_paul_vi,25,women religious,6
+target,sorelle,1963_paul_vi,25,sisters by birth,1
+target,sorelle,1963_paul_vi,25,women addressed with the brothers,12
+target,sorelle,1963_paul_vi,25,"figurative: churches, cities, arts",5
+target,sorelle,1963_paul_vi,25,other,1
+target,sorelle,1978_john_paul_ii,25,women religious,1
+target,sorelle,1978_john_paul_ii,25,sisters by birth,0
+target,sorelle,1978_john_paul_ii,25,women addressed with the brothers,22
+target,sorelle,1978_john_paul_ii,25,"figurative: churches, cities, arts",1
+target,sorelle,1978_john_paul_ii,25,other,1
+target,sussidiarietà,1958_john_xxiii,6,"within the Church: autonomy, mutual help",0
+target,sussidiarietà,1958_john_xxiii,6,a higher level acts only when a lower cannot,5
+target,sussidiarietà,1958_john_xxiii,6,other,1
+target,sussidiarietà,1963_paul_vi,10,"within the Church: autonomy, mutual help",9
+target,sussidiarietà,1963_paul_vi,10,a higher level acts only when a lower cannot,1
+target,sussidiarietà,1963_paul_vi,10,other,0
+target,terra,1978_john_paul_ii,25,"the Holy Land, the promised land",5
+target,terra,1978_john_paul_ii,25,"soil, land to cultivate",2
+target,terra,1978_john_paul_ii,25,"a country, region or homeland",8
+target,terra,1978_john_paul_ii,25,"the world, the earth",10
+target,terra,1978_john_paul_ii,25,other,0
+target,terra,2005_benedict_xvi,25,"the Holy Land, the promised land",4
+target,terra,2005_benedict_xvi,25,"soil, land to cultivate",3
+target,terra,2005_benedict_xvi,25,"a country, region or homeland",7
+target,terra,2005_benedict_xvi,25,"the world, the earth",11
+target,terra,2005_benedict_xvi,25,other,0
+target,usura,1963_paul_vi,22,wear by time or use,21
+target,usura,1963_paul_vi,22,"the adverb, abundantly",1
+target,usura,1963_paul_vi,22,loan at excessive interest,0
+target,usura,1963_paul_vi,22,other,0
+target,usura,1978_john_paul_ii,25,wear by time or use,14
+target,usura,1978_john_paul_ii,25,"the adverb, abundantly",0
+target,usura,1978_john_paul_ii,25,loan at excessive interest,10
+target,usura,1978_john_paul_ii,25,other,1

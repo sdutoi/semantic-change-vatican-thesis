@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-10-03T13:25:06.674988",
+  "data_dir": "track_a/defs_fr",
+  "K": 50,
+  "seeds": 20,
+  "tag": "",
+  "theo_tag": "",
+  "percentile": 95.0,
+  "lists": [
+    "concrete",
+    "theo"
+  ],
+  "exclude": [],
+  "epochs": [
+    "1979_2012",
+    "2013_2024"
+  ],
+  "flag_rates": {
+    "1979_2012->2013_2024|concrete": {
+      "n_words": 32,
+      "flag_raw_pooled": 0.125,
+      "flag_raw_own": 0.09375,
+      "flag_z_pooled": 0.09375,
+      "flag_z_own": 0.09375
+    },
+    "1979_2012->2013_2024|theo": {
+      "n_words": 26,
+      "flag_raw_pooled": 0.0,
+      "flag_raw_own": 0.07692307692307693,
+      "flag_z_pooled": 0.038461538461538464,
+      "flag_z_own": 0.07692307692307693
+    }
+  },
+  "spread_confound": {
+    "1979_2012->2013_2024": {
+      "spearman_spread_raw": 0.5819619182380265,
+      "spearman_spread_z": -0.23042849672398413
+    }
+  },
+  "repeat_offenders_z": {},
+  "output_csv": "track_a/defs_fr/stress_placebo_matched_K50.csv",
+  "words_csv": "track_a/defs_fr/stress_placebo_matched_K50_words.csv"
+}

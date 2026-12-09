@@ -1,0 +1,3327 @@
+{
+  "_meta": {
+    "language": "es",
+    "built": "2026-08-13T14:38:59",
+    "corpus": "es_pipeline/data/vatican_spanish_corpus_lemmatized.parquet",
+    "spacy_model": "es_core_news_lg",
+    "sample_paragraphs_per_word": 250,
+    "seed": 42,
+    "note": "Miner should match raw lowercased tokens against set(forms) | set(manual_add) - set(manual_block), confirming in-context POS/lemma for noun/verb-ambiguous forms. Counts are corpus-wide raw-token frequencies. 'rule_only' = never produced by the lemmatizer for this lemma: keep (blind spot) or block (false friend). manual_add/manual_block survive rebuilds.",
+    "updated_2026_10_22": "added 9 target lemmas for crosswalk corrections"
+  },
+  "words": {
+    "aborto": {
+      "lemma": "aborto",
+      "category": "target",
+      "forms": {
+        "aborto": 488,
+        "abortos": 14,
+        "aborta": 1
+      },
+      "rule_only": [
+        "aborta"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "abundancia": {
+      "lemma": "abundancia",
+      "category": "target",
+      "forms": {
+        "abundancia": 1594,
+        "abundancias": 2
+      },
+      "rule_only": [
+        "abundancias"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "abusivo": {
+      "lemma": "abusivo",
+      "category": "target",
+      "forms": {
+        "abusiva": 19,
+        "abusivas": 14,
+        "abusivo": 12,
+        "abusivos": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "abuso": {
+      "lemma": "abuso",
+      "category": "target",
+      "forms": {
+        "abusos": 561,
+        "abuso": 483,
+        "abusa": 32
+      },
+      "rule_only": [
+        "abusa"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "acceso": {
+      "lemma": "acceso",
+      "category": "target",
+      "forms": {
+        "acceso": 981,
+        "accesos": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aceleración": {
+      "lemma": "aceleración",
+      "category": "target",
+      "forms": {
+        "aceleración": 43,
+        "aceleraciones": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "acomodado": {
+      "lemma": "acomodado",
+      "category": "target",
+      "forms": {
+        "acomodada": 31,
+        "acomodados": 29,
+        "acomodadas": 28,
+        "acomodado": 23
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "administrador": {
+      "lemma": "administrador",
+      "category": "target",
+      "forms": {
+        "administradores": 365,
+        "administrador": 227
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "agregación": {
+      "lemma": "agregación",
+      "category": "target",
+      "forms": {
+        "agregación": 37,
+        "agregaciones": 15
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "agua": {
+      "lemma": "agua",
+      "category": "control_concrete",
+      "forms": {
+        "agua": 2231,
+        "aguas": 628
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ahorro": {
+      "lemma": "ahorro",
+      "category": "target",
+      "forms": {
+        "ahorro": 37,
+        "ahorros": 36,
+        "ahorra": 29
+      },
+      "rule_only": [
+        "ahorra"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aliviar": {
+      "lemma": "aliviar",
+      "category": "target",
+      "forms": {
+        "aliviar": 462,
+        "aliviaré": 63,
+        "alivia": 51,
+        "alivie": 39,
+        "aliviando": 20,
+        "alivian": 16,
+        "aliviados": 12,
+        "aliviará": 10,
+        "aliviado": 10,
+        "alivien": 7,
+        "alivió": 7,
+        "aliviadas": 3,
+        "aliviarán": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "altos": {
+      "lemma": "alto",
+      "category": "target",
+      "forms": {
+        "alto": 2568,
+        "alta": 1351,
+        "altos": 524,
+        "altas": 469
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "angustia": {
+      "lemma": "angustiar",
+      "category": "target",
+      "forms": {
+        "angustia": 772,
+        "angustiados": 78,
+        "angustian": 27,
+        "angustió": 4,
+        "angustiaron": 2,
+        "angustiar": 2,
+        "angustiéis": 1,
+        "angustio": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "apóstol": {
+      "lemma": "apóstol",
+      "category": "control_theo",
+      "forms": {
+        "apóstoles": 8372,
+        "apóstol": 6061
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "arbitrariedad": {
+      "lemma": "arbitrariedad",
+      "category": "target",
+      "forms": {
+        "arbitrariedad": 63,
+        "arbitrariedades": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "arena": {
+      "lemma": "arena",
+      "category": "control_concrete",
+      "forms": {
+        "arena": 113,
+        "arenas": 52
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aristocracia": {
+      "lemma": "aristocracia",
+      "category": "target",
+      "forms": {
+        "aristocracia": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "armamento": {
+      "lemma": "armamento",
+      "category": "target",
+      "forms": {
+        "armamentos": 298,
+        "armamento": 44
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "asistencia": {
+      "lemma": "asistencia",
+      "category": "target",
+      "forms": {
+        "asistencia": 2287,
+        "asistencias": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "aumentar": {
+      "lemma": "aumentar",
+      "category": "target",
+      "forms": {
+        "aumentar": 484,
+        "aumenta": 400,
+        "aumente": 235,
+        "aumentado": 169,
+        "aumentan": 158,
+        "aumentando": 134,
+        "aumenten": 68,
+        "aumentará": 24,
+        "aumentó": 20,
+        "aumentaron": 11,
+        "aumentarán": 8,
+        "aumentaban": 7,
+        "aumentara": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "autoridad": {
+      "lemma": "autoridad",
+      "category": "target",
+      "forms": {
+        "autoridades": 3545,
+        "autoridad": 2978
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "avaricia": {
+      "lemma": "avaricia",
+      "category": "target",
+      "forms": {
+        "avaricia": 95,
+        "avaricias": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "bautismo": {
+      "lemma": "bautismo",
+      "category": "control_theo",
+      "forms": {
+        "bautismo": 4507,
+        "bautismos": 28
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "bien": {
+      "lemma": "bien",
+      "category": "target",
+      "forms": {
+        "bien": 30895,
+        "bienes": 3593
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "bienes": {
+      "lemma": "bien",
+      "category": "target",
+      "forms": {
+        "bien": 30895,
+        "bienes": 3593
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "bienestar": {
+      "lemma": "bienestar",
+      "category": "target",
+      "forms": {
+        "bienestar": 1728
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "boca": {
+      "lemma": "boca",
+      "category": "control_concrete",
+      "forms": {
+        "boca": 619,
+        "bocas": 14,
+        "bocos": 6,
+        "boco": 1
+      },
+      "rule_only": [
+        "boco",
+        "bocos"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "brazo": {
+      "lemma": "brazo",
+      "category": "control_concrete",
+      "forms": {
+        "brazos": 931,
+        "brazo": 102
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "caballo": {
+      "lemma": "caballo",
+      "category": "control_concrete",
+      "forms": {
+        "caballo": 49,
+        "caballos": 17
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "camino": {
+      "lemma": "camino",
+      "category": "control_concrete",
+      "forms": {
+        "camino": 24442,
+        "caminos": 3617,
+        "camina": 771,
+        "caminas": 13
+      },
+      "rule_only": [
+        "camina",
+        "caminas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "capital": {
+      "lemma": "capital",
+      "category": "target",
+      "forms": {
+        "capital": 1078,
+        "capitales": 114
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "caridad": {
+      "lemma": "caridad",
+      "category": "target",
+      "forms": {
+        "caridad": 12441,
+        "caridades": 13
+      },
+      "rule_only": [
+        "caridades"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "caso": {
+      "lemma": "caso",
+      "category": "control_concrete",
+      "forms": {
+        "casa": 7157,
+        "caso": 2627,
+        "casos": 1453,
+        "casas": 1193
+      },
+      "rule_only": [
+        "casa",
+        "casas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "castidad": {
+      "lemma": "castidad",
+      "category": "target",
+      "forms": {
+        "castidad": 559
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ciencia": {
+      "lemma": "ciencia",
+      "category": "target",
+      "forms": {
+        "ciencia": 2907,
+        "ciencias": 1363
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "científico": {
+      "lemma": "científico",
+      "category": "target",
+      "forms": {
+        "científica": 892,
+        "científico": 844,
+        "científicos": 594,
+        "científicas": 217
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "clases": {
+      "lemma": "clase",
+      "category": "target",
+      "forms": {
+        "clase": 999,
+        "clases": 648
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "codicioso": {
+      "lemma": "codicioso",
+      "category": "target",
+      "forms": {
+        "codiciosos": 6,
+        "codicioso": 2,
+        "codiciosas": 2
+      },
+      "rule_only": [
+        "codiciosas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "color": {
+      "lemma": "color",
+      "category": "control_concrete",
+      "forms": {
+        "color": 189,
+        "colores": 163
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "comienzo": {
+      "lemma": "comienzo",
+      "category": "control_concrete",
+      "forms": {
+        "comienzo": 2741,
+        "comienza": 1831,
+        "comienzos": 628,
+        "comienzas": 14
+      },
+      "rule_only": [
+        "comienza",
+        "comienzas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "compensaciones": {
+      "lemma": "compensación",
+      "category": "target",
+      "forms": {
+        "compensación": 47,
+        "compensaciones": 17
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "competencia": {
+      "lemma": "competencia",
+      "category": "target",
+      "forms": {
+        "competencia": 1429,
+        "competencias": 421
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "compromiso": {
+      "lemma": "compromiso",
+      "category": "target",
+      "forms": {
+        "compromiso": 9230,
+        "compromisos": 1058
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "conceder": {
+      "lemma": "conceder",
+      "category": "target",
+      "forms": {
+        "conceda": 1274,
+        "concedido": 666,
+        "concede": 611,
+        "conceder": 249,
+        "concedió": 227,
+        "concedida": 173,
+        "concedemos": 121,
+        "concedidos": 74,
+        "concedo": 71,
+        "concederá": 54,
+        "concediendo": 45,
+        "concedidas": 42,
+        "conceden": 35,
+        "concedía": 28,
+        "concedan": 17,
+        "concediera": 14,
+        "concedieron": 11
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "concentración": {
+      "lemma": "concentración",
+      "category": "target",
+      "forms": {
+        "concentración": 283,
+        "concentraciones": 23
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "condición": {
+      "lemma": "condición",
+      "category": "target",
+      "forms": {
+        "condiciones": 4166,
+        "condición": 3709
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "contribución": {
+      "lemma": "contribución",
+      "category": "target",
+      "forms": {
+        "contribución": 2927,
+        "contribuciones": 115
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "costo": {
+      "lemma": "costo",
+      "category": "target",
+      "forms": {
+        "costa": 1060,
+        "costas": 103,
+        "costo": 64,
+        "costos": 45
+      },
+      "rule_only": [
+        "costa",
+        "costas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "creador": {
+      "lemma": "creador",
+      "category": "target",
+      "forms": {
+        "creador": 3468,
+        "creadora": 397,
+        "creadores": 62,
+        "creadoras": 27
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cristo": {
+      "lemma": "cristo",
+      "category": "control_theo",
+      "forms": {
+        "cristo": 65449,
+        "cristos": 14,
+        "crista": 2
+      },
+      "rule_only": [
+        "crista"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "crucifijo": {
+      "lemma": "crucifijo",
+      "category": "control_theo",
+      "forms": {
+        "crucifijo": 218,
+        "crucifijos": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cruel": {
+      "lemma": "cruel",
+      "category": "target",
+      "forms": {
+        "cruel": 236,
+        "crueles": 107
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "cruz": {
+      "lemma": "cruz",
+      "category": "control_theo",
+      "forms": {
+        "cruz": 9374,
+        "cruces": 204
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "culpable": {
+      "lemma": "culpable",
+      "category": "target",
+      "forms": {
+        "culpable": 142,
+        "culpables": 118
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "democracia": {
+      "lemma": "democracia",
+      "category": "target",
+      "forms": {
+        "democracia": 594,
+        "democracias": 32
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dependencia": {
+      "lemma": "dependencia",
+      "category": "target",
+      "forms": {
+        "dependencia": 321,
+        "dependencias": 64
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "depender": {
+      "lemma": "depender",
+      "category": "target",
+      "forms": {
+        "depende": 1474,
+        "dependen": 323,
+        "dependerá": 121,
+        "depender": 75,
+        "dependa": 45,
+        "dependiendo": 37,
+        "dependemos": 22,
+        "dependiera": 18,
+        "dependerán": 11,
+        "dependiese": 10,
+        "dependían": 8,
+        "dependido": 5,
+        "dependerían": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "depositario": {
+      "lemma": "depositario",
+      "category": "target",
+      "forms": {
+        "depositaria": 114,
+        "depositarios": 69,
+        "depositario": 46,
+        "depositarias": 11
+      },
+      "rule_only": [
+        "depositarias"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "derecho": {
+      "lemma": "derecho",
+      "category": "target",
+      "forms": {
+        "derecho": 7593,
+        "derechos": 6915,
+        "derecha": 295,
+        "derechas": 6
+      },
+      "rule_only": [
+        "derecha",
+        "derechas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "desarrollo": {
+      "lemma": "desarrollo",
+      "category": "target",
+      "forms": {
+        "desarrollo": 9729,
+        "desarrolla": 1078,
+        "desarrollos": 123,
+        "desarrollas": 1
+      },
+      "rule_only": [
+        "desarrolla",
+        "desarrollas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "desempleo": {
+      "lemma": "desempleo",
+      "category": "target",
+      "forms": {
+        "desempleo": 277
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "desenfrenada": {
+      "lemma": "desenfrenado",
+      "category": "target",
+      "forms": {
+        "desenfrenada": 82,
+        "desenfrenado": 66,
+        "desenfrenados": 11,
+        "desenfrenadas": 6
+      },
+      "rule_only": [
+        "desenfrenadas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "desigualdad": {
+      "lemma": "desigualdad",
+      "category": "target",
+      "forms": {
+        "desigualdades": 372,
+        "desigualdad": 221
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "desigualdades": {
+      "lemma": "desigualdad",
+      "category": "target",
+      "forms": {
+        "desigualdades": 372,
+        "desigualdad": 221
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "diferencia": {
+      "lemma": "diferenciar",
+      "category": "target",
+      "forms": {
+        "diferencia": 821,
+        "diferencian": 28,
+        "diferenciar": 8,
+        "diferenciamos": 4,
+        "diferenciando": 2,
+        "diferencie": 2,
+        "diferenciaba": 1,
+        "diferenciaban": 1,
+        "diferenciarán": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dignidad": {
+      "lemma": "dignidad",
+      "category": "target",
+      "forms": {
+        "dignidad": 10455,
+        "dignidades": 9
+      },
+      "rule_only": [
+        "dignidades"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "digno": {
+      "lemma": "digno",
+      "category": "target",
+      "forms": {
+        "digna": 1542,
+        "digno": 1134,
+        "dignos": 641,
+        "dignas": 312
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dinero": {
+      "lemma": "dinero",
+      "category": "target",
+      "forms": {
+        "dinero": 1117
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dios": {
+      "lemma": "dios",
+      "category": "control_theo",
+      "forms": {
+        "dios": 119698,
+        "dioses": 189
+      },
+      "rule_only": [
+        "dioses"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "discordante": {
+      "lemma": "discordante",
+      "category": "target",
+      "forms": {
+        "discordantes": 11,
+        "discordante": 5
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "disparidad": {
+      "lemma": "disparidad",
+      "category": "target",
+      "forms": {
+        "disparidad": 37,
+        "disparidades": 23
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "distancia": {
+      "lemma": "distancia",
+      "category": "target",
+      "forms": {
+        "distancia": 681,
+        "distancias": 266,
+        "distancio": 1
+      },
+      "rule_only": [
+        "distancio"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dolor": {
+      "lemma": "dolor",
+      "category": "target",
+      "forms": {
+        "dolor": 3495,
+        "dolores": 862
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "dominador": {
+      "lemma": "dominador",
+      "category": "target",
+      "forms": {
+        "dominadores": 39,
+        "dominador": 30,
+        "dominadora": 10,
+        "dominadoras": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "duro": {
+      "lemma": "duro",
+      "category": "target",
+      "forms": {
+        "dura": 674,
+        "duro": 384,
+        "duras": 290,
+        "duros": 167
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "débil": {
+      "lemma": "débil",
+      "category": "target",
+      "forms": {
+        "débiles": 1533,
+        "débil": 648
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "día": {
+      "lemma": "día",
+      "category": "control_concrete",
+      "forms": {
+        "día": 15715,
+        "días": 10518,
+        "díos": 9
+      },
+      "rule_only": [
+        "díos"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "economía": {
+      "lemma": "economía",
+      "category": "target",
+      "forms": {
+        "economía": 1990,
+        "economías": 92
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "eficiencia": {
+      "lemma": "eficiencia",
+      "category": "target",
+      "forms": {
+        "eficiencia": 270,
+        "eficiencias": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "empleo": {
+      "lemma": "empleo",
+      "category": "target",
+      "forms": {
+        "empleo": 470,
+        "emplea": 84,
+        "empleos": 24,
+        "empleas": 1
+      },
+      "rule_only": [
+        "emplea",
+        "empleas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "emprendedor": {
+      "lemma": "emprendedor",
+      "category": "target",
+      "forms": {
+        "emprendedor": 49,
+        "emprendedores": 27,
+        "emprendedora": 11,
+        "emprendedoras": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "equidad": {
+      "lemma": "equidad",
+      "category": "target",
+      "forms": {
+        "equidad": 383
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "escritura": {
+      "lemma": "escritura",
+      "category": "control_theo",
+      "forms": {
+        "escritura": 2648,
+        "escrituras": 960
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "especulador": {
+      "lemma": "especulador",
+      "category": "target",
+      "forms": {
+        "especuladores": 11,
+        "especulador": 10
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "esposa": {
+      "lemma": "esposa",
+      "category": "target",
+      "forms": {
+        "esposa": 1564,
+        "esposos": 1488,
+        "esposo": 1139,
+        "esposas": 136
+      },
+      "rule_only": [
+        "esposo",
+        "esposos"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "esposo": {
+      "lemma": "esposo",
+      "category": "target",
+      "forms": {
+        "esposa": 1564,
+        "esposos": 1488,
+        "esposo": 1139,
+        "esposas": 136
+      },
+      "rule_only": [
+        "esposa",
+        "esposas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "espíritu": {
+      "lemma": "espíritu",
+      "category": "control_theo",
+      "forms": {
+        "espíritu": 39075,
+        "espíritus": 622
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "estrechez": {
+      "lemma": "estrechez",
+      "category": "target",
+      "forms": {
+        "estrechez": 55,
+        "estrecheces": 49
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "estructura": {
+      "lemma": "estructura",
+      "category": "target",
+      "forms": {
+        "estructuras": 1856,
+        "estructura": 1223
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "eternidad": {
+      "lemma": "eternidad",
+      "category": "control_theo",
+      "forms": {
+        "eternidad": 970,
+        "eternidades": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "eucaristía": {
+      "lemma": "eucaristía",
+      "category": "control_theo",
+      "forms": {
+        "eucaristía": 7048,
+        "eucaristías": 5
+      },
+      "rule_only": [
+        "eucaristías"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "evangelio": {
+      "lemma": "evangelio",
+      "category": "control_theo",
+      "forms": {
+        "evangelio": 22872,
+        "evangelios": 684,
+        "evangelia": 7
+      },
+      "rule_only": [
+        "evangelia",
+        "evangelios"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "evangelista": {
+      "lemma": "evangelista",
+      "category": "control_theo",
+      "forms": {
+        "evangelista": 1166,
+        "evangelistas": 206
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "exagerado": {
+      "lemma": "exagerado",
+      "category": "target",
+      "forms": {
+        "exagerado": 84,
+        "exagerada": 42,
+        "exageradas": 15,
+        "exagerados": 9
+      },
+      "rule_only": [
+        "exageradas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "extremo": {
+      "lemma": "extremo",
+      "category": "target",
+      "forms": {
+        "extremo": 692,
+        "extrema": 366,
+        "extremos": 150,
+        "extremas": 80
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "faltar": {
+      "lemma": "faltar",
+      "category": "target",
+      "forms": {
+        "falta": 3820,
+        "faltan": 782,
+        "faltar": 461,
+        "falte": 416,
+        "faltado": 198,
+        "falten": 178,
+        "faltará": 120,
+        "faltaron": 69,
+        "faltaba": 59,
+        "faltarán": 58,
+        "faltaría": 51,
+        "faltara": 46,
+        "faltó": 41,
+        "faltase": 38,
+        "faltaban": 30,
+        "faltando": 16,
+        "faltaran": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "familia": {
+      "lemma": "familia",
+      "category": "target",
+      "forms": {
+        "familia": 18489,
+        "familias": 10587
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fatiga": {
+      "lemma": "fatiga",
+      "category": "target",
+      "forms": {
+        "fatiga": 560,
+        "fatigas": 459
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fortuna": {
+      "lemma": "fortuna",
+      "category": "target",
+      "forms": {
+        "fortuna": 158,
+        "fortunas": 19
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fuerte": {
+      "lemma": "fuerte",
+      "category": "target",
+      "forms": {
+        "fuerte": 3641,
+        "fuertes": 1257
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "fábrica": {
+      "lemma": "fábrica",
+      "category": "target",
+      "forms": {
+        "fábrica": 115,
+        "fábricas": 92
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ganancia": {
+      "lemma": "ganancia",
+      "category": "target",
+      "forms": {
+        "ganancia": 204,
+        "ganancias": 149
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ganancias": {
+      "lemma": "ganancia",
+      "category": "target",
+      "forms": {
+        "ganancia": 204,
+        "ganancias": 149
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "gobierno": {
+      "lemma": "gobierno",
+      "category": "target",
+      "forms": {
+        "gobierno": 2603,
+        "gobiernos": 802,
+        "gobierna": 202,
+        "gobiernas": 6
+      },
+      "rule_only": [
+        "gobierna",
+        "gobiernas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "guerra": {
+      "lemma": "guerra",
+      "category": "target",
+      "forms": {
+        "guerra": 4700,
+        "guerras": 1300
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "género": {
+      "lemma": "género",
+      "category": "target",
+      "forms": {
+        "género": 1314,
+        "géneros": 50
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "hermanas": {
+      "lemma": "hermana",
+      "category": "target",
+      "forms": {
+        "hermanos": 30478,
+        "hermanas": 13391,
+        "hermano": 4538,
+        "hermana": 934
+      },
+      "rule_only": [
+        "hermano",
+        "hermanos"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "hermanos": {
+      "lemma": "hermano",
+      "category": "target",
+      "forms": {
+        "hermanos": 30478,
+        "hermanas": 13391,
+        "hermano": 4538,
+        "hermana": 934
+      },
+      "rule_only": [
+        "hermana",
+        "hermanas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "hoja": {
+      "lemma": "hoja",
+      "category": "control_concrete",
+      "forms": {
+        "hojas": 54,
+        "hoja": 43
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "hombre": {
+      "lemma": "hombre",
+      "category": "target",
+      "forms": {
+        "hombre": 40834,
+        "hombres": 22625
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "homosexualidad": {
+      "lemma": "homosexualidad",
+      "category": "target",
+      "forms": {
+        "homosexualidad": 13
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "humana": {
+      "lemma": "humano",
+      "category": "target",
+      "forms": {
+        "humana": 19123,
+        "humano": 10885,
+        "humanos": 4912,
+        "humanas": 3242
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "imperialismo": {
+      "lemma": "imperialismo",
+      "category": "target",
+      "forms": {
+        "imperialismo": 36,
+        "imperialismos": 16
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "indiferencia": {
+      "lemma": "indiferencia",
+      "category": "target",
+      "forms": {
+        "indiferencia": 1271,
+        "indiferencias": 12
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "indigente": {
+      "lemma": "indigente",
+      "category": "target",
+      "forms": {
+        "indigentes": 105,
+        "indigente": 35
+      },
+      "rule_only": [
+        "indigentes"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "industria": {
+      "lemma": "industria",
+      "category": "target",
+      "forms": {
+        "industria": 308,
+        "industrias": 75
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "inercia": {
+      "lemma": "inercia",
+      "category": "target",
+      "forms": {
+        "inercia": 89,
+        "inercias": 12
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "infierno": {
+      "lemma": "infierno",
+      "category": "control_theo",
+      "forms": {
+        "infierno": 201,
+        "infiernos": 53
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "inhumano": {
+      "lemma": "inhumano",
+      "category": "target",
+      "forms": {
+        "inhumana": 100,
+        "inhumano": 97,
+        "inhumanas": 89,
+        "inhumanos": 57
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "injusticia": {
+      "lemma": "injusticia",
+      "category": "target",
+      "forms": {
+        "injusticia": 1303,
+        "injusticias": 762
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "injusto": {
+      "lemma": "injusto",
+      "category": "target",
+      "forms": {
+        "injusto": 204,
+        "injustas": 197,
+        "injusta": 186,
+        "injustos": 103
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "insaciable": {
+      "lemma": "insaciable",
+      "category": "target",
+      "forms": {
+        "insaciable": 67,
+        "insaciables": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "internacional": {
+      "lemma": "internacional",
+      "category": "target",
+      "forms": {
+        "internacional": 6891,
+        "internacionales": 2096
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "jesús": {
+      "lemma": "jesús",
+      "category": "control_theo",
+      "forms": {
+        "jesús": 45037
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "justicia": {
+      "lemma": "justicia",
+      "category": "target",
+      "forms": {
+        "justicia": 11180,
+        "justicias": 4
+      },
+      "rule_only": [
+        "justicias"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lado": {
+      "lemma": "lado",
+      "category": "control_concrete",
+      "forms": {
+        "lado": 3095,
+        "lados": 90
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "leche": {
+      "lemma": "leche",
+      "category": "control_concrete",
+      "forms": {
+        "leche": 65
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "legislador": {
+      "lemma": "legislador",
+      "category": "target",
+      "forms": {
+        "legislador": 146,
+        "legisladores": 94,
+        "legisladora": 2,
+        "legisladoras": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ley": {
+      "lemma": "ley",
+      "category": "target",
+      "forms": {
+        "ley": 5006,
+        "leyes": 1451
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "leyes": {
+      "lemma": "ley",
+      "category": "target",
+      "forms": {
+        "ley": 5006,
+        "leyes": 1451
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "liberalismo": {
+      "lemma": "liberalismo",
+      "category": "target",
+      "forms": {
+        "liberalismo": 66
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "libertad": {
+      "lemma": "libertad",
+      "category": "target",
+      "forms": {
+        "libertad": 11068,
+        "libertades": 423
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "libro": {
+      "lemma": "libro",
+      "category": "control_concrete",
+      "forms": {
+        "libro": 2923,
+        "libros": 887,
+        "libra": 192,
+        "libras": 2
+      },
+      "rule_only": [
+        "libra",
+        "libras"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "liturgia": {
+      "lemma": "liturgia",
+      "category": "control_theo",
+      "forms": {
+        "liturgia": 6025,
+        "liturgias": 100
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lluvia": {
+      "lemma": "lluvia",
+      "category": "control_concrete",
+      "forms": {
+        "lluvia": 242,
+        "lluvias": 46
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lugar": {
+      "lemma": "lugar",
+      "category": "control_concrete",
+      "forms": {
+        "lugar": 14721,
+        "lugares": 3560
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "lujo": {
+      "lemma": "lujo",
+      "category": "target",
+      "forms": {
+        "lujo": 110,
+        "lujos": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mal": {
+      "lemma": "mal",
+      "category": "target",
+      "forms": {
+        "mal": 6044,
+        "males": 718
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "males": {
+      "lemma": "mal",
+      "category": "target",
+      "forms": {
+        "mal": 6044,
+        "males": 718
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "malestar": {
+      "lemma": "malestar",
+      "category": "target",
+      "forms": {
+        "malestar": 219,
+        "malestares": 18
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "manera": {
+      "lemma": "manera",
+      "category": "control_concrete",
+      "forms": {
+        "manera": 9888,
+        "maneras": 817
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mano": {
+      "lemma": "mano",
+      "category": "control_concrete",
+      "forms": {
+        "manos": 4434,
+        "mano": 2465,
+        "mana": 90,
+        "manas": 1
+      },
+      "rule_only": [
+        "mana",
+        "manas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mantener": {
+      "lemma": "mantener",
+      "category": "target",
+      "forms": {
+        "mantener": 1871,
+        "mantiene": 727,
+        "manteniendo": 360,
+        "mantenga": 292,
+        "mantenido": 264,
+        "mantienen": 244,
+        "mantengan": 187,
+        "mantuvo": 152,
+        "mantenemos": 55,
+        "mantenía": 51,
+        "mantendrá": 50,
+        "mantengamos": 45,
+        "mantuvieron": 44,
+        "mantenidos": 41,
+        "mantengo": 24,
+        "mantuve": 17,
+        "mantendrán": 17,
+        "mantuvieran": 7,
+        "mantendremos": 5,
+        "mantendría": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "maría": {
+      "lemma": "maría",
+      "category": "control_theo",
+      "forms": {
+        "maría": 24225,
+        "marías": 9
+      },
+      "rule_only": [
+        "marías"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mañana": {
+      "lemma": "mañana",
+      "category": "control_concrete",
+      "forms": {
+        "mañana": 3569,
+        "mañanas": 23
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "medios": {
+      "lemma": "medio",
+      "category": "target",
+      "forms": {
+        "medio": 11221,
+        "medios": 5348,
+        "media": 518,
+        "medias": 110
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mejorar": {
+      "lemma": "mejorar",
+      "category": "target",
+      "forms": {
+        "mejorar": 639,
+        "mejora": 216,
+        "mejorado": 51,
+        "mejorando": 37,
+        "mejore": 25,
+        "mejoren": 23,
+        "mejoran": 12,
+        "mejorará": 8,
+        "mejorarán": 5,
+        "mejoró": 2,
+        "mejoraron": 2,
+        "mejoradas": 2,
+        "mejoraba": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mercado": {
+      "lemma": "mercado",
+      "category": "target",
+      "forms": {
+        "mercado": 534,
+        "mercados": 116
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mes": {
+      "lemma": "mes",
+      "category": "control_concrete",
+      "forms": {
+        "mes": 1829,
+        "meses": 1202
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mesa": {
+      "lemma": "mesa",
+      "category": "control_concrete",
+      "forms": {
+        "mesa": 903,
+        "mesas": 73
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "misa": {
+      "lemma": "misa",
+      "category": "control_theo",
+      "forms": {
+        "misa": 3388,
+        "misas": 105,
+        "miso": 3
+      },
+      "rule_only": [
+        "miso"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "miseria": {
+      "lemma": "miseria",
+      "category": "target",
+      "forms": {
+        "miseria": 1223,
+        "miserias": 359
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "monarquía": {
+      "lemma": "monarquía",
+      "category": "target",
+      "forms": {
+        "monarquía": 16,
+        "monarquías": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "montaña": {
+      "lemma": "montaña",
+      "category": "control_concrete",
+      "forms": {
+        "montaña": 690,
+        "montañas": 264,
+        "montaño": 1
+      },
+      "rule_only": [
+        "montaño"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "moral": {
+      "lemma": "moral",
+      "category": "target",
+      "forms": {
+        "moral": 6431,
+        "morales": 2483
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "muchos": {
+      "lemma": "mucho",
+      "category": "target",
+      "forms": {
+        "muy": 15583,
+        "muchos": 12091,
+        "muchas": 10073,
+        "mucho": 7635,
+        "mucha": 1332
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mujer": {
+      "lemma": "mujer",
+      "category": "target",
+      "forms": {
+        "mujer": 7479,
+        "mujeres": 7027
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "multitud": {
+      "lemma": "multitud",
+      "category": "target",
+      "forms": {
+        "multitud": 1236,
+        "multitudes": 338
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "muro": {
+      "lemma": "muro",
+      "category": "control_concrete",
+      "forms": {
+        "muros": 476,
+        "muro": 297,
+        "mura": 1
+      },
+      "rule_only": [
+        "mura"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "máquina": {
+      "lemma": "máquina",
+      "category": "target",
+      "forms": {
+        "máquinas": 87,
+        "máquina": 76
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "máquinas": {
+      "lemma": "máquina",
+      "category": "target",
+      "forms": {
+        "máquinas": 87,
+        "máquina": 76
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "mártir": {
+      "lemma": "mártir",
+      "category": "control_theo",
+      "forms": {
+        "mártires": 2003,
+        "mártir": 660
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "necesario": {
+      "lemma": "necesario",
+      "category": "target",
+      "forms": {
+        "necesario": 9319,
+        "necesaria": 2770,
+        "necesarias": 1159,
+        "necesarios": 1155
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "necesidad": {
+      "lemma": "necesidad",
+      "category": "target",
+      "forms": {
+        "necesidad": 7486,
+        "necesidades": 4679
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "nieve": {
+      "lemma": "nieve",
+      "category": "control_concrete",
+      "forms": {
+        "nieve": 64,
+        "nieves": 36
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "noche": {
+      "lemma": "noche",
+      "category": "control_concrete",
+      "forms": {
+        "noche": 2446,
+        "noches": 193
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "nombre": {
+      "lemma": "nombre",
+      "category": "control_concrete",
+      "forms": {
+        "nombre": 10776,
+        "nombres": 629
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "novedad": {
+      "lemma": "novedad",
+      "category": "target",
+      "forms": {
+        "novedad": 1211,
+        "novedades": 157
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "número": {
+      "lemma": "número",
+      "category": "control_concrete",
+      "forms": {
+        "número": 3160,
+        "números": 195
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "obreros": {
+      "lemma": "obrero",
+      "category": "target",
+      "forms": {
+        "obreros": 1061,
+        "obrero": 306,
+        "obrera": 86,
+        "obreras": 49
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ofensivo": {
+      "lemma": "ofensivo",
+      "category": "target",
+      "forms": {
+        "ofensivas": 25,
+        "ofensiva": 20,
+        "ofensivo": 12,
+        "ofensivos": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ojo": {
+      "lemma": "ojo",
+      "category": "control_concrete",
+      "forms": {
+        "ojos": 4812,
+        "ojo": 183
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "opción": {
+      "lemma": "opción",
+      "category": "target",
+      "forms": {
+        "opción": 1150,
+        "opciones": 1040
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "opresión": {
+      "lemma": "opresión",
+      "category": "target",
+      "forms": {
+        "opresión": 462,
+        "opresiones": 63
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "oprimir": {
+      "lemma": "oprimir",
+      "category": "target",
+      "forms": {
+        "oprimidos": 432,
+        "oprimido": 130,
+        "oprime": 99,
+        "oprimen": 70,
+        "oprimida": 46,
+        "oprimir": 28,
+        "oprimiendo": 6,
+        "opriman": 6,
+        "oprimían": 4,
+        "oprimía": 3,
+        "oprima": 2,
+        "oprimieron": 1,
+        "oprimió": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "oración": {
+      "lemma": "oración",
+      "category": "control_theo",
+      "forms": {
+        "oración": 23370,
+        "oraciones": 2465
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "organismo": {
+      "lemma": "organismo",
+      "category": "target",
+      "forms": {
+        "organismos": 1129,
+        "organismo": 525
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pago": {
+      "lemma": "pago",
+      "category": "target",
+      "forms": {
+        "paga": 127,
+        "pago": 46,
+        "pagos": 8,
+        "pagas": 2
+      },
+      "rule_only": [
+        "paga",
+        "pagas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pan": {
+      "lemma": "pan",
+      "category": "control_concrete",
+      "forms": {
+        "pan": 3848,
+        "panes": 292
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "paraíso": {
+      "lemma": "paraíso",
+      "category": "target",
+      "forms": {
+        "paraíso": 520,
+        "paraísos": 36
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "parte": {
+      "lemma": "parte",
+      "category": "control_concrete",
+      "forms": {
+        "parte": 17587,
+        "partes": 4970
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "patrón": {
+      "lemma": "patrón",
+      "category": "target",
+      "forms": {
+        "patrón": 170,
+        "patrones": 45
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "paz": {
+      "lemma": "paz",
+      "category": "target",
+      "forms": {
+        "paz": 29868,
+        "paces": 93
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "perro": {
+      "lemma": "perro",
+      "category": "control_concrete",
+      "forms": {
+        "perros": 30,
+        "perro": 17,
+        "perra": 1
+      },
+      "rule_only": [
+        "perra"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "persona": {
+      "lemma": "persona",
+      "category": "target",
+      "forms": {
+        "personas": 18136,
+        "persona": 14344
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pie": {
+      "lemma": "pie",
+      "category": "control_concrete",
+      "forms": {
+        "pies": 1312,
+        "pie": 992
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "piedad": {
+      "lemma": "piedad",
+      "category": "target",
+      "forms": {
+        "piedad": 2186,
+        "piedades": 6
+      },
+      "rule_only": [
+        "piedades"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "piedra": {
+      "lemma": "piedra",
+      "category": "control_concrete",
+      "forms": {
+        "piedra": 1328,
+        "piedras": 543,
+        "piedro": 1
+      },
+      "rule_only": [
+        "piedro"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "placeres": {
+      "lemma": "placer",
+      "category": "target",
+      "forms": {
+        "placer": 808,
+        "placeres": 120,
+        "plazca": 22
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "plaga": {
+      "lemma": "plaga",
+      "category": "target",
+      "forms": {
+        "plaga": 254,
+        "plagas": 67
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "población": {
+      "lemma": "población",
+      "category": "target",
+      "forms": {
+        "población": 1848,
+        "poblaciones": 1713
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pobre": {
+      "lemma": "pobre",
+      "category": "target",
+      "forms": {
+        "pobres": 8260,
+        "pobre": 2118
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pobreza": {
+      "lemma": "pobreza",
+      "category": "target",
+      "forms": {
+        "pobreza": 3867,
+        "pobrezas": 141
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pocos": {
+      "lemma": "poco",
+      "category": "target",
+      "forms": {
+        "poco": 5919,
+        "pocos": 1858,
+        "pocas": 899,
+        "poca": 289
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "política": {
+      "lemma": "político",
+      "category": "target",
+      "forms": {
+        "política": 3563,
+        "políticas": 1874,
+        "político": 1598,
+        "políticos": 1467
+      },
+      "rule_only": [
+        "políticas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "producción": {
+      "lemma": "producción",
+      "category": "target",
+      "forms": {
+        "producción": 921,
+        "producciones": 49
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "profesión": {
+      "lemma": "profesión",
+      "category": "target",
+      "forms": {
+        "profesión": 1799,
+        "profesiones": 174
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "profeta": {
+      "lemma": "profeta",
+      "category": "control_theo",
+      "forms": {
+        "profeta": 2021,
+        "profetas": 1216
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "progreso": {
+      "lemma": "progreso",
+      "category": "target",
+      "forms": {
+        "progreso": 4307,
+        "progresos": 591,
+        "progresa": 72
+      },
+      "rule_only": [
+        "progresa"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "proletarios": {
+      "lemma": "proletario",
+      "category": "target",
+      "forms": {
+        "proletarios": 36,
+        "proletaria": 11,
+        "proletario": 3,
+        "proletarias": 2
+      },
+      "rule_only": [
+        "proletarias"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "promoción": {
+      "lemma": "promoción",
+      "category": "target",
+      "forms": {
+        "promoción": 3563,
+        "promociones": 10
+      },
+      "rule_only": [
+        "promociones"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "propiedad": {
+      "lemma": "propiedad",
+      "category": "target",
+      "forms": {
+        "propiedad": 665,
+        "propiedades": 116
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "proporcional": {
+      "lemma": "proporcional",
+      "category": "target",
+      "forms": {
+        "proporcional": 38,
+        "proporcionales": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "puente": {
+      "lemma": "puente",
+      "category": "control_concrete",
+      "forms": {
+        "puentes": 464,
+        "puente": 368
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "puerta": {
+      "lemma": "puerta",
+      "category": "control_concrete",
+      "forms": {
+        "puerta": 2275,
+        "puertas": 1336,
+        "puerto": 464,
+        "puertos": 42
+      },
+      "rule_only": [
+        "puerto",
+        "puertos"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "pájaro": {
+      "lemma": "pájaro",
+      "category": "control_concrete",
+      "forms": {
+        "pájaros": 56,
+        "pájaro": 7
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "público": {
+      "lemma": "público",
+      "category": "target",
+      "forms": {
+        "pública": 2465,
+        "público": 1081,
+        "públicas": 686,
+        "públicos": 552
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "reclamación": {
+      "lemma": "reclamación",
+      "category": "target",
+      "forms": {
+        "reclamaciones": 9,
+        "reclamación": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "reclamar": {
+      "lemma": "reclamar",
+      "category": "target",
+      "forms": {
+        "reclama": 329,
+        "reclaman": 196,
+        "reclamar": 67,
+        "reclamando": 34,
+        "reclame": 15,
+        "reclamen": 13,
+        "reclamado": 13,
+        "reclamará": 9,
+        "reclamaba": 8,
+        "reclamamos": 8,
+        "reclamarán": 6,
+        "reclamaban": 5,
+        "reclamó": 3,
+        "reclamaré": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "redención": {
+      "lemma": "redención",
+      "category": "control_theo",
+      "forms": {
+        "redención": 3257,
+        "redenciones": 1
+      },
+      "rule_only": [
+        "redenciones"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "reducir": {
+      "lemma": "reducir",
+      "category": "target",
+      "forms": {
+        "reducir": 501,
+        "reduce": 342,
+        "reducido": 212,
+        "reducida": 136,
+        "reducen": 105,
+        "reduzca": 87,
+        "reducidos": 64,
+        "reduciendo": 47,
+        "reducidas": 47,
+        "reduzcan": 29,
+        "reduciría": 25,
+        "redujo": 13,
+        "redujera": 11,
+        "reducía": 9,
+        "reducimos": 8,
+        "redujeron": 8,
+        "reducirían": 5,
+        "redujese": 4,
+        "reduzcamos": 4,
+        "reduciremos": 3,
+        "reducirán": 2,
+        "reduces": 1
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "redundancia": {
+      "lemma": "redundancia",
+      "category": "target",
+      "forms": {
+        "redundancia": 2
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "relación": {
+      "lemma": "relación",
+      "category": "target",
+      "forms": {
+        "relación": 7606,
+        "relaciones": 7202
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "remuneración": {
+      "lemma": "remuneración",
+      "category": "target",
+      "forms": {
+        "remuneración": 63,
+        "remuneraciones": 9
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "repartición": {
+      "lemma": "repartición",
+      "category": "target",
+      "forms": {
+        "repartición": 59,
+        "reparticiones": 4
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "responsabilidad": {
+      "lemma": "responsabilidad",
+      "category": "target",
+      "forms": {
+        "responsabilidad": 6415,
+        "responsabilidades": 1736
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "resurrección": {
+      "lemma": "resurrección",
+      "category": "control_theo",
+      "forms": {
+        "resurrección": 5369,
+        "resurrecciones": 8
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "rico": {
+      "lemma": "rico",
+      "category": "target",
+      "forms": {
+        "rico": 1927,
+        "rica": 1633,
+        "ricos": 912,
+        "ricas": 362
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "riqueza": {
+      "lemma": "riqueza",
+      "category": "target",
+      "forms": {
+        "riqueza": 3459,
+        "riquezas": 1424
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "rol": {
+      "lemma": "rol",
+      "category": "target",
+      "forms": {
+        "rol": 156,
+        "roles": 37
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "río": {
+      "lemma": "río",
+      "category": "control_concrete",
+      "forms": {
+        "río": 781,
+        "ríos": 229,
+        "ría": 4,
+        "rías": 4
+      },
+      "rule_only": [
+        "ría",
+        "rías"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sacramento": {
+      "lemma": "sacramento",
+      "category": "control_theo",
+      "forms": {
+        "sacramento": 5544,
+        "sacramentos": 2444,
+        "sacramenta": 3
+      },
+      "rule_only": [
+        "sacramenta"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "salario": {
+      "lemma": "salario",
+      "category": "target",
+      "forms": {
+        "salario": 203,
+        "salarios": 57,
+        "salaria": 6
+      },
+      "rule_only": [
+        "salaria"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sangre": {
+      "lemma": "sangre",
+      "category": "target",
+      "forms": {
+        "sangre": 4338,
+        "sangres": 4
+      },
+      "rule_only": [
+        "sangres"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sed": {
+      "lemma": "sed",
+      "category": "target",
+      "forms": {
+        "sed": 3690,
+        "sedes": 266
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "semana": {
+      "lemma": "semana",
+      "category": "control_concrete",
+      "forms": {
+        "semana": 1733,
+        "semanas": 649
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "servil": {
+      "lemma": "servil",
+      "category": "target",
+      "forms": {
+        "servil": 34,
+        "serviles": 10
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "siervos": {
+      "lemma": "siervo",
+      "category": "target",
+      "forms": {
+        "siervo": 1837,
+        "siervos": 770,
+        "sierva": 260,
+        "siervas": 131
+      },
+      "rule_only": [
+        "sierva",
+        "siervas"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "silencio": {
+      "lemma": "silencio",
+      "category": "target",
+      "forms": {
+        "silencio": 2568,
+        "silencios": 60,
+        "silencia": 13
+      },
+      "rule_only": [
+        "silencia"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "silla": {
+      "lemma": "silla",
+      "category": "control_concrete",
+      "forms": {
+        "silla": 32,
+        "sillas": 6
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "sindicato": {
+      "lemma": "sindicato",
+      "category": "target",
+      "forms": {
+        "sindicato": 89,
+        "sindicatos": 88
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "social": {
+      "lemma": "social",
+      "category": "target",
+      "forms": {
+        "social": 13246,
+        "sociales": 5538
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "socialismo": {
+      "lemma": "socialismo",
+      "category": "target",
+      "forms": {
+        "socialismo": 72
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "solidaridad": {
+      "lemma": "solidaridad",
+      "category": "target",
+      "forms": {
+        "solidaridad": 7256,
+        "solidaridades": 24
+      },
+      "rule_only": [
+        "solidaridades"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "someterse": {
+      "lemma": "someter él",
+      "category": "target",
+      "forms": {
+        "someterse": 175,
+        "sometiéndose": 21,
+        "someterla": 14,
+        "someterlo": 12,
+        "someterlos": 9,
+        "someterlas": 6,
+        "sometiéndolo": 5,
+        "sometiéndolas": 4,
+        "someter él": 0
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "subsidiariedad": {
+      "lemma": "subsidiariedad",
+      "category": "target",
+      "forms": {
+        "subsidiariedad": 188
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tarde": {
+      "lemma": "tarde",
+      "category": "control_concrete",
+      "forms": {
+        "tarde": 2381,
+        "tardes": 206
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tierra": {
+      "lemma": "tierra",
+      "category": "target",
+      "forms": {
+        "tierra": 16263,
+        "tierras": 1539
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tierras": {
+      "lemma": "tierra",
+      "category": "target",
+      "forms": {
+        "tierra": 16263,
+        "tierras": 1539
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "tiranía": {
+      "lemma": "tiranía",
+      "category": "target",
+      "forms": {
+        "tiranía": 77,
+        "tiranías": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "trabajadores": {
+      "lemma": "trabajador",
+      "category": "target",
+      "forms": {
+        "trabajadores": 1585,
+        "trabajador": 384,
+        "trabajadoras": 86,
+        "trabajadora": 56
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "trabajo": {
+      "lemma": "trabajar",
+      "category": "target",
+      "forms": {
+        "trabajo": 14705,
+        "trabajar": 2691,
+        "trabajan": 1834,
+        "trabajando": 846,
+        "trabaja": 706,
+        "trabajado": 425,
+        "trabajen": 194,
+        "trabajó": 169,
+        "trabajamos": 110,
+        "trabaje": 86,
+        "trabajemos": 84,
+        "trabajaba": 68,
+        "trabajaban": 41,
+        "trabajaste": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "trinidad": {
+      "lemma": "trinidad",
+      "category": "control_theo",
+      "forms": {
+        "trinidad": 1647
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "usura": {
+      "lemma": "usura",
+      "category": "target",
+      "forms": {
+        "usura": 61
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "valor": {
+      "lemma": "valor",
+      "category": "target",
+      "forms": {
+        "valores": 8400,
+        "valor": 6545
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ventana": {
+      "lemma": "ventana",
+      "category": "control_concrete",
+      "forms": {
+        "ventana": 191,
+        "ventanas": 58
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "vez": {
+      "lemma": "vez",
+      "category": "control_concrete",
+      "forms": {
+        "vez": 26097,
+        "veces": 11053,
+        "vezes": 4
+      },
+      "rule_only": [
+        "vezes"
+      ],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "viento": {
+      "lemma": "viento",
+      "category": "control_concrete",
+      "forms": {
+        "viento": 472,
+        "vientos": 133
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "virgen": {
+      "lemma": "virgen",
+      "category": "control_theo",
+      "forms": {
+        "virgen": 13148
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "voz": {
+      "lemma": "voz",
+      "category": "control_concrete",
+      "forms": {
+        "voz": 4733,
+        "voces": 725
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "yugo": {
+      "lemma": "yugo",
+      "category": "target",
+      "forms": {
+        "yugo": 250,
+        "yugos": 3
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "ángel": {
+      "lemma": "ángel",
+      "category": "control_theo",
+      "forms": {
+        "ángel": 1299,
+        "ángeles": 1064
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "árbol": {
+      "lemma": "árbol",
+      "category": "control_concrete",
+      "forms": {
+        "árbol": 828,
+        "árboles": 164
+      },
+      "rule_only": [],
+      "manual_add": [],
+      "manual_block": []
+    },
+    "terreno": {
+      "lemma": "terreno",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "terreno",
+        "terrenos",
+        "terrena",
+        "terrenas"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    },
+    "marido": {
+      "lemma": "marido",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "marido",
+        "maridos"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    },
+    "dueño": {
+      "lemma": "dueño",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "dueño",
+        "dueños",
+        "dueña",
+        "dueñas"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    },
+    "llaga": {
+      "lemma": "llaga",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "llaga",
+        "llagas"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    },
+    "papel": {
+      "lemma": "papel",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "papel",
+        "papeles"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    },
+    "sexo": {
+      "lemma": "sexo",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "sexo",
+        "sexos"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    },
+    "reivindicación": {
+      "lemma": "reivindicación",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "reivindicación",
+        "reivindicaciones"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    },
+    "reivindicar": {
+      "lemma": "reivindicar",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "reivindicar",
+        "reivindica",
+        "reivindican",
+        "reivindicaba",
+        "reivindicaban",
+        "reivindicado",
+        "reivindicada",
+        "reivindicados",
+        "reivindicadas",
+        "reivindicando",
+        "reivindicamos",
+        "reivindicaron",
+        "reivindique",
+        "reivindiquen"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    },
+    "agrupación": {
+      "lemma": "agrupación",
+      "category": "target",
+      "forms": {},
+      "rule_only": [],
+      "manual_add": [
+        "agrupación",
+        "agrupaciones"
+      ],
+      "manual_block": [],
+      "note": "added 2026-10-22 from generated-translation evidence (crosswalk correction); forms manual, validated by miner"
+    }
+  }
+}

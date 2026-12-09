@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-09-05T20:59:14.038704",
+  "controls_flag": "pooled",
+  "data_dir": "track_a/defs_it",
+  "centroids_tag": "",
+  "gauss_sims": 20,
+  "transitions": [
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_controls": 70,
+      "bias_norm": 0.13989661633968353,
+      "mean_ctrl_displacement": 0.2812396287918091,
+      "alpha_fwd": 0.8663901686668396,
+      "alpha_bwd": 0.8429786562919617,
+      "r2": 0.7303484082221985,
+      "resid_pc1_share": 0.12980805337429047,
+      "resid_pc1_gauss": 0.06992675364017487,
+      "resid_participation_ratio": 23.786792755126953,
+      "resid_pr_gauss": 38.6665699005127,
+      "q95": {
+        "M_iso": 0.4881581664085388,
+        "M_rot": 0.763554573059082,
+        "M_rot_s": 0.7567204236984253
+      },
+      "n_sig": {
+        "M_iso": 2,
+        "M_rot": 70,
+        "M_rot_s": 66
+      },
+      "n_targets": 174
+    }
+  ],
+  "output_csv": "track_a/defs_it/stress_geometry.csv"
+}

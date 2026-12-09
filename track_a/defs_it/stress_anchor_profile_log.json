@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-09-05T21:00:21.729897",
+  "controls_flag": "pooled",
+  "data_dir": "track_a/defs_it",
+  "centroids_tag": "",
+  "transitions": [
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_anchors": 70,
+      "q95_anchor": 0.20130619704723354,
+      "n_sig_anchor": 0,
+      "spearman_vs_miso": 0.13435348386913065,
+      "top20_overlap_vs_miso": 3
+    }
+  ],
+  "rollup": {
+    "spearman": 0.13435348386913065,
+    "top20_overlap": 3,
+    "n_sig_anchor": 0,
+    "n_sig_miso": 2,
+    "n_both": 0
+  },
+  "output_csv": "track_a/defs_it/stress_anchor_profile.csv"
+}

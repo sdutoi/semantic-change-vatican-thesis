@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-09-05T21:02:25.453453",
+  "controls_flag": "pooled",
+  "data_dir": "track_a/defs_it",
+  "centroids_tag": "",
+  "perms": 20000,
+  "seed": 0,
+  "alpha_level": 0.05,
+  "transitions": [
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_targets": 4,
+      "n_perm_sig_miso": 2,
+      "q95_floor": 0.4881581962108612
+    }
+  ],
+  "n_both": 1,
+  "both": [
+    "concentrazione"
+  ],
+  "n_perm_only": 0,
+  "perm_only": [],
+  "n_floor_only": 1,
+  "floor_only": [
+    "proporzionale"
+  ],
+  "output_csv": "track_a/defs_it/stress_permutation_null_sub.csv"
+}

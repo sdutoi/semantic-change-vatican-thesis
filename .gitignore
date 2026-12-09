@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/
+docs/
+def_embeddings_*.parquet
+contexts_*.csv
+*.log

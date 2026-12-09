@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-09-05T07:01:23.306364",
+  "controls_flag": "pooled",
+  "data_dir": "track_a/defs_it",
+  "centroids_tag": "",
+  "reps": 50,
+  "frac": 0.8,
+  "seed": 0,
+  "alpha_stats": {
+    "1979_2012->2013_2024": {
+      "mean": 0.8670806021220564,
+      "sd": 0.011332387702141247,
+      "p2.5": 0.8463805526320638,
+      "p97.5": 0.8916590987500026
+    }
+  },
+  "n_baseline_survivors": 2,
+  "output_csv": "track_a/defs_it/stress_control_bootstrap.csv"
+}

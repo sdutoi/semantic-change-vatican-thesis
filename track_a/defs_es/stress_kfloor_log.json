@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-10-03T14:08:35.842015",
+  "controls_flag": "pooled",
+  "data_dir": "track_a/defs_es",
+  "centroids_tag": "",
+  "k_grid": [
+    5,
+    10,
+    15,
+    25,
+    35,
+    50
+  ],
+  "reps": 25,
+  "seed": 0,
+  "transitions": [
+    {
+      "src": "1979_2012",
+      "dst": "2013_2024",
+      "n_controls": 63,
+      "floors": {
+        "full": 0.2874612033367157,
+        "5": 0.7337877750396729,
+        "10": 0.558440089225769,
+        "15": 0.467469722032547,
+        "25": 0.3749452531337738,
+        "35": 0.3345291316509247,
+        "50": 0.2851487100124359
+      },
+      "n_sig_full": 24,
+      "n_lost_matched": 19
+    }
+  ],
+  "output_csv": "track_a/defs_es/stress_kfloor.csv",
+  "floors_csv": "track_a/defs_es/stress_kfloor_floors.csv"
+}

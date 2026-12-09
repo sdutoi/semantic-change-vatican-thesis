@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-09-25T06:03:00.325891",
+  "seed": 42,
+  "embedder": "Qwen/Qwen3-Embedding-0.6B",
+  "embedder_default": "Qwen/Qwen3-Embedding-0.6B",
+  "e5_prefix": "",
+  "epochs": {
+    "1800_1890": [
+      1800,
+      1890
+    ],
+    "1891_1958": [
+      1891,
+      1958
+    ],
+    "1959_1978": [
+      1959,
+      1978
+    ],
+    "1979_2012": [
+      1979,
+      2012
+    ],
+    "2013_2024": [
+      2013,
+      2024
+    ],
+    "2025_2026": [
+      2025,
+      2026
+    ]
+  },
+  "input_csv": "/data/sdutoi/vatican_data/track_a/defs_pt_controls/definitions_epochs.csv",
+  "output_parquet": "/data/sdutoi/vatican_data/track_a/defs_pt_controls/def_embeddings_epochs.parquet",
+  "n_definitions": 3887,
+  "n_words": 42,
+  "n_cells": 84,
+  "embedding_dim": 1024,
+  "l2_normalised": true,
+  "device": "cuda",
+  "batch_size": 64
+}
